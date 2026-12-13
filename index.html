@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.8.1</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.9.0</title>
 <style>.aiActions9618{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:8px 0}.aiActions9618>button{margin:0;min-width:0;flex:1 1 auto}.aiActions9618>a{min-width:0;flex:1 1 auto;text-align:center;overflow-wrap:anywhere;line-height:1.4}@media(max-width:600px){.aiActions9618{gap:5px}.aiActions9618>button,.aiActions9618>a{font-size:14px;padding:8px 4px}}</style><style>*{box-sizing:border-box}body{margin:0;background:#f0f5fa;color:#18334a;font:18px/1.65 system-ui,sans-serif}header{background:#164e63;color:white;padding:20px}header h1{margin:0;font-size:26px}main{max-width:1100px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}button,select,input,textarea{font:inherit;border-radius:10px;padding:10px;border:1px solid #a7c0cc}button{background:#087e8b;color:white;border:0;cursor:pointer}button.secondary{background:#e1edf4;color:#173b52}button:focus-visible{outline:3px solid orange}button:disabled{opacity:.5}section,.panel{background:white;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px #1232}h2,h3{line-height:1.3}label{display:block;margin:12px 0 4px;font-weight:bold}textarea,input,select{width:100%;background:white;color:#18334a}textarea{min-height:90px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.grid button{min-height:65px}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.note{color:#496579;font-size:15px}.visual{padding:15px;background:#eef8fc;border-radius:12px;overflow:auto}.dots{display:flex;flex-wrap:wrap;gap:6px}.dot{display:inline-block;width:25px;height:25px;background:#38a3a5;border-radius:50%}.bar{height:28px;background:#60a5fa;border-radius:5px;margin:8px 0;color:#102a43;text-align:center}.bad{color:#a33}.good{color:#08745c}progress{width:100%}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;font:inherit} @media(max-width:600px){main{padding:10px}section{padding:14px}header h1{font-size:21px}body{font-size:17px}}body[data-grade=low],body[data-grade=mid]{font-size:inherit}.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#e1edf4;color:#173b52;min-height:54px}.kidgrid button{min-height:100px;font-size:1.2em}button{min-height:48px}section button{margin:4px}body[data-grade=low] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){main{padding:8px}section{padding:14px}.kidgrid button{min-height:90px}} input[type=checkbox],input[type=radio]{width:auto;min-width:20px;min-height:20px;vertical-align:middle;margin-right:8px}button{touch-action:manipulation;overflow-wrap:anywhere}textarea{font-size:inherit} .kidgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kidgrid small{display:block;font-size:.68em;font-weight:normal;margin-top:5px}.step64{color:#164e63;font-weight:bold}.summary64{background:#eef8fc;padding:12px;border-radius:12px}details summary{cursor:pointer;padding:10px 0}body[data-grade=low] .choice{font-size:1.05em} @media(max-width:480px){.kidgrid button{font-size:1em;padding:8px}nav button{font-size:.8em}section{overflow-wrap:anywhere}} .study680{border:1px solid #b5cbd6;border-radius:12px;padding:12px;margin:12px 0}.study680 button{display:block;width:calc(100% - 8px);text-align:left}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #087e8b;outline-offset:2px}
 .voice681,.voice681settings{position:fixed;bottom:12px;right:12px;z-index:9999;background:#fff;color:#163747;border:2px solid #16818a;border-radius:14px;padding:12px;max-width:min(420px,94vw);box-shadow:0 4px 20px #0003}.voice681settings{bottom:120px;max-height:70vh;overflow:auto}.voice681settings label{display:block;margin:8px 0}.voice681settings input[type=checkbox]{width:auto}.voice681 button,.voice681settings button{margin:3px}.voice681 p{margin:6px 0}
 .flow86 .card{border:1px solid #b9d5dd;border-radius:12px;padding:14px;margin:12px 0}.flow86 button{margin:4px;min-height:44px}.flow86 h3{margin:0 0 8px}@media(max-width:600px){.flow86 button{width:100%;margin:4px 0}}
@@ -48,14 +48,50 @@
 @media(min-width:700px){#flow970{max-width:850px;margin:0 auto 16px}.next981{max-width:620px}}
 @media(max-width:480px){#flow970 .inputs981{gap:5px}#flow970 .next981 button{font-size:.88em}#flow970 .grid{grid-template-columns:minmax(0,1fr)}}
 
-</style></head><body><header><h1>🌱 AI 數學小老師 v9.8.1</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
+#coach990,.intro990,.record990,.reflect990{overflow-wrap:anywhere}
+#coach990 h2{margin:16px 0}
+#flow970 #coach990 button,.intro990 button,#flow970 .reflect990 button{min-height:46px;font-size:max(17px,.84em);line-height:1.45}
+#coach990 .tabs990{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#e8f2f6;padding:4px;border-radius:14px;gap:4px}
+#flow970 #coach990 .tabs990 button{padding:6px 0;background:transparent;color:#17445a;margin:0;font-weight:700}
+#flow970 #coach990 .tabs990 button[aria-pressed=true]{background:#164e63;color:white}
+#coach990 .note,#coach990 p,#coach990 small,.intro990 p,.intro990 small{font-size:max(17px,.82em);margin:7px 0;line-height:1.55}
+#coach990 small,.intro990 small{color:#416477;display:block}
+#coach990 .problem990,.intro990,.record990,.cue990,.my990{padding:13px 16px;border-radius:12px;background:#e8f6f1;margin:14px 0}
+#coach990 .problem990 p,.full990,.my990{max-height:13em;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+#coach990 .problem990 strong,.record990 strong{color:#08594e;font-size:max(17px,.84em)}
+#coach990 .cue990,.cue990{background:#fff5dc;color:#67430a}
+#coach990 p.my990,.my990{background:#ecf4fc;font-size:1em;line-height:1.65}
+.record990 .my990{background:transparent;margin:8px 0;padding:0}
+#coach990 .label990,.picks990{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#coach990 .label990{justify-content:space-between;margin:13px 0 6px}
+#coach990 .label990 label,.intro990 h3{margin:0}
+#flow970 #coach990 .picks990 button,#flow970 #coach990 .talk990{margin:0;padding:7px 11px;background:white;color:#075866;border:1px solid #77b0b6;width:auto;font-size:max(17px,.76em);text-align:left}
+#flow970 #coach990 .picks990 button[aria-pressed=true]{background:#d6f3ef;box-shadow:inset 0 0 0 2px #08776e}
+#flow970 #coach990 .picks990 button[aria-pressed=true]::before{content:'✓ '}
+#flow970 #coach990 textarea{margin:9px 0 16px;min-height:78px}
+#flow970 #coach990 .demo990 button{width:100%;margin:4px 0;text-align:left;background:#edf3fb}
+#flow970 #coach990 .demo990 summary{font-weight:700}
+#flow970 #coach990 button.hint990{padding:7px 14px;margin:0}
+#flow970 #coach990>button:not(.hint990){display:block;width:100%;margin:9px 0}
+#flow970 #tip990:not(:empty){color:#9e341c;font-weight:700}
+#flow970 #explain990:not(:empty){color:#135349;font-weight:600}
+#flow970 .reflect990 h3{font-size:1em;margin:16px 0 6px}
+#flow970 .reflect990 .row981{gap:6px;font-size:1em}
+#flow970 .reflect990 button{margin:0}
+#flow970 .reflect990{border-top:1px solid #c7dbe1;margin-top:15px}
+#flow970 #try990{margin-top:16px}
+#flow970 .full990{font-size:max(17px,.85em);padding:10px;background:#f1f6f9}
+#hub981{max-width:850px;margin:auto}
+@media(max-width:475px){#flow970 #coach990 .tabs990 button{font-size:16px}#flow970 #coach990 .tabs990{gap:0}#coach990 .problem990,.intro990,.record990,.cue990{padding:10px 12px}}
+
+</style></head><body><header><h1>🌱 AI 數學小老師 v9.9.0</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
 'use strict';
-// v9.8.1 • All learning records share one storage policy. Voice files/preferences stay separate.
+// v9.9.0 • All learning records share one storage policy. Voice files/preferences stay separate.
 const schoolStore = (() => {
   const modeKey = 'math-v980-device', memory = new Map();
   let personal = false, failed = false;
   try { personal = sessionStorage.getItem(modeKey)==='personal' } catch {}
-  const owned = k => /^math-(?:grade|zy961|v1|diagnosis-v32|learn-v33|practice-v34|v5-progress|v51-evidence|ai52-history|proof61|v62-evidence|problem63|latest64|review65|language66|evidence(?:67|74|80|82|92|943)|lab81|ai84|study89|cycle90-(?:active|history)|probe91|assistance944|seen951|sub952|prev981-[1-6]|session970(?:-[1-6])?|(?:diag678|cycle679|word92[1-4]|transfer931|cross936|fresh939|fresh-result939|fresh-history940|history940|seen940|seen970)-\d+)$/.test(k);
+  const owned = k => /^math-(?:grade|zy961|v1|diagnosis-v32|learn-v33|practice-v34|v5-progress|v51-evidence|ai52-history|proof61|v62-evidence|problem63|latest64|review65|language66|evidence(?:67|74|80|82|92|943)|lab81|ai84|study89|cycle90-(?:active|history)|probe91|assistance944|seen951|sub952|prev981-[1-6]|coach990-[1-6]|session970(?:-[1-6])?|(?:diag678|cycle679|word92[1-4]|transfer931|cross936|fresh939|fresh-result939|fresh-history940|history940|seen940|seen970)-\d+)$/.test(k);
   const area = k => owned(k) && !personal ? window.sessionStorage : window.localStorage;
   function warn(){
     failed=true;
@@ -100,7 +136,7 @@ function privacy980(){
 function initPrivacy980(){
   const label=schoolStore.personal?'個人裝置 · 保存在此瀏覽器':'共用裝置 · 暫存在本分頁';
   $('data980').innerHTML='<summary>學習資料設定｜'+label+'</summary>'+
-    '<p>題目、想法、AI 回答、提問與作答可能自動儲存。每個年級保留目前這題和上一題。照片只供目前頁面預覽，重新整理後需補選。不要輸入個資，使用外部 AI 請由成人操作。</p>'+
+    '<p>題目、想法、AI 回答、提問與作答可能自動儲存。每個年級保留目前這題和上一題，以及下次提問的提示程度。照片只供目前頁面預覽，重新整理後需補選。不要輸入個資，使用外部 AI 請由成人操作。</p>'+
     '<p>共用模式可在本分頁重新整理後繼續。使用完請按「結束並清除暫存」，避免瀏覽器還原分頁時看見內容。</p>'+
     '<p>個人模式會讀取並保存長期紀錄，含同一網址的舊版資料。新分頁預設使用共用模式。兩種模式分開存放，切換前請先完成目前操作。</p>'+
     btn(schoolStore.personal?'切回共用模式':'使用個人模式／讀取舊紀錄','schoolStore.changeMode()','secondary')+
@@ -647,7 +683,7 @@ say=speak5=speak64;kidSpeak=()=>speak64(app.innerText);
 function cancelVoice64(){let r=core64.recognition;core64.recognition=null;if(r)try{r.abort()}catch{}}
 new MutationObserver(()=>{stop64();cancelVoice64()}).observe(app,{childList:true});
 const cap64=backCapture343,res64=backRestore343;backCapture343=function(){let s=cap64();s.test61=backClone343(test61);return s};backRestore343=function(s){stop64();cancelVoice64();res64(s);test61=s.test61||null};
-const homeBase64=home5;function home64(){homeBase64();let g=app.querySelector('.kidgrid');let labels=['有一道題目不會做','請AI教我不懂的觀念','有個數學詞語不懂','學習新的數學觀念','試試自己會不會','小老師幫我找原因','用圖形和積木學數學'];[...g.querySelectorAll('button')].forEach((b,i)=>b.insertAdjacentHTML('beforeend','<small>'+labels[i]+'</small>'))};kidHome=home=home64;
+const homeBase64=home5;function home64(){homeBase64();let g=app.querySelector('.kidgrid');let labels=['有一道題目不會做','練習自己設計 AI 問題','有個數學詞語不懂','學習新的數學觀念','試試自己會不會','小老師幫我找原因','用圖形和積木學數學'];[...g.querySelectorAll('button')].forEach((b,i)=>b.insertAdjacentHTML('beforeend','<small>'+labels[i]+'</small>'))};kidHome=home=home64;
 
 
 const groups64=[['📖 看不懂題目',[0,1,2]],['🔢 不懂數字的關係',[3,4,5,6]],['✏️ 不知道怎麼算',[9,10,11,12]],['🧩 不懂數學觀念',[7,8,13,14]],['❌ 我算錯了',[15,16]],['🤔 不知道哪裡不懂',[17]]];
@@ -2286,10 +2322,245 @@ function sync9613(){gradeSelect9613.value=String(grade)}
 const set9613=setGradeKid;setGradeKid=function(g){set9613(Number(g));sync9613();zy961apply()};gradeSelect9613.addEventListener('change',()=>setGradeKid(gradeSelect9613.value));
 const restore9613=backRestore343;backRestore343=function(s){restore9613(s);sync9613();zy961apply()};
 sync9613();zy961apply();
-// v9.8.1: state-based student learning route; legacy tools remain accessible.
+// v9.9.0: state-based student learning route; legacy tools remain accessible.
 const legacy970=hub60, home970base=kidHome, key970='math-session970';
 const strategies980=['請畫圖給我看','請說簡單一點','為什麼這樣算','一次問我一題'];
 // One per-grade activity and one reversible previous activity. No image bytes or file names in storage.
+// V9.9.0. Keep the student's words separate from the original problem and the AI conversation.
+const modes990=['選一選','接著寫','自己問'];
+const examples990=[
+ [5,'我有 8 顆糖，送出 3 顆，還剩幾顆？','我看不懂「剩下」','畫出糖果，讓我自己圈'],
+ [14,'每盤有 4 顆蘋果，3 盤共有幾顆？','我分不清盤數和每盤的顆數','畫出空盤子，問我怎麼放'],
+ [22,'13 枝筆，每盒裝 4 枝，可以裝滿幾盒？','我不懂沒裝滿的那盒算不算','畫出盒子，讓我自己分'],
+ [41,'花圃長 8 公尺、寬 5 公尺，面積是多少？','我常把面積和周長弄混','用方格圖問我要數哪裡'],
+ [47,'小美喝了半杯水，又喝了同樣杯子的三分之一杯，共喝了幾杯？','我不懂為什麼要先通分','用兩張一樣大的圖讓我比較'],
+ [65,'小明 15 分鐘走 1 公里，平均時速是多少公里？','我不確定分鐘怎麼換成小時','用時間線引導我換單位']
+];
+// Transfer practice: the next example has a different story, so the learner must adapt the request.
+const transfer990=[
+ [4,'桌上有 5 本書，又放了 2 本，現在有幾本？','我不懂「又放了」的意思','畫出兩排書，讓我自己數'],
+ [16,'把 12 張卡片平分給 4 人，每人分到幾張？','我不懂怎樣才算平分','用圓點讓我試著分'],
+ [25,'一塊蛋糕平分成 6 份，吃了 2 份，吃了幾分之幾？','我會把全部和吃掉的份數寫反','畫一個空圓，問我怎麼分'],
+ [36,'半張紙和同一張紙的四分之二一樣大嗎？','我不懂數字不同為什麼一樣大','讓我用摺紙來檢查'],
+ [52,'三角形底 8 公分，高 5 公分，面積是多少？','我不懂為什麼要除以二','讓我試著拼兩個三角形'],
+ [62,'果汁和水的比是 2 比 3，倒入 6 杯果汁要加多少杯水？','我分不清哪個數字表示水','畫表格讓我自己填']
+];
+function example990(s){
+ return s.problem===transfer990[s.g-1][1]?transfer990[s.g-1]:examples990[s.g-1]
+}
+function level990(g){
+ const n=core64.read('math-coach990-'+g,0);
+ return [0,1,2].includes(n)?n:0
+}
+function coach990(s){
+ const base={mode:level990(s.g),stuck:'',help:'',own:'',choice:-1,review:false,hints:false,first:'',last:'',reflection:'',plan:'',usedHint:false};
+ const saved=s.coach;
+ if(!saved||typeof saved!=='object'||Array.isArray(saved))return s.coach=base;
+ for(const k in base)if(typeof saved[k]!==typeof base[k])saved[k]=base[k];
+ if(![0,1,2].includes(saved.mode))saved.mode=0;
+ if(!words990(saved))saved.review=false;
+ return saved
+}
+function start990(sample=false){
+ flow970.capture();
+ if($('photo981')?.dataset.loading){guide980('照片正在讀取，請稍候。');return}
+ if(sample){
+   const idx=+grade-1;
+   const [i,problem]=flow970.read()?.problem===examples990[idx][1]?transfer990[idx]:examples990[idx];
+   if(!new981(i))return;
+   flow970.state.problem=problem
+ }else if(!$('flow970'))flow970.state=flow970.read()||newSession980(+grade);
+ const s=flow970.state;
+ if(!hasTopic980(s)&&!s.draft){
+   s.phase='find';flow970.render();guide980('先放入一道題目，也可以用例題練習。');
+   $('guide980').insertAdjacentHTML('beforeend',btn('用例題練提問','start990(true)','secondary'));return
+ }
+ if(['diag','verify','report'].includes(s.phase))s.suspended=s.phase;
+ const c=coach990(s);
+ if(s.suspended==='report'&&s.sharedRound!==s.round)draft980(s);
+ if(s.phase!=='design')c.review=false;
+ s.phase='design';flow970.render();releasePics981()
+}
+function fields990(s){
+ if(!$('coach990'))return;
+ const c=coach990(s);
+ for(const key of ['stuck','help','own']){
+   const input=$('f970'+key);if(input)c[key]=input.value
+ }
+}
+function chooseMode990(mode){
+ flow970.capture();const c=coach990(flow970.state);
+ c.mode=mode;c.hints=false;c.review=false;flow970.render()
+}
+function showHint990(){
+ flow970.capture();const c=coach990(flow970.state);
+ c.hints=!c.hints;if(c.hints)c.usedHint=true;
+ flow970.render()
+}
+function options990(s){
+ const common=['我不知道第一步怎麼做','我不懂題目要找什麼','我不確定算式對不對'];
+ const focus=[s.thought.trim(),trouble63[s.reason],s.problem===example990(s)[1]?example990(s)[2]:''].filter(Boolean);
+ return {stuck:[...new Set([...focus,...common])].slice(0,4),help:['請畫圖讓我自己想','請只給第一個提示','請問我怎麼檢查']}
+}
+function choose990(key,i){
+ const f=$('f970'+key),s=flow970.state,v=options990(s)[key][i];
+ if(f.value.trim()&&f.value!==v&&!options990(s)[key].includes(f.value)&&!confirm('要用這一句換掉你寫的話嗎？'))return;
+ f.value=v;flow970.capture();light990(key);f.blur()
+}
+function light990(key){
+ const f=$('f970'+key);if(!f)return;
+ const items=options990(flow970.state)[key];
+ document.querySelectorAll('[data-pick990="'+key+'"]').forEach((b,i)=>b.setAttribute('aria-pressed',String(f.value===items[i])))
+}
+function compare990(i){
+ const s=flow970.state,c=coach990(s);c.choice=i;flow970.save();
+ const f=$('explain990');f.textContent=why990(i);
+ f.scrollIntoView({block:'nearest'});zy961schedule()
+}
+function why990(i){
+ return i===0?'只問答案，AI 可能把整題算完。再找找，哪一句有留一步給自己？':i===1?'你找到了！說出卡住的地方，再告訴 AI 怎麼幫忙，你就有機會自己試。':''
+}
+function demo990(s){
+ const [,problem,stuck,help]=example990(s),c=coach990(s);
+ const pair=[btn('答案是多少？','compare990(0)','secondary'),btn(esc(stuck+'。請'+help+'。'),'compare990(1)','secondary')];
+ if(s.g%2===0)pair.reverse();
+ return '<details class="demo990" '+(c.mode===0&&c.choice<0?'open':'')+'><summary>哪一句讓我自己想？</summary>'+
+ (s.problem===problem?'':'<p>例題　'+esc(problem)+'</p>')+pair.join('')+'<p id="explain990" role="status">'+esc(why990(c.choice))+'</p></details>'
+}
+function editor990(s,key,label,placeholder){
+ const c=coach990(s);
+ const chips=key!=='own'&&(c.mode===0||c.hints)?'<div class="picks990">'+options990(s)[key].map((x,i)=>
+   '<button type="button" data-pick990="'+key+'" aria-pressed="'+(c[key]===x)+'" onclick="choose990(\''+key+'\','+i+')">'+esc(x)+'</button>').join('')+'</div>':'';
+ return '<div class="field990"><div class="label990"><label for="f970'+key+'">'+label+'</label>'+btn('用說的','voice981("'+key+'")','talk990')+'</div>'+chips+
+  '<textarea id="f970'+key+'" rows="'+(key==='own'?4:2)+'" placeholder="'+esc(placeholder)+'">'+esc(c[key])+'</textarea></div>'
+}
+function sentence990(x){x=x.trim();return x&&x+(/[。！？?!…]$/.test(x)?'':'。')}
+function words990(c){return c.mode===2?c.own.trim():[c.stuck,c.help].map(sentence990).join('')}
+function direct990(text){
+ const x=text.replace(/\s/g,'').replace(/(?:不要|不用|別|不必|不可以|不要先|先不要|不能|不想)(?:直接|只|先)?(?:告訴我|給我|說出|說|公布|給|提供|報)?(?:正確)?答案(?:是多少)?/g,'');
+ return /(?:答案(?:是什麼|是多少|是幾)|(?:直接|只要|只需|快點)?(?:告訴我|給我|公布|報出|說出)(?:正確|最後的)?答案|幫我算(?:完|出答案)|直接算給我)/.test(x)
+}
+function focus990(text){return /我試|我算|我想|卡|不懂|不會|不知|不確定|分不清|搞混|為什麼|怎麼|哪裡|哪一|哪個|試過|想知道/.test(text.replace(/請問我|讓我|教我|幫我|給我/g,''))}
+function method990(text){return /圖|提示|例子|示範|舉例|一步|引導|簡單|比喻|比較|檢查|問我|讓我|表格|換個|換一|說明|解釋|積木|線段|提醒|驗算|不要.*答案|先別/.test(text)}
+function inspect990(){
+ flow970.capture();const s=flow970.state,c=coach990(s),q=words990(c);
+ const missing=c.mode===2?'own':!c.stuck.trim()?'stuck':'help';
+ const field=$('f970'+missing);
+ if(!/[\p{L}\p{N}]/u.test(field.value)||c.mode!==2&&!/[\p{L}\p{N}]/u.test(c.stuck)){
+   const key=c.mode!==2&&!/[\p{L}\p{N}]/u.test(c.stuck)?'stuck':missing;
+   $('tip990').textContent=key==='own'?'試著說說你想請 AI 做什麼。':key==='stuck'?'先選或說出一個不懂的地方。':'告訴 AI 你想要哪種幫忙。';
+   $('f970'+key).focus();return
+ }
+ if(!c.first)c.first=q;
+ c.review=true;flow970.render()
+}
+function revise990(){flow970.capture();coach990(flow970.state).review=false;flow970.render()}
+function preview990(s){
+ const c=coach990(s),q=words990(c);
+ const context=context980(s,true);
+ const base=s.draft.trim();
+ // Only substitute an intact block. Preserve hand-edited prompts, turns and imported work.
+ const title='我想這樣問：\n';
+ const block=title+q;
+ const previous=title+c.last;
+ if(base){
+   let result=base;
+   if(c.last&&base.includes(previous+'\n'))result=base.replace(previous+'\n',()=>block+'\n');
+   else if(c.last&&base.endsWith(previous))result=base.slice(0,-previous.length)+block;
+   else if(!base.endsWith(block))result+='\n\n'+block;
+   if(s.lastContext&&s.lastContext!==context&&context){
+     if(result.includes(s.lastContext))result=result.replace(s.lastContext,()=>context);
+     else if(!result.includes(context))result+='\n\n補充題目：\n'+context
+   }
+   return result
+ }
+ return ['我是國小'+s.g+'年級學生，請用繁體中文和我討論。',context,block,'先不要告訴我答案，等我自己試一步。'].filter(Boolean).join('\n')
+}
+function review990(s){
+ const c=coach990(s),q=words990(c),direct=direct990(q);
+ const vague=/^(?:這題|這一題|我|完全|還是|都|就是|真的|不懂|不會|不知道|怎麼辦|怎麼做|怎麼算|請幫我|請教我|[，。！？?!\s])+$/.test(q);
+ const same=c.mode!==2&&c.stuck.trim()===c.help.trim();
+ const cue=direct?'如果 AI 直接說出答案，你還能練什麼？把「給我答案」換成「給我一個提示」，再試一次。':
+   same?'兩句話一樣了。第二句換成你想要的幫忙，例如「請畫圖讓我看」。':
+   vague?'試著挑出一個看不懂的詞，再問「這個詞是什麼意思？可以舉例嗎？」':
+   c.mode===2&&!focus990(q)?'讀一遍，AI 能看出你卡在哪一步嗎？可以補上你試過的做法。':
+   !method990(q)?'你想讓 AI 怎麼幫？可以請它畫圖、舉例，或只問你一個小問題。':
+   '想像 AI 照著這句話回答。你接下來能自己做哪一步？';
+ return '<h2>我問清楚了嗎？</h2>'+
+   (c.first!==q?'<details><summary>比較我第一次的問法</summary><p class="my990">'+esc(c.first)+'</p></details>':'')+
+   '<p class="my990">'+esc(q)+'</p><div class="cue990"><strong>想一想</strong><p>'+esc(cue)+'</p></div>'+
+   '<p class="note">這是依照字詞給的小提醒，不會打分數。</p>'+
+   '<details><summary>看完整問題，檢查題目和個資</summary><div class="full990">'+esc(preview990(s))+'</div></details>'+
+   btn('回去改一句','revise990()',direct?'':'secondary')+
+   btn(direct?'仍然用這個問題':'用這個問題','apply990()',direct?'secondary':'')+
+   '<p class="note">下一頁可以修改和複製，還沒送給 AI。</p>'
+}
+function design990(s){
+ const c=coach990(s),n=c.mode;
+ const topic=s.problem.trim()||(s.photoKey?'我的照片題':s.i>=0?languageUnits[s.i][1]:s.thought||trouble63[s.reason]||s.attempt||'我的原題');
+ const header='<div id="coach990">';
+ if(c.review)return header+review990(s)+'</div>';
+ return header+'<h2>我來設計 AI 問題</h2>'+
+ '<div class="tabs990" role="group" aria-label="選擇提示多少">'+modes990.map((m,i)=>'<button aria-pressed="'+(n===i)+'" onclick="chooseMode990('+i+')">'+(i+1)+' '+m+'</button>').join('')+'</div>'+
+ '<p class="note">'+['點句子，再換成你的話。','自己補兩句，想不到再看提示。','用自己的話問，不用照格式。'][n]+'</p>'+
+ '<div class="problem990"><strong>我的題目</strong><p>'+esc(topic)+'</p><small>不用重打題目。</small></div>'+
+ '<div id="photo981" class="attachment981"></div>'+
+ (s.draft?'<details><summary>原來的問題和追問會保留</summary><div class="full990">'+esc(s.draft)+'</div></details>':'')+
+ (n===0?demo990(s):btn(c.hints?'收起提示':'給我一點提示','showHint990()','secondary hint990'))+
+ (n===2&&c.hints?'<div class="cue990">我試過什麼？哪裡不懂？我想請 AI 怎麼提醒我？</div>': '')+
+ (n===2?editor990(s,'own','我想問 AI','寫下你想問的話'):(editor990(s,'stuck','我卡在哪裡？','我不懂……')+editor990(s,'help','想請 AI 怎麼幫？','請你……')))+
+ '<div id="voiceStatus981" role="status" class="note"></div><p id="tip990" role="alert"></p>'+
+ btn('讀讀我的問題','inspect990()')+btn('回原題補充','enter981("find")','secondary')+
+ (s.draft?btn('回到原來的問題','enter981("reply")','secondary'):'')+'</div>'
+}
+function apply990(){
+ const s=flow970.state,c=coach990(s);
+ if(s.phase!=='design'||!c.review||!words990(c))return;
+ const q=words990(c);
+ s.draft=preview990(s);c.last=q;c.plan=modes990[c.mode];s.lastContext=context980(s,true);
+ s.baseThought=s.thought;s.replyOnly=false;s.draftOpen=false;s.phase='ask';c.review=false;c.reflection='';
+ const n=level990(s.g);
+ if(!direct990(q)&&c.stuck.trim()!==c.help.trim()&&((n===0&&c.mode===0&&c.choice===1)||(c.mode===1&&!c.usedHint&&method990(c.help)&&!options990(s).help.includes(c.help.trim())&&!options990(s).stuck.slice(-3).includes(c.stuck.trim())))){
+   core64.write('math-coach990-'+s.g,Math.max(n,c.mode+1))
+ }
+ flow970.render()
+}
+function transferPanel990(s){
+ const c=s.coach;
+ if(!c?.last)return '';
+ const level=level990(s.g);
+ const hint=level===2?'自己寫一句，說清楚哪裡卡住和想要的幫忙。':level===1?'先不看提示，用自己的話寫出卡住的地方和想要的幫忙。':'先找出哪句問法讓你自己想，再組出你的問題。';
+ return '<div class="intro990"><strong>下一題 · '+modes990[level]+'</strong><p>'+hint+'</p>'+
+  btn('換一道例題練提問','start990(true)','secondary')+'</div>'
+}
+function myQuestion990(s){
+ const c=s.coach;
+ if(!c?.last)return btn('我來設計 AI 問題','start990()','secondary');
+ return '<div class="record990"><strong>我的問法 · '+esc(c.plan)+'</strong><p class="my990">'+esc(c.last)+'</p>'+
+  (c.first!==c.last?'<details><summary>我最早怎麼問？</summary><p class="my990">'+esc(c.first)+'</p></details>':'')+
+  btn('再改改我的問法','start990()','secondary')+'</div>'
+}
+function reflect990(value){
+ flow970.capture();const s=flow970.state,c=coach990(s);
+ c.reflection=value;flow970.save();flow970.render();
+ const dest=value==='try'?$('try990'):$('f970reply');
+ dest?.scrollIntoView({block:'center'});dest?.focus({preventScroll:true})
+}
+function next990(s){
+ const v=s.coach?.reflection;
+ const msg=v==='fast'?'可以告訴 AI「先不要說答案」，再說你想自己做哪一步。':v==='stuck'?'選出最難懂的那一句，說說你想換哪種說法。':v==='try'?'先試一題，看自己能不能說出理由。':'';
+ return '<div class="reflect990"><h3>AI 的回答幫到我了嗎？</h3><div class="row981">'+
+ [['fast','太快給答案'],['stuck','還有不懂'],['try','我會試了']].map(([k,t])=>btn(t,'reflect990("'+k+'")',v===k?'':'secondary')).join('')+'</div>'+
+ (msg?'<p class="cue990">'+msg+'</p>':'')+'</div>'
+}
+function hubIntro990(s){
+ const n=level990(+grade);
+ return '<div class="intro990"><h3>自己設計 AI 問題</h3><p>'+['先比一比，再選句子。','這次試著自己接兩句。','試著不看提示，自己問！'][n]+'</p>'+
+ (meaningful981(s)&&(hasTopic980(s)||s.draft)?btn('用這一題練提問','start990()'):'')+
+ btn('用例題練提問','start990(true)',meaningful981(s)?'secondary':'')+
+ '<small>下次開新題會從「'+modes990[n]+'」開始。隨時能換。</small></div>'
+}
+
 const pics981=new Map();
 const id981=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
 const previousKey981=g=>'math-prev981-'+g;
@@ -2298,7 +2569,7 @@ function newSession980(g,i=-1){
     questions:[],rows:[],tests:[],results:[],help:false,turns:[],round:0,sharedRound:-1,
     sub:-1,reason:-1,attempt:'',answerText:'',photoKey:'',unclear:'',custom:'',extra:'',draftOpen:false,
     lastContext:'',baseThought:'',practice:-1,suspended:'',sources:[],support:'',replyOnly:false,showExtra:false,
-    diagnostics:[],rounds:[],meaning:'',relation:''}
+    diagnostics:[],rounds:[],meaning:'',relation:'',coach:null}
 }
 function hasTopic980(s){return s.i>=0||!!(s.problem.trim()||s.thought.trim()||s.photoKey||s.attempt.trim()||s.answerText.trim()||s.reason>=0||s.extra.trim()||s.support.trim())}
 function meaningful981(s){return !!(s&&(hasTopic980(s)||s.draft||s.reply||s.unclear||s.custom||s.turns.length||s.pending))}
@@ -2350,7 +2621,7 @@ function resumeWork981(){
 function updateTopic980(s,i,problem,thought){
   const unitChanged=i!==s.i,was=s.problem.trim(),now=problem.trim();
   const replace=unitChanged&&s.i>=0||!!(was&&was!==now&&!now.startsWith(was)&&!now.endsWith(was));
-  const reset=replace&&!!(s.draft||s.questions.length||s.turns.length||s.results.length||s.reply||s.tests.length||s.support);
+  const reset=replace&&!!(s.draft||s.coach||s.questions.length||s.turns.length||s.results.length||s.reply||s.tests.length||s.support);
   if(reset){
     if(s===flow970.state){keep981(s);cancelVoice64();if($('photo981'))delete $('photo981').dataset.loading}
     if(thought===s.baseThought)thought='';
@@ -2363,7 +2634,7 @@ function updateTopic980(s,i,problem,thought){
 function mark981(s,src){if(!s.sources.includes(src))s.sources.push(src)}
 function readFields980(s,root){
   if(!root)return;
-  const field=k=>root.querySelector('#f970'+k);
+  fields990(s);const field=k=>root.querySelector('#f970'+k);
   if(field('unit')){
     const before=s.i,problem=field('problem').value;
     const changed=problem!==s.problem;
@@ -2388,12 +2659,12 @@ function readFields980(s,root){
   }
   if($('practice980'))s.practice=+$('practice980').value
 }
-function viewKey981(s){return [s.id,s.phase,s.phase==='diag'?s.rows.length:s.phase==='verify'?s.results.length:s.turns.length,s.round].join('/')}
+function viewKey981(s){return [s.id,s.phase,s.phase==='design'&&!!s.coach?.review,s.phase==='diag'?s.rows.length:s.phase==='verify'?s.results.length:s.turns.length,s.round].join('/')}
 function restoreView981(snapshot){
   const latest=flow970.read();
   if(!latest||snapshot.id!==latest.id){kidHome();return}
   const prev=latest.phase;
-  if(['diag','verify','report'].includes(prev)&&['find','ask'].includes(snapshot.phase))latest.suspended=prev;
+  if(['diag','verify','report'].includes(prev)&&['find','ask','design'].includes(snapshot.phase))latest.suspended=prev;
   if(snapshot.phase==='diag'&&latest.questions[snapshot.rows.length]&&latest.questions[0]?.q===snapshot.questions[0]?.q){
     latest.rows=snapshot.rows;latest.questions=snapshot.questions;
     latest.pending=prev==='diag'&&snapshot.rows.length===flow970.state?.rows?.length?latest.pending:snapshot.pending;
@@ -2403,6 +2674,9 @@ function restoreView981(snapshot){
     latest.suspended='';latest.phase='verify'
   }else if(snapshot.phase==='report'&&latest.tests.length===latest.results.length&&latest.results.length){
     latest.phase='report';latest.suspended=''
+  }else if(snapshot.phase==='design'){
+    latest.phase='design';const c=coach990(latest);
+    c.review=!!snapshot.coach?.review&&!!words990(c);
   }else if(snapshot.phase==='find'||snapshot.phase==='ask'&&(latest.draft||latest.replyOnly)){
     latest.phase=snapshot.phase;
     if(latest.phase==='ask'&&prev==='find'&&hasTopic980(latest))draft980(latest)
@@ -2476,7 +2750,7 @@ function voice981(target='problem'){
       const hadText=!!field.value.trim();
       field.value+=(hadText?' ':'')+value;
       if(target==='problem')s.problem=field.value;
-      mark981(s,'語音');flow970.capture();message('已加到文字後面，請看看有沒有聽錯。')
+      mark981(s,'語音');flow970.capture();if(target==='help'||target==='stuck')light990(target);message('已加到文字後面，請看看有沒有聽錯。')
     };
     r.onerror=()=>{if(active()){message('這次沒有聽清楚，請再試一次或打字。');core64.recognition=null}};
     r.onend=()=>{if(active()){core64.recognition=null;if(box.textContent.startsWith('正在'))message('已停止聆聽，可以打字補充。')}};
@@ -2501,12 +2775,13 @@ function refreshSpec980(q){
   }else if(q.answerSpec&&q.answerSpec.kind!=='literal-or-value')registry945.set(q.q,q.answerSpec)
 }
 function restoreSession980(t,g){
-  if(!t||t.g!==g||!['find','diag','ask','verify','report'].includes(t.phase))return null;
+  if(!t||t.g!==g||!['find','diag','design','ask','verify','report'].includes(t.phase))return null;
   const s={...newSession980(g),...t};
   if(!['rows','tests','questions','results','turns'].every(k=>Array.isArray(s[k])))return null;
   if(!['problem','thought','draft','reply','pending'].every(k=>typeof s[k]==='string'))return null;
   if(s.i!==-1&&!languageUnits[s.i])return null;
   if(s.phase==='diag'&&!s.questions[s.rows.length]||s.phase==='verify'&&!s.tests[s.results.length])s.phase='find';
+  if(s.coach||s.phase==='design')coach990(s);
   if(t.version!==981){
     s.turns=s.turns.map(x=>typeof x==='string'?{question:x,reply:''}:x);
     s.version=981;if(!t.id)s.id='migrated-'+g;s.baseThought=s.thought;
@@ -2523,11 +2798,11 @@ function restoreSession980(t,g){
 
 
 
-function context980(s){
+function context980(s,student=!!s.coach?.last){
   const rows=s.rows.map(r=>'「'+r.q+'」我'+(r.actual==null?'還不知道':('答「'+r.actual+'」'+(r.ok?'，答對了':'，需要再檢查'))));
   return [
-    s.i>=0?'單元：'+languageUnits[s.i][1]:'請先幫我確認這題要學什麼。',
-    s.i>=0?'數量關係：'+rel66[s.i]:'',
+    s.i>=0?'單元：'+languageUnits[s.i][1]:student?'':'請先幫我確認這題要學什麼。',
+    !student&&s.i>=0?'數量關係：'+rel66[s.i]:'',
     s.problem.trim()?'原題：'+s.problem:'',
     s.photoKey?'我會另外附上題目照片。請先讀出題意、數字和單位讓我確認。沒看到圖或看不清楚時請詢問，不要猜。':'',
     s.attempt.trim()?'我試過：'+s.attempt:'',
@@ -2538,7 +2813,7 @@ function context980(s){
     s.i>=0&&s.sub>=0?'小觀念：'+(sub42list(s.i)[s.sub]?.[0]||'待確認'):'',
     s.extra.trim()?'補充：'+s.extra:'',
     s.support?'課堂線索，請先確認：'+s.support:'',
-    s.thought.trim()?'我的想法或困難：'+s.thought:'請先用一個簡單的例子，幫我找出卡住的地方。',
+    s.thought.trim()?'我的想法或困難：'+s.thought:student?'':'請先用一個簡單的例子，幫我找出卡住的地方。',
     rows.length?'剛才的小測驗（請先和我確認原因）：\n'+rows.join('\n'):''
   ].filter(Boolean).join('\n')
 }
@@ -2567,7 +2842,7 @@ function appendTurn980(s,question){
   s.turns.push(turn);
   s.draft+='\n\n第'+s.turns.length+'次追問\n'+(turn.reply?'我不懂的 AI 回答片段：'+turn.reply+'\n':'')+
     (turn.unclear?'我卡在這句：'+turn.unclear+'\n':'')+
-    '我想問：'+turn.question+'。請一次引導一步，等我回答。';
+    '我想問：'+sentence990(turn.question)+'請一次引導一步，等我回答。';
   s.reply='';s.unclear='';s.custom='';s.replyOnly=false;s.draftOpen=false
 }
 function answerField980(s,q,fn){
@@ -2641,7 +2916,7 @@ function find981(s){
     '<label>想問的小觀念<select id="f970sub"></select></label>'+
     '<label>再補充一句<textarea id="f970extra">'+esc(s.extra)+'</textarea></label>'+
     btn('幫我找題目線索','showClues981()','secondary')+'<p class="note" id="clues981"></p></details>'+
-    '<div class="next981">'+btn('直接準備AI問題','prepare970()')+
+    '<div class="next981">'+btn('我來設計 AI 問題','start990()')+btn('直接準備AI問題','prepare970()','secondary')+
     btn('幫我找出不懂的地方','diagnose970()','secondary')+
     btn('AI 教過了，我還是不懂','enter981("reply")','secondary')+'</div>'
 }
@@ -2650,11 +2925,17 @@ function followPanel981(s){
     '<div class="row981">'+btn('帶入選取的句子','selected981()','secondary')+btn('用說的補充','voice981("reply")','secondary')+'</div>'+
     '<div class="note" id="voiceStatus981" role="status"></div>'+
     '<label id="phrase981" '+(!s.unclear?'hidden':'')+'>我想問這一句<input id="f970unclear" value="'+esc(s.unclear)+'"></label>'+
-    '<div class="grid">'+strategies980.map((x,i)=>btn(x,'follow970('+i+')')).join('')+'</div>'+
-    '<details '+(s.custom?'open':'')+'><summary>更多問法，或自己寫追問</summary>'+
-    '<label>選一種問法<select id="ways981" onchange="$(\'f970custom\').value=this.value;flow970.capture()"><option value="">請選擇</option>'+
+    '<label>我還想問<textarea id="f970custom" placeholder="我還不懂……可以請你……">'+esc(s.custom)+'</textarea></label>'+btn('加入自己的追問','follow970(-1)')+btn('說出追問','voice981("custom")','secondary')+
+    '<details '+(s.coach?.last?'':'open')+'><summary>需要靈感？看看其他追問</summary><div class="grid">'+strategies980.map((x,i)=>btn(x,'follow970('+i+')','secondary')).join('')+'</div></details>'+
+    '<details><summary>更多問法，或自己寫追問</summary>'+
+    '<label>選一種問法<select id="ways981" onchange="putWay990(this)"><option value="">請選擇</option>'+
     follow60.map(x=>'<option>'+esc(x)+'</option>').join('')+'</select></label>'+
-    '<label>我還想問<textarea id="f970custom">'+esc(s.custom)+'</textarea></label>'+btn('加入自己的追問','follow970(-1)')+'</details>'
+    '</details>'
+}
+function putWay990(el){
+ const f=$('f970custom');
+ if(el.value&&(!f.value.trim()||confirm('要用這句話換掉你寫的追問嗎？'))){f.value=el.value;flow970.capture();f.focus()}
+ el.value=''
 }
 function selected981(){
   const f=$('f970reply'),part=f.value.slice(f.selectionStart,f.selectionEnd).trim();
@@ -2668,26 +2949,26 @@ function ask981(s,message){
     (s.i>=0?'<strong>'+esc(languageUnits[s.i][1])+'</strong>':'')+
     [s.problem,s.thought,trouble63[s.reason]].filter(Boolean).map(x=>'<div>'+esc(x)+'</div>').join('')+'</div>')+
     '<div id="photo981" class="attachment981"></div>'+
-    (only?'':'<details id="edit980" '+(s.draftOpen?'open':'')+'><summary>查看或修改完整AI問題</summary><textarea aria-label="完整 AI 問題" id="f970draft">'+esc(s.draft)+'</textarea></details>'+
+    (only?'':myQuestion990(s)+'<details id="edit980" '+(s.draftOpen?'open':'')+'><summary>查看或修改完整AI問題</summary><textarea aria-label="完整 AI 問題" id="f970draft">'+esc(s.draft)+'</textarea></details>'+
     '<div class="aiActions9618">'+btn('複製問題問AI','copy970()')+'<a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">由成人開啟 ChatGPT</a></div>')+
     '<p id="status970" aria-live="polite">'+esc(message)+'</p><p class="note">請由成人操作，貼上前先檢查有沒有個人資料。</p>'+
     (s.turns.length?'<details><summary>看我的 '+s.turns.length+' 次追問</summary>'+s.turns.map((t,k)=>'<p>第 '+(k+1)+' 次<br>'+esc(t.reply||'未附回答片段')+
       (t.unclear?'<br>不懂的句子：'+esc(t.unclear):'')+'<br>我想問：'+esc(t.question)+'</p>').join('')+'</details>':'')+
-    followPanel981(s)+
-    (only?'':(s.i<0?'<label>自己練習前，請選單元<select id="practice980">'+unitList980(s)+'</select></label>':'')+
-      btn(s.suspended==='verify'?'繼續剛才的練習':s.suspended==='diag'?'接著做小測驗':'我想自己試試看','verify970()'))+
+    (only?'':next990(s))+followPanel981(s)+
+    (only?'':'<div id="try990" tabindex="-1">'+(s.i<0?'<label>自己練習前，請選單元<select id="practice980">'+unitList980(s)+'</select></label>':'')+
+      btn(s.suspended==='verify'?'繼續剛才的練習':s.suspended==='diag'?'接著做小測驗':'我想自己試試看','verify970()')+'</div>')+
     btn(only?'補上原題':'修改問題','enter981("find")','secondary')+
-    (only?'':btn('帶到 AI 工作室','studio981()','secondary'))
+    (only?'':btn('帶到 AI 工作室','studio981()','secondary'))+(only?'':transferPanel990(s))
 }
 function summary981(s){
-  return (s.i>=0?languageUnits[s.i][1]:'我的問題')+' · '+({find:'整理題目',diag:'小測驗',ask:'問 AI',verify:'自己試',report:'看結果'}[s.phase])+
+  return (s.i>=0?languageUnits[s.i][1]:'我的問題')+' · '+({find:'整理題目',design:'設計 AI 問題',diag:'小測驗',ask:'問 AI',verify:'自己試',report:'看結果'}[s.phase])+
     (s.turns.length?' · 已追問 '+s.turns.length+' 次':'')+(s.photoKey?' · 有照片題':'')
 }
 function hub970(){
   const s=flow970.read();
-  app.innerHTML='<section id="hub981"><h2>學會問AI老師</h2><p>找問題 → 問 AI → 試試看</p>'+
+  app.innerHTML='<section id="hub981"><h2>學會問AI老師</h2><p>找問題 → 問 AI → 試試看</p>'+hubIntro990(s)+
     (meaningful981(s)?'<p class="note">'+esc(summary981(s))+'</p>'+btn('繼續這一題','enter981()')+btn('補充題目或照片','enter981("find")','secondary'):
-      btn('開始學習','enter981("find")'))+
+      btn('用我的題目開始學習','enter981("find")'))+
     btn('AI 教過了，我還是不懂','enter981("reply")','secondary')+
     (meaningful981(s)?btn('開新題','flow970.start()','secondary'):'')+
     (old981()?btn('切換上一題','switch981()','secondary'):'')+
@@ -2821,7 +3102,7 @@ const flow970={
     const s=this.state;if(!s)return;
     review943=false;
     for(const q of [...s.tests,...s.questions])refreshSpec980(q);
-    const n=['find','diag'].includes(s.phase)?1:s.phase==='ask'?2:3;
+    const n=['find','diag'].includes(s.phase)?1:['design','ask'].includes(s.phase)?2:3;
     app.innerHTML='<section id="flow970"><div class="steps970" aria-label="學習步驟">'+
       ['找問題','問AI','試試看'].map((x,j)=>'<span '+(j+1===n?'aria-current="step"':'')+'>'+ (j+1)+' '+x+'</span>').join('')+
       '</div><div id="body970"></div></section>';
@@ -2842,6 +3123,9 @@ const flow970={
         (q.model?.q===q.q?visual80(q.model,0):'')+
         (q.b==null?answerField980(s,q,'answer970'):options980(q).map(v=>btn(esc(String(v)),'answer970('+JSON.stringify(String(v))+')','choice')).join(''))+
         btn('我不知道','answer970(null)','secondary')
+    }else if(s.phase==='design'){
+      b.innerHTML=design990(s);renderPhoto981(s);
+      for(const k of ['stuck','help'])if($('f970'+k))$('f970'+k).oninput=()=>light990(k)
     }else if(s.phase==='ask'){
       b.innerHTML=ask981(s,message);renderPhoto981(s);
       if($('practice980'))$('practice980').value=String(s.practice);
@@ -2866,7 +3150,7 @@ const flow970={
           const q=s.tests[i],u=q.answerSpec?.unit||'';
           return '<details><summary>'+esc(r.q+'｜'+(r.ok?(r.help?'提示後答對':r.prior?'複習答對':'答對'):r.actual==null?'還不知道':'再練習'))+'</summary>'+
             visual80(q,2)+'<p>'+esc('你的答案：'+(r.actual??'不知道')+'；正確答案：'+q.a+u)+'</p></details>'
-        }).join('')+btn('再問AI','prepare970()')+btn('換新題','verify970()')
+        }).join('')+btn('再問AI','prepare970()')+btn('換新題','verify970()')+transferPanel990(s)
     }
     if(s.phase==='verify'||s.phase==='diag'||s.phase==='report'){
       b.insertAdjacentHTML('beforeend',btn('回原題補充','enter981("find")','secondary')+
@@ -2931,7 +3215,9 @@ function follow970(i){
   flow970.capture();const s=flow970.state;
   if(!hasTopic980(s)&&!s.draft&&!s.reply.trim()&&!s.unclear.trim()){guide980('請貼上想問的 AI 回答，或補上原題。');return}
   const question=i<0?s.custom.trim():strategies980[i];if(!question){guide980('選一種問法，或自己寫一句想問的話。');return}
+  if(i>=0&&s.custom.trim()&&!confirm('你已經寫了追問，要換成剛選的句子嗎？'))return;
   appendTurn980(s,question);
+  if(s.coach)s.coach.reflection='';
   flow970.render('第 '+s.turns.length+' 次追問已加入。請重新複製，再由成人貼給 AI。')
 }
 
@@ -3025,6 +3311,16 @@ function flowChecks980(){
   const restored=restoreSession980(JSON.parse(JSON.stringify(demo)),3);
   check('還原題目識別、語音文字和追問片段',restored.id===demo.id&&restored.turns[0].unclear==='餘數'&&restored.sources.includes('語音'));
   check('隔離不同年級及上一題',!restoreSession980(demo,4)&&schoolStore.owned(previousKey981(3))&&previousKey981(3)!==previousKey981(4));
+  const challenge=newSession980(3,22);
+  challenge.problem='鉛筆分盒';const practice=coach990(challenge);
+  practice.mode=2;practice.own='我分不清滿盒和剩下的筆，請畫圖。';
+  challenge.draft=preview990(challenge);practice.last=practice.own;
+  challenge.reply='畫四個格子';appendTurn980(challenge,'格子表示什麼');
+  practice.own='請先問我怎麼分組。';
+  const revised=preview990(challenge);
+  check('改寫提問保留原題和追問',revised.includes('鉛筆分盒')&&revised.includes('格子表示什麼')&&revised.includes(practice.own)&&!revised.includes(practice.last));
+  check('提問練習分辨索取答案和拒絕答案',direct990('直接給我答案')&&!direct990('請不要給我答案'));
+  check('提示程度隨學習紀錄清除',schoolStore.owned('math-coach990-1')&&schoolStore.owned('math-coach990-6'));
   const legacy=restoreSession980({g:3,i:22,phase:'ask',draft:'舊草稿',version:980,turns:['換一種方法']},3);
   check('沿用舊版草稿與追問',legacy.version===981&&legacy.draft==='舊草稿'&&legacy.turns[0].question==='換一種方法');
   return out
