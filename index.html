@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.9.0</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.9.4</title>
 <style>.aiActions9618{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:8px 0}.aiActions9618>button{margin:0;min-width:0;flex:1 1 auto}.aiActions9618>a{min-width:0;flex:1 1 auto;text-align:center;overflow-wrap:anywhere;line-height:1.4}@media(max-width:600px){.aiActions9618{gap:5px}.aiActions9618>button,.aiActions9618>a{font-size:14px;padding:8px 4px}}</style><style>*{box-sizing:border-box}body{margin:0;background:#f0f5fa;color:#18334a;font:18px/1.65 system-ui,sans-serif}header{background:#164e63;color:white;padding:20px}header h1{margin:0;font-size:26px}main{max-width:1100px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}button,select,input,textarea{font:inherit;border-radius:10px;padding:10px;border:1px solid #a7c0cc}button{background:#087e8b;color:white;border:0;cursor:pointer}button.secondary{background:#e1edf4;color:#173b52}button:focus-visible{outline:3px solid orange}button:disabled{opacity:.5}section,.panel{background:white;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px #1232}h2,h3{line-height:1.3}label{display:block;margin:12px 0 4px;font-weight:bold}textarea,input,select{width:100%;background:white;color:#18334a}textarea{min-height:90px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.grid button{min-height:65px}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.note{color:#496579;font-size:15px}.visual{padding:15px;background:#eef8fc;border-radius:12px;overflow:auto}.dots{display:flex;flex-wrap:wrap;gap:6px}.dot{display:inline-block;width:25px;height:25px;background:#38a3a5;border-radius:50%}.bar{height:28px;background:#60a5fa;border-radius:5px;margin:8px 0;color:#102a43;text-align:center}.bad{color:#a33}.good{color:#08745c}progress{width:100%}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;font:inherit} @media(max-width:600px){main{padding:10px}section{padding:14px}header h1{font-size:21px}body{font-size:17px}}body[data-grade=low],body[data-grade=mid]{font-size:inherit}.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#e1edf4;color:#173b52;min-height:54px}.kidgrid button{min-height:100px;font-size:1.2em}button{min-height:48px}section button{margin:4px}body[data-grade=low] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){main{padding:8px}section{padding:14px}.kidgrid button{min-height:90px}} input[type=checkbox],input[type=radio]{width:auto;min-width:20px;min-height:20px;vertical-align:middle;margin-right:8px}button{touch-action:manipulation;overflow-wrap:anywhere}textarea{font-size:inherit} .kidgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kidgrid small{display:block;font-size:.68em;font-weight:normal;margin-top:5px}.step64{color:#164e63;font-weight:bold}.summary64{background:#eef8fc;padding:12px;border-radius:12px}details summary{cursor:pointer;padding:10px 0}body[data-grade=low] .choice{font-size:1.05em} @media(max-width:480px){.kidgrid button{font-size:1em;padding:8px}nav button{font-size:.8em}section{overflow-wrap:anywhere}} .study680{border:1px solid #b5cbd6;border-radius:12px;padding:12px;margin:12px 0}.study680 button{display:block;width:calc(100% - 8px);text-align:left}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #087e8b;outline-offset:2px}
 .voice681,.voice681settings{position:fixed;bottom:12px;right:12px;z-index:9999;background:#fff;color:#163747;border:2px solid #16818a;border-radius:14px;padding:12px;max-width:min(420px,94vw);box-shadow:0 4px 20px #0003}.voice681settings{bottom:120px;max-height:70vh;overflow:auto}.voice681settings label{display:block;margin:8px 0}.voice681settings input[type=checkbox]{width:auto}.voice681 button,.voice681settings button{margin:3px}.voice681 p{margin:6px 0}
 .flow86 .card{border:1px solid #b9d5dd;border-radius:12px;padding:14px;margin:12px 0}.flow86 button{margin:4px;min-height:44px}.flow86 h3{margin:0 0 8px}@media(max-width:600px){.flow86 button{width:100%;margin:4px 0}}
@@ -84,9 +84,175 @@
 #hub981{max-width:850px;margin:auto}
 @media(max-width:475px){#flow970 #coach990 .tabs990 button{font-size:16px}#flow970 #coach990 .tabs990{gap:0}#coach990 .problem990,.intro990,.record990,.cue990{padding:10px 12px}}
 
-</style></head><body><header><h1>🌱 AI 數學小老師 v9.9.0</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
+#lab991,.list991{--deep:#153f56;--aqua:#006f68;--line:#ccdfdf;--mist:#e8f5f2;--text:#234359;--ink:#164e63;color:var(--text);font-size:20px;line-height:1.48;overflow-wrap:anywhere}
+#lab991{padding:clamp(12px,2vw,25px);scroll-margin:8px}
+#lab991 button,.list991 button{font:inherit;font-size:18px;line-height:1.3;font-weight:650;min-height:46px;background:var(--aqua);color:#fff;border-radius:12px;padding:10px 14px;margin:0;touch-action:manipulation}
+#lab991 button:disabled{opacity:.42}
+#lab991 button:hover:not(:disabled),.list991 button:hover{filter:brightness(.94)}
+#lab991 button:focus-visible,.list991 button:focus-visible{outline:3px solid #ec9230;outline-offset:2px}
+#lab991 .secondary,#lab991 .lite991{background:#eaf2f6;color:var(--ink)}
+#lab991 h2,#lab991 h3,#lab991 p,#lab991 label{margin:0;line-height:1.45}
+#lab991 h2{font-size:clamp(24px,3.1vw,33px)}
+#lab991 h3{font-size:21px;font-weight:800;color:var(--deep)}
+#lab991 small,.list991 small{font-size:16px;color:#426479;line-height:1.5}
+.top991,.caption991,.cap991,.foot991,.tools991,.slide991,#stages991,#types991,#answers991{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.top991{margin-bottom:16px}
+.top991 button{flex-shrink:0}
+.spread991{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(310px,1fr);gap:18px;align-items:start}
+.visual991,.box991,.item991{border:1.5px solid var(--line);border-radius:18px;overflow:hidden;background:white}
+.visual991{background:linear-gradient(165deg,#edfaf6,#f7fafc 62%);box-shadow:0 4px 12px #123e5110}
+.cap991{padding:15px 18px 0;flex-wrap:wrap;color:var(--aqua)}
+#lab991 #types991 button,#lab991 #answers991 button{background:white;border:1px solid #91bebb;color:#125e61;flex:1;padding:8px 13px}
+#types991 button{white-space:nowrap}
+#lab991 #types991 button[aria-pressed=true],#lab991 #answers991 button[data-mark=ok]{background:var(--aqua);color:#fff;border-color:var(--aqua)}
+#lab991 #answers991 button[data-mark=retry]{background:#ffedcf;color:#8e3918;border-color:#bc6639}
+#lab991 #story991{margin:10px 18px 6px;font-weight:700;font-size:21px}
+#scene991{position:relative;max-width:530px;margin:0 auto;background-image:radial-gradient(#2d736612 1px,transparent 1.5px);background-size:16px 16px}
+#scene991 svg{width:100%;max-width:100%;display:block;aspect-ratio:400/236;height:auto;font-family:system-ui,sans-serif;overflow:visible;background:none;margin:0;border:0;box-shadow:none;padding:0}
+#formula991{font-size:clamp(19px,2vw,25px);text-align:center;color:var(--deep);font-weight:750;line-height:1.35;padding:8px 6px 16px;font-variant-numeric:tabular-nums}
+.desc991,.tools991{background:white;padding:13px 16px 0}
+#stages991{background:#edf3f7;border-radius:12px;padding:4px;gap:2px}
+#lab991 #stages991 button{background:transparent;color:#31536b;padding:6px 1px;flex:1;min-height:44px}
+#lab991 #stages991 button[aria-pressed=true]{color:white;background:var(--deep)}
+#lab991 #detail991{padding:14px 0 3px;min-height:77px;color:#123a4c}
+.tools991{padding:12px 16px 16px}
+#lab991 .tools991 button{padding:8px 4px;flex:1}
+#lab991 .tools991 #play991{flex:1.42}
+.activity991{display:grid;gap:13px}
+.box991{padding:16px 17px}
+#lab991 .caption991 label{font-size:18px}
+#value991{font-size:19px;font-weight:750;color:#075950;background:#dcf4ee;border-radius:10px;padding:4px 9px;white-space:nowrap}
+.slide991{margin-top:9px;gap:14px}
+#lab991 .slide991 button{flex:0 0 46px;padding:0;font-size:26px}
+#lab991 input[type=range]{flex:1;min-width:0;width:100%;accent-color:#07786c;margin:0;padding:0;cursor:pointer;min-height:44px}
+#lab991 #question991{font-size:19px;margin:6px 0 12px}
+#answers991{align-items:stretch}
+#lab991 #result991:not(:empty){font-size:18px;color:#104e50;background:#edf8f6;padding:10px 12px;border-radius:10px;margin-top:10px}
+.ask991{background:#fff8e9;border-color:#eed9aa}
+#lab991 .ask991 h3{color:#854620}
+#lab991 .ask991 label{font-size:18px;margin:4px 0;font-weight:500}
+#lab991 textarea{font:inherit;font-size:18px;min-height:77px;display:block;resize:vertical;margin:8px 0;padding:9px 11px}
+#lab991 .ask991 button{background:#174f64;display:block;width:100%;margin:10px 0 6px}
+#lab991 .foot991{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+#lab991 summary{padding:16px 0 0;color:#325b70;font-size:17px;cursor:pointer}
+.list991{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,410px),1fr));gap:10px;margin-top:16px}
+.list991 .item991{display:flex;align-items:center;gap:8px;padding:8px 10px 8px 2px}
+.list991 button.title991{display:grid;text-align:left;flex:1;background:white;color:var(--deep);padding:7px 8px;font-size:19px;gap:2px}
+.list991 button.title991 small{font-weight:500}
+.list991 .item991>button:last-child{white-space:nowrap;padding:10px}
+@keyframes appear991{from{transform:translateY(-6px) scale(.95);opacity:.2}to{transform:none;opacity:1}}
+@keyframes drop991{from{transform:translate(var(--dx),var(--dy))}to{transform:translate(0,0)}}
+@keyframes draw991{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes rotate991{from{transform:rotate(0deg)}to{transform:rotate(var(--turn))}}
+@keyframes fill991{from{transform:scaleY(.02)}to{transform:scaleY(1)}}
+#scene991 .pop991{transform-box:fill-box;transform-origin:center;animation:appear991 .37s var(--delay) backwards}
+#scene991 .shift991{animation:drop991 .7s cubic-bezier(.28,.66,.36,1) var(--delay) backwards}
+#scene991 .trace991{stroke-dasharray:1;animation:draw991 1.7s ease-in-out}
+#scene991 .arm991,#scene991 .hand991{transform-origin:200px 169px;transform:rotate(var(--turn));animation:rotate991 1.1s ease-in-out}
+#scene991 .hand991{transform-origin:121px 116px;animation-duration:2.1s}
+#scene991 .fill991{transform-origin:0 200px;animation:fill991 .95s ease-out}
+@media(prefers-reduced-motion:reduce){#scene991 *{animation:none!important}}
+@media(max-width:850px){.spread991{grid-template-columns:minmax(0,1fr);gap:12px}.top991{margin-bottom:10px}#lab991 .activity991{gap:12px}#lab991 #detail991{min-height:0}}
+@media(max-width:540px){#lab991,.list991{font-size:18px}#lab991 .tools991 button,#lab991 #types991 button,#lab991 #stages991 button{font-size:16px}#lab991 #types991 button{padding:6px 8px}#lab991 .cap991{padding:11px 10px 0;gap:5px}#lab991 #story991{margin:9px 10px 4px;font-size:18px}#lab991 .desc991{padding:10px 9px 0}#lab991 .tools991{padding:8px 9px 11px;gap:5px}#lab991 .box991{padding:13px}#lab991 #detail991{padding:10px 2px 4px}#lab991 .top991 button{padding:8px}#lab991 .top991 small{font-size:15px}#formula991{padding:7px 4px 11px}#lab991 .caption991 label,#lab991 #value991{font-size:17px}}
+#scene991.drag991 *{animation:none!important}
+#lab991 #labRead991{white-space:nowrap}
+@media(max-width:850px){
+ #lab991 .spread991{display:flex;flex-direction:column;align-items:stretch}
+ #lab991 .visual991,#lab991 .activity991{display:contents}
+ #lab991 .cap991{border-radius:15px 15px 0 0;background:#eaf7f3;padding:12px;order:0}
+ #lab991 #story991{margin:0;background:#eaf7f3;padding:4px 12px 6px;order:1}
+ #lab991 #scene991{order:2;width:100%;background-color:#f4faf9}
+ #lab991 #formula991{order:3;background:#f4faf9}
+ #lab991 .activity991 .box991:first-child{order:4;background:#f4faf9;border:0;border-radius:0 0 15px 15px;padding:5px 12px 10px}
+ #lab991 .desc991{order:5;padding:12px 0 0}
+ #lab991 .tools991{order:6;padding:12px 0 0}
+ #lab991 .activity991 .box991:not(:first-child){order:7;margin-top:14px}
+ #lab991 .spread991{gap:0}
+ #lab991 .slide991{margin-top:3px}
+}
+
+#lab991:is([data-grade="4"],[data-grade="5"]) .visual991{background:linear-gradient(145deg,#edf8fa,#f2f6fc 67%)}
+#lab991:is([data-grade="4"],[data-grade="5"]) .cap991{color:#1f517b}
+#lab991:is([data-grade="4"],[data-grade="5"]) .caption991{flex-wrap:wrap}
+#lab991:is([data-grade="4"],[data-grade="5"]) #types991{flex-wrap:wrap}
+#lab991:is([data-grade="4"],[data-grade="5"]) #types991 button{padding:8px 10px;white-space:nowrap}
+#lab991:is([data-grade="4"],[data-grade="5"]) #stages991 button{font-size:clamp(16px,1.4vw,18px)}
+#lab991:is([data-grade="4"],[data-grade="5"]) .ask991 details{font-size:17px;color:#745323;margin:4px 0 8px}
+#lab991:is([data-grade="4"],[data-grade="5"]) .ask991 summary{padding:5px 0;font-weight:bold}
+#lab991:is([data-grade="4"],[data-grade="5"]) .ask991 p{padding:5px 0}
+#scene991[data-arc]{touch-action:none;cursor:crosshair;user-select:none}
+#scene991[data-arc]:active{cursor:grabbing}
+@keyframes rotateGrid992{from{transform:rotate(0deg)}to{transform:rotate(90deg)}}
+@keyframes fold992{0%,15%{transform:scaleX(1)}100%{transform:scaleX(-1)}}
+@keyframes up992{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+#scene991 .rotate992{transform-origin:200px 121px;transform:rotate(90deg);animation:rotateGrid992 1.2s ease-in-out}
+#scene991 .fold992{transform-origin:200px 0;transform:scaleX(-1);animation:fold992 2s ease-in-out}
+#scene991 .ray992{transform-origin:200px 190px;transform:rotate(var(--turn));animation:rotate991 1.3s ease-out}
+#scene991 .grow992{transform-origin:0 185px;animation:up992 .75s var(--delay) backwards}
+#scene991.drag991 *{animation:none!important}
+@media(max-width:530px){#lab991:is([data-grade="4"],[data-grade="5"]) #types991{gap:5px}#lab991:is([data-grade="4"],[data-grade="5"]) #types991 button{font-size:16px;padding:8px}#lab991:is([data-grade="4"],[data-grade="5"]) .cap991{flex-direction:column;align-items:flex-start}#lab991:is([data-grade="4"],[data-grade="5"]) #types991:empty{display:none}#lab991:is([data-grade="4"],[data-grade="5"]) #types991:not(:empty){width:100%}}
+.list991 .item991.card992{display:grid;grid-template-columns:1fr auto;gap:5px;padding:10px;align-content:start}
+.card992 .picks992{display:flex;grid-column:1/-1;flex-wrap:wrap;gap:6px}
+.list991 .picks992 button{background:#e8f5f2;color:#075d59;border:1px solid #b7dcd8;min-height:44px;font-size:17px;padding:6px 10px}
+.list991 .card992 .title991{font-size:21px}
+#pick992{font-size:17px;margin:9px 2px;color:#28536b}
+section:has(#pick992)>.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}
+section:has(#pick992)>.grid button{font-size:20px;min-height:48px;padding:7px 0;margin:0;min-width:0}
+section:has(#pick992) #lsearch{font-size:20px;padding:10px}
+@media(max-width:690px){section:has(#pick992)>.grid{grid-template-columns:repeat(3,minmax(0,1fr))}section:has(#pick992)>.grid button{font-size:18px}}
+#lab991[data-grade="5"] #types991 button{white-space:normal;min-width:max-content}
+#lab991[data-grade="5"] #types991{gap:6px}
+#lab991[data-grade="5"] #scene991.tap993{cursor:crosshair;touch-action:manipulation}
+#lab991[data-grade="5"] .visual991{background:linear-gradient(150deg,#f0faf6,#e9f2fd)}
+#lab991[data-grade="5"] .ref993{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:8px}
+#lab991 .ref993 button{padding:6px 10px;font-size:16px;min-height:44px}
+#lab991 .ref993 button[hidden]{display:none}
+#lab991 #compare993{font-size:16px;line-height:1.55;flex:1;min-width:126px;color:#264b64}
+#lab991 #touch993:not(:empty){display:block;font-size:17px;text-align:center;color:#075d59;font-weight:650;padding:2px 8px 7px}
+#lab991 #touch993:empty{display:none}
+#lab991 #touch993{order:3;background:#f4faf9}
+#lab991[data-grade="5"] #formula991{padding-bottom:9px}
+@keyframes turn993{from{transform:rotate(0deg)}to{transform:rotate(180deg)}}
+@keyframes mirror993{0%,10%{transform:scaleX(1)}100%{transform:scaleX(-1)}}
+#scene991 .turn993{transform:rotate(180deg);animation:turn993 1.3s cubic-bezier(.42,0,.18,1)}
+#scene991 .fold993{transform-origin:200px 0;transform:scaleX(-1);animation:mirror993 1.5s ease-in-out}
+#scene991 .water993{transform-origin:0 var(--y);animation:up992 .85s var(--delay) backwards}
+@media(max-width:550px){#lab991[data-grade="5"] #types991 button{font-size:16px;min-width:0;flex:auto}#lab991[data-grade="5"] #types991{width:100%}#lab991[data-grade="5"] #stages991 button{font-size:16px}}
+@keyframes widen993{0%,100%{transform:scale(1)}22%,72%{transform:scale(.64)}}
+#scene991 .wide993{transform-origin:200px 118px;animation:widen993 1.3s ease-in-out}
+#lab991[data-grade="5"] #types991{width:100%;display:flex;gap:5px}
+#lab991[data-grade="5"] #types991 button{font-size:17px;flex:auto;min-width:0;padding:8px}
+#lab991[data-grade="5"] .cap991{gap:8px}
+#lab991[data-grade="5"] .cap991 strong{font-size:17px;color:#29657c}
+#lab991 #meaning994{order:1;padding:9px 18px 0;color:#17524f;font-size:18px;line-height:1.5}
+#lab991 #meaning994 b{font-weight:750}
+#lab991[data-grade="5"] #story991{margin-top:6px}
+#lab991 #check994[data-ai="true"]{background:#f3f6ff;border-color:#ced9ee}
+#lab991 #check994[data-ai="true"] h3{color:#304889}
+#lab991 #check994 small{font-size:16px;display:block}
+#lab991 #check994 small[hidden]{display:none}
+#lab991 .dragPoint994{touch-action:pan-y;cursor:ew-resize;user-select:none}
+.list991 .picks992 button.match994{background:#075e65;color:#fff}
+.list991 .picks992 button.challenge994:not(.match994){background:#f0f3ff;color:#294581;border-color:#c7d1f3}
+.list991 .picks992 button.challenge994:before{content:'✦ ';font-size:15px}
+#lab991[data-grade="5"] #types991 button:last-child:before{content:'✦ ';font-size:15px}
+@keyframes diag994{0%,8%{transform:rotate(var(--a)) scaleY(1) rotate(calc(-1 * var(--a)))}100%{transform:rotate(var(--a)) scaleY(-1) rotate(calc(-1 * var(--a)))}}
+#scene991 .diag994{transform-origin:var(--u) var(--v);transform:rotate(var(--a)) scaleY(-1) rotate(calc(-1 * var(--a)));animation:diag994 1.35s ease-in-out}
+@media(max-width:850px){
+ #lab991[data-grade="5"] #meaning994{background:#eaf7f3;padding:6px 12px;font-size:17px}
+ #lab991[data-grade="5"] #story991{margin:0}
+ #lab991[data-grade="5"] #types991 button{font-size:16px;padding:7px 6px}
+}
+/* On narrow screens the playback controls and current explanation stay with the diagram. */
+@media(max-width:850px){
+ #lab991[data-grade="5"] .tools991{order:3;padding:6px 9px 8px;background:#f4faf9}
+ #lab991[data-grade="5"] .desc991{order:4;padding:0 8px;background:#f4faf9}
+ #lab991[data-grade="5"] .activity991 .box991:first-child{order:5;border-top:1px solid #d6e9e8;padding-top:10px}
+ #lab991[data-grade="5"] #detail991{padding:8px 3px 10px}
+}
+</style></head><body><header><h1>🌱 AI 數學小老師 v9.9.4</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
 'use strict';
-// v9.9.0 • All learning records share one storage policy. Voice files/preferences stay separate.
+// v9.9.4 • All learning records share one storage policy. Voice files/preferences stay separate.
 const schoolStore = (() => {
   const modeKey = 'math-v980-device', memory = new Map();
   let personal = false, failed = false;
@@ -255,11 +421,11 @@ function langCalc(){let v=$('langAns').value.trim();if(v!==''&&Number(v)===langR
 function langAI(){question=langStory();topic=[2,3,4,5][lc[0]];aiContext='數學語言學習：'+['理解生活情境','找出未知量','選擇運算','計算'][ls]+'。請先解釋詞語與數量關係，不要只靠關鍵字。';openKidAI()}
 kidHome();
 
-const languageUnits=[["1", "數數與順序", "每件東西數一次；第幾個是位置", "幾個、第幾個、排隊", "排隊有5人，小美排第2", "第2表示什麼？", "位置", "全部有2人", "共5人，第2位", "第幾個不等於共有幾個"], ["1", "數的大小", "比較兩個數量", "多、少、一樣多", "甲有7顆，乙有5顆", "誰比較多？", "甲", "乙", "7＞5", "不能只看物品大小"], ["1", "位值", "十個一可以換成一個十", "個位、十位、成束", "23枝筆分成2束十枝和3枝", "2代表多少？", "20", "2", "23＝20＋3", "數字的位置會改變它的值"], ["1", "分解與合成", "全部可以分成幾部分", "分成、合起來", "8顆糖分成5顆和3顆", "全部有多少？", "8", "5", "5＋3＝8", "分開不代表總數改變"], ["1", "加法", "合併部分或求增加後的量", "又買、收到、共有、增加", "原有5顆又收到3顆", "現在要怎麼算？", "5＋3", "5－3", "5＋3＝8", "看到多不一定用加法"], ["1", "減法", "求剩下、差距或未知部分", "拿走、剩下、相差、還缺", "8顆吃掉3顆", "剩下怎麼算？", "8－3", "8＋3", "8－3＝5", "看到剩下也要確認未知量"], ["1", "等號", "左右兩邊的值相同", "一樣多、相等", "3＋2與4＋1", "兩邊是否相等？", "相等", "不相等", "3＋2＝4＋1", "等號不只是寫答案的記號"], ["1", "錢幣", "用幣值表示金額", "元、付錢、找錢", "兩枚10元和一枚1元", "共有多少元？", "21元", "3元", "10＋10＋1＝21", "枚數不等於金額"], ["1", "長度比較", "比較物體從一端到另一端的長短", "長、短、高、矮", "兩枝筆對齊一端", "如何公平比較？", "對齊一端", "隨意擺放", "比較另一端", "不能只看末端位置"], ["1", "時間與日期", "時鐘表示時刻，日曆表示日期", "整點、半點、昨天、明天", "分針指6，時針在3與4之間", "現在幾點？", "3點半", "6點", "3時30分", "分針不是時針"], ["1", "形狀與分類", "依共同特徵辨認和分組", "圓形、三角形、相同", "球、方盒、圓盤", "哪個是立體球形？", "球", "圓盤", "依形狀分類", "圓形與球體不同"], ["2", "百位", "十個十是一個百", "百位、三位數", "345有3個百", "3代表多少？", "300", "30", "345＝300＋40＋5", "不能忽略位值"], ["2", "進位與退位", "十個一換一個十，反過來也可以", "進位、退位、借一個十", "27＋15的個位是7＋5", "12個一怎麼換？", "1個十和2個一", "12個十", "27＋15＝42", "換位值不改變總量"], ["2", "加減互逆", "用相反運算找未知量", "原來、增加量、剩餘量", "又買3顆後有10顆", "原來多少？", "7", "13", "10－3＝7", "又買不一定用加法"], ["2", "乘法", "相同數量重複成組", "每盒、每排、幾組、幾倍", "每盒3顆，有4盒", "全部怎麼算？", "3×4", "3＋4", "3×4＝12", "每組數量與組數不同"], ["2", "兩步驟", "依事情先後找出中間量", "先、再、最後", "有8元，得到5元再花3元", "第一步？", "8＋5", "5－8", "8＋5－3＝10", "先理解每一步的意義"], ["2", "平分前置", "每份數量一樣多", "平均分、每份", "6顆糖分給2人", "每人幾顆？", "3", "2", "3＋3＝6", "平分不只是分出去"], ["2", "公分與公尺", "用相同長度單位測量", "公分、公尺、距離", "一條繩長1公尺", "等於多少公分？", "100", "10", "1公尺＝100公分", "不同單位先換算"], ["2", "容量與重量比較", "容量是能裝多少，重量是輕重", "裝滿、較重、較輕", "大空盒和小石頭", "大盒一定較重嗎？", "不一定", "一定", "實際比較", "大小不等於重量"], ["2", "時分與月曆", "一小時有60分鐘", "幾點幾分、經過", "2點到3點", "經過多久？", "60分鐘", "100分鐘", "1時＝60分", "時間不是十進位"], ["2", "圖形與資料", "依邊或特徵分類並記錄", "邊、角、類別、數量", "三角形和四邊形分類", "三角形有幾條邊？", "3", "4", "數邊", "轉方向不改變形狀"], ["3", "萬以內的數", "千位表示幾個千", "千位、萬", "4321", "4代表多少？", "4000", "400", "4321＝4000＋300＋20＋1", "位值不可混淆"], ["3", "除法與餘數", "平分或按固定數量分組", "平均、每份、幾組、餘數", "14顆每3顆裝一袋", "可裝幾整袋？", "4袋", "5袋", "14÷3＝4餘2", "餘數小於除數"], ["3", "乘除互逆", "總量、每份、份數互相連結", "幾倍、平均、驗算", "12顆分3份", "如何驗算每份4顆？", "4×3", "4＋3", "4×3＝12", "答案單位要看問題"], ["3", "估算", "找接近的數量判斷合理性", "大約、接近", "198＋203", "大約多少？", "400", "40", "200＋200＝400", "估算不等於精確值"], ["3", "分數", "整體平均分成幾份，取其中幾份", "等分、分子、分母", "蛋糕等分4份取1份", "如何表示？", "1/4", "4/1", "1/4", "必須等分"], ["3", "一位小數", "一個整體分成十等份", "十分之一、小數點", "1公尺的十分之三", "寫成小數？", "0.3", "0.03", "3/10＝0.3", "小數位值有意義"], ["3", "重量與容量單位", "用固定單位表示重量或容量", "公斤、公克、公升、毫升", "1公斤米", "等於多少公克？", "1000", "100", "1公斤＝1000公克", "重量與容量不能直接換算"], ["3", "毫米與秒", "較小的長度和時間單位", "毫米、秒", "1公分", "有幾毫米？", "10", "100", "1公分＝10毫米", "不同單位換算率不同"], ["3", "直角", "四分之一圈的轉角", "直角、頂點、角", "書本的角", "是哪種角？", "直角", "平角", "90度（後續正式測量）", "邊長不決定角大小"], ["3", "周長與面積初步", "外圍長度與內部覆蓋大小不同", "一圈、方格、平方公分", "用方格鋪滿桌面", "量的是什麼？", "面積", "周長", "數單位方格", "面積不是邊長相加"], ["3", "統計表", "整理資料以便比較", "合計、最多、最少", "甲3票乙5票", "誰最多？", "乙", "甲", "3＋5＝8票", "合計與最多不同"], ["4", "大數", "以萬、億等位值表示大數", "萬、億、位值", "3萬", "是多少？", "30000", "3000", "3×10000", "注意零的個數"], ["4", "四則順序", "括號先算，同層乘除先於加減", "先乘除、後加減、括號", "2＋3×4", "先算哪部分？", "3×4", "2＋3", "2＋12＝14", "不是一律從左到右"], ["4", "運算規律", "利用數量關係改寫等值算式", "交換、結合、分配", "3×(10＋2)", "可改寫為？", "3×10＋3×2", "3×10＋2", "36＝36", "減除不能任意交換"], ["4", "概數", "依指定數位取接近的數", "四捨五入、約", "347取到十位", "結果？", "350", "340", "347約350", "先確認指定數位"], ["4", "等值分數", "同一整體的相同部分可用不同分數表示", "等值、真分數、假分數、帶分數", "半個蛋糕切成4等份", "半個是幾份？", "2/4", "1/4", "1/2＝2/4", "整體必須相同"], ["4", "同分母加減", "相同大小的份數可以合併", "同分母、分數單位", "1/5＋2/5", "結果？", "3/5", "3/10", "1/5＋2/5＝3/5", "分母不相加"], ["4", "二位小數", "百分之一是0.01", "百分之一、小數位", "0.35", "3在哪一位？", "十分位", "百分位", "0.35＝0.3＋0.05", "小數點要對齊"], ["4", "角度", "角的大小是張開程度", "度、銳角、鈍角", "120度的角", "是哪種角？", "鈍角", "銳角", "90＜120＜180", "邊長不影響角度"], ["4", "平行垂直與圖形", "平行線不相交，垂直線成直角", "平行、垂直、等腰", "長方形相鄰兩邊", "關係？", "垂直", "平行", "夾角90度", "平行不等於等長"], ["4", "長方形面積", "每排格數乘排數", "長、寬、平方單位", "長5寬3公分", "面積？", "15平方公分", "16平方公分", "5×3＝15", "周長是16公分"], ["4", "體積初步", "用單位立方體數占據空間", "立方公分、堆疊", "堆了8個1立方公分積木", "體積？", "8立方公分", "8平方公分", "8×1＝8", "面積與體積單位不同"], ["4", "公里與時間換算", "大單位可換成小單位", "公里、相隔、經過", "2公里", "等於幾公尺？", "2000", "200", "2×1000＝2000", "先確認換算單位"], ["4", "長條圖與折線圖", "圖形呈現數量或變化", "趨勢、上升、下降", "氣溫每天記錄", "看變化適合哪種圖？", "折線圖", "只看一天", "比較各時點", "圖表刻度要讀清楚"], ["5", "因數與倍數", "整除的數是因數，乘出的數是倍數", "整除、公因數、公倍數", "12÷3＝4", "3是12的什麼？", "因數", "倍數", "3×4＝12", "因數與倍數方向不同"], ["5", "約分擴分通分", "分子分母同乘或同除非零數保持值", "最簡分數、公分母", "1/2與1/3通分", "共同分母可用？", "6", "5", "3/6與2/6", "不能只改分母"], ["5", "異分母加減", "先換成相同大小的份再合併", "通分、相同單位", "1/2＋1/3", "結果？", "5/6", "2/5", "3/6＋2/6＝5/6", "不能直接加分母"], ["5", "分數乘法", "求某個量的幾分之幾", "其中的、幾分之幾", "12顆的1/3", "有幾顆？", "4", "36", "12×1/3＝4", "乘法結果不一定變大"], ["5", "整數相除與分數", "除不盡可用分數表示商", "商、分數", "3個蛋糕平分4人", "每人多少？", "3/4", "4/3", "3÷4＝3/4", "分子是被除數"], ["5", "小數乘法與除法基礎", "依位值處理小數的乘除", "小數位、平均", "1.2公升平分3瓶", "每瓶多少？", "0.4", "4", "1.2÷3＝0.4", "注意小數點"], ["5", "比率與百分率", "部分占全體多少，以百份表示百分率", "占、百分之、比率", "100人中25人", "占多少？", "25%", "75%", "25/100＝25%", "基準量要找對"], ["5", "三角形與多邊形面積", "用切割拼合推導面積", "底、高、梯形、平行四邊形", "三角形底6高4", "面積？", "12", "24", "6×4÷2＝12", "高要垂直底"], ["5", "體積與容積", "物體占空間，容器內部可容納空間", "長寬高、容積", "長4寬3高2公分", "體積？", "24立方公分", "24平方公分", "4×3×2＝24", "容積用內部尺寸"], ["5", "大面積單位", "用較大單位表示土地面積", "公頃、公畝、平方公里", "1公頃", "等於多少平方公尺？", "10000", "100", "100×100＝10000", "平方換算不是長度換算"], ["5", "線對稱", "沿對稱軸摺疊兩側重合", "對稱軸、對應點", "對摺蝴蝶圖", "兩側應如何？", "重合", "只要同色", "對應點到軸等距", "相似不一定對稱"], ["5", "時間乘除", "將時間依相同份數合併或平分", "每次、共多久", "每次30分鐘做3次", "共多久？", "90分鐘", "90小時", "30×3＝90分", "60分才是1小時"], ["6", "質數與質因數", "大於1且只有1和自身兩個正因數", "質數、合數、質因數", "7與9", "哪個是質數？", "7", "9", "9＝3×3", "1不是質數"], ["6", "最大公因數與最小公倍數", "共同因數取最大，共同正倍數取最小", "共同、最大、最小", "12與18的最大公因數", "是多少？", "6", "36", "共同因數1、2、3、6", "公因數與公倍數不同"], ["6", "分數除法", "求每份或包含幾個分數單位", "除以、倒數", "2公升每1/2公升裝一瓶", "幾瓶？", "4", "1", "2÷1/2＝4", "除法結果不一定變小"], ["6", "小數除法", "同時等倍放大被除數和除數不改變商", "商、近似值", "1.2÷0.3", "結果？", "4", "0.4", "12÷3＝4", "兩數都要同倍放大"], ["6", "分數小數四則", "先統一表示方式再依運算順序計算", "等值、混合運算", "0.5＋1/4", "結果？", "0.75", "0.25", "1/2＋1/4＝3/4", "先確認單位與順序"], ["6", "比與比值", "比表示兩量關係，比值是前項除後項", "比、比值、等比", "紅球2藍球3", "紅比藍的比值？", "2/3", "3/2", "2：3", "順序不能顛倒"], ["6", "正比", "一量變幾倍另一量也變相同倍數", "成正比、固定比值", "每枝筆10元", "3枝多少？", "30元", "13元", "10×3＝30", "不是所有增加關係都是正比"], ["6", "百分率應用", "以原本的量為基準求比例", "折扣、原價、加成", "100元打八折", "售價？", "80元", "20元", "100×0.8＝80", "八折不是減80元"], ["6", "速率", "每單位時間走的距離", "每小時、距離、時間", "2小時走120公里", "每小時？", "60公里", "240公里", "120÷2＝60", "時間單位要一致"], ["6", "圓周長與圓面積", "外圍長度與圓內覆蓋面積", "半徑、直徑、圓周率", "半徑3公分", "直徑？", "6公分", "3公分", "直徑＝2×半徑", "半徑不是直徑"], ["6", "扇形", "圓的一部分由圓心角決定比例", "圓心角、扇形", "90度扇形", "占整圓多少？", "1/4", "1/2", "90÷360＝1/4", "同半徑才可直接比較角度比例"], ["6", "比例尺與放縮", "圖上長度與實際長度的比例", "圖上、實際、放大", "比例尺1：100，圖上2公分", "實際多少？", "200公分", "2公分", "2×100＝200", "先統一單位"], ["6", "柱體體積與表面積", "底面積乘高得體積，外表各面合計是表面積", "底面、側面、高", "底面積10高3", "體積？", "30立方單位", "13立方單位", "10×3＝30", "表面積不是體積"], ["6", "和差與倍數問題", "依總量和差距找未知量", "和、差、倍數", "兩人共10顆，相差2顆", "較多者？", "6", "8", "(10＋2)÷2＝6", "總量不是較多者"], ["6", "圓形圖與可能性", "圓形圖呈現部分占全體；可能性描述事件", "占比、必然、不可能", "袋中全是紅球", "抽到藍球？", "不可能", "必然", "藍球數＝0", "可能不代表一定發生"]];
+const languageUnits=[["1", "數數與順序", "每件東西數一次；第幾個是位置", "幾個、第幾個、排隊", "排隊有5人，小美排第2", "第2表示什麼？", "位置", "全部有2人", "共5人，第2位", "第幾個不等於共有幾個"], ["1", "數的大小", "比較兩個數量", "多、少、一樣多", "甲有7顆，乙有5顆", "誰比較多？", "甲", "乙", "7＞5", "不能只看物品大小"], ["1", "位值", "十個一可以換成一個十", "個位、十位、成束", "23枝筆分成2束十枝和3枝", "2代表多少？", "20", "2", "23＝20＋3", "數字的位置會改變它的值"], ["1", "分解與合成", "全部可以分成幾部分", "分成、合起來", "8顆糖分成5顆和3顆", "全部有多少？", "8", "5", "5＋3＝8", "分開不代表總數改變"], ["1", "加法", "合併部分或求增加後的量", "又買、收到、共有、增加", "原有5顆又收到3顆", "現在要怎麼算？", "5＋3", "5－3", "5＋3＝8", "看到多不一定用加法"], ["1", "減法", "求剩下、差距或未知部分", "拿走、剩下、相差、還缺", "8顆吃掉3顆", "剩下怎麼算？", "8－3", "8＋3", "8－3＝5", "看到剩下也要確認未知量"], ["1", "等號", "左右兩邊的值相同", "一樣多、相等", "3＋2與4＋1", "兩邊是否相等？", "相等", "不相等", "3＋2＝4＋1", "等號不只是寫答案的記號"], ["1", "錢幣", "用幣值表示金額", "元、付錢、找錢", "兩枚10元和一枚1元", "共有多少元？", "21元", "3元", "10＋10＋1＝21", "枚數不等於金額"], ["1", "長度比較", "比較物體從一端到另一端的長短", "長、短、高、矮", "兩枝筆對齊一端", "如何公平比較？", "對齊一端", "隨意擺放", "比較另一端", "不能只看末端位置"], ["1", "時間與日期", "時鐘表示時刻，日曆表示日期", "整點、半點、昨天、明天", "分針指6，時針在3與4之間", "現在幾點？", "3點半", "6點", "3時30分", "分針不是時針"], ["1", "形狀與分類", "依共同特徵辨認和分組", "圓形、三角形、相同", "球、方盒、圓盤", "哪個是立體球形？", "球", "圓盤", "依形狀分類", "圓形與球體不同"], ["2", "百位", "十個十是一個百", "百位、三位數", "345有3個百", "3代表多少？", "300", "30", "345＝300＋40＋5", "不能忽略位值"], ["2", "進位與退位", "十個一換一個十，反過來也可以", "進位、退位、借一個十", "27＋15的個位是7＋5", "12個一怎麼換？", "1個十和2個一", "12個十", "27＋15＝42", "換位值不改變總量"], ["2", "加減互逆", "用相反運算找未知量", "原來、增加量、剩餘量", "又買3顆後有10顆", "原來多少？", "7", "13", "10－3＝7", "又買不一定用加法"], ["2", "乘法", "相同數量重複成組", "每盒、每排、幾組、幾倍", "每盒3顆，有4盒", "全部怎麼算？", "3×4", "3＋4", "3×4＝12", "每組數量與組數不同"], ["2", "兩步驟", "依事情先後找出中間量", "先、再、最後", "有8元，得到5元再花3元", "第一步？", "8＋5", "5－8", "8＋5－3＝10", "先理解每一步的意義"], ["2", "平分前置", "每份數量一樣多", "平均分、每份", "6顆糖分給2人", "每人幾顆？", "3", "2", "3＋3＝6", "平分不只是分出去"], ["2", "公分與公尺", "用相同長度單位測量", "公分、公尺、距離", "一條繩長1公尺", "等於多少公分？", "100", "10", "1公尺＝100公分", "不同單位先換算"], ["2", "容量與重量比較", "容量是能裝多少，重量是輕重", "裝滿、較重、較輕", "大空盒和小石頭", "大盒一定較重嗎？", "不一定", "一定", "實際比較", "大小不等於重量"], ["2", "時分與月曆", "一小時有60分鐘", "幾點幾分、經過", "2點到3點", "經過多久？", "60分鐘", "100分鐘", "1時＝60分", "時間不是十進位"], ["2", "圖形與資料", "依邊或特徵分類並記錄", "邊、角、類別、數量", "三角形和四邊形分類", "三角形有幾條邊？", "3", "4", "數邊", "轉方向不改變形狀"], ["3", "萬以內的數", "千位表示幾個千", "千位、萬", "4321", "4代表多少？", "4000", "400", "4321＝4000＋300＋20＋1", "位值不可混淆"], ["3", "除法與餘數", "平分或按固定數量分組", "平均、每份、幾組、餘數", "14顆每3顆裝一袋", "可裝幾整袋？", "4袋", "5袋", "14÷3＝4餘2", "餘數小於除數"], ["3", "乘除互逆", "總量、每份、份數互相連結", "幾倍、平均、驗算", "12顆分3份", "如何驗算每份4顆？", "4×3", "4＋3", "4×3＝12", "答案單位要看問題"], ["3", "估算", "找接近的數量判斷合理性", "大約、接近", "198＋203", "大約多少？", "400", "40", "200＋200＝400", "估算不等於精確值"], ["3", "分數", "整體平均分成幾份，取其中幾份", "等分、分子、分母", "蛋糕等分4份取1份", "如何表示？", "1/4", "4/1", "1/4", "必須等分"], ["3", "一位小數", "一個整體分成十等份", "十分之一、小數點", "1公尺的十分之三", "寫成小數？", "0.3", "0.03", "3/10＝0.3", "小數位值有意義"], ["3", "重量與容量單位", "用固定單位表示重量或容量", "公斤、公克、公升、毫升", "1公斤米", "等於多少公克？", "1000", "100", "1公斤＝1000公克", "重量與容量不能直接換算"], ["3", "毫米與秒", "較小的長度和時間單位", "毫米、秒", "1公分", "有幾毫米？", "10", "100", "1公分＝10毫米", "不同單位換算率不同"], ["3", "直角", "四分之一圈的轉角", "直角、頂點、角", "書本的角", "是哪種角？", "直角", "平角", "90度（後續正式測量）", "邊長不決定角大小"], ["3", "周長與面積初步", "外圍長度與內部覆蓋大小不同", "一圈、方格、平方公分", "用方格鋪滿桌面", "量的是什麼？", "面積", "周長", "數單位方格", "面積不是邊長相加"], ["3", "統計表", "整理資料以便比較", "合計、最多、最少", "甲3票乙5票", "誰最多？", "乙", "甲", "3＋5＝8票", "合計與最多不同"], ["4", "大數", "以萬、億等位值表示大數", "萬、億、位值", "3萬", "是多少？", "30000", "3000", "3×10000", "注意零的個數"], ["4", "四則順序", "括號先算，同層乘除先於加減", "先乘除、後加減、括號", "2＋3×4", "先算哪部分？", "3×4", "2＋3", "2＋12＝14", "不是一律從左到右"], ["4", "運算規律", "利用數量關係改寫等值算式", "交換、結合、分配", "3×(10＋2)", "可改寫為？", "3×10＋3×2", "3×10＋2", "36＝36", "減除不能任意交換"], ["4", "概數", "依指定數位取接近的數", "四捨五入、約", "347取到十位", "結果？", "350", "340", "347約350", "先確認指定數位"], ["4", "等值分數", "同一整體的相同部分可用不同分數表示", "等值、真分數、假分數、帶分數", "一個蛋糕平分成4份", "半個是幾份？", "2/4", "1/4", "1/2＝2/4", "整體必須相同"], ["4", "同分母加減", "相同大小的份數可以合併", "同分母、分數單位", "1/5＋2/5", "結果？", "3/5", "3/10", "1/5＋2/5＝3/5", "分母不相加"], ["4", "二位小數", "百分之一是0.01", "百分之一、小數位", "0.35", "3在哪一位？", "十分位", "百分位", "0.35＝0.3＋0.05", "小數點要對齊"], ["4", "角度", "角的大小是張開程度", "度、銳角、鈍角", "120度的角", "是哪種角？", "鈍角", "銳角", "90＜120＜180", "邊長不影響角度"], ["4", "平行垂直與圖形", "平行線不相交，垂直線成直角", "平行、垂直、等腰", "長方形相鄰兩邊", "關係？", "垂直", "平行", "夾角90度", "平行不等於等長"], ["4", "長方形面積", "每排格數乘排數", "長、寬、平方單位", "長5寬3公分", "面積？", "15平方公分", "16平方公分", "5×3＝15", "周長是16公分"], ["4", "體積初步", "用單位立方體數占據空間", "立方公分、堆疊", "堆了8個1立方公分積木", "體積？", "8立方公分", "8平方公分", "8×1＝8", "面積與體積單位不同"], ["4", "公里與時間換算", "大單位可換成小單位", "公里、相隔、經過", "2公里", "等於幾公尺？", "2000", "200", "2×1000＝2000", "先確認換算單位"], ["4", "長條圖與折線圖", "圖形呈現數量或變化", "趨勢、上升、下降", "氣溫每天記錄", "看變化適合哪種圖？", "折線圖", "只看一天", "比較各時點", "圖表刻度要讀清楚"], ["5", "因數與倍數", "整除的數是因數，乘出的數是倍數", "整除、公因數、公倍數", "12÷3＝4", "3是12的什麼？", "因數", "倍數", "3×4＝12", "因數與倍數方向不同"], ["5", "約分擴分通分", "分子分母同乘或同除非零數保持值", "最簡分數、公分母", "1/2與1/3通分", "共同分母可用？", "6", "5", "3/6與2/6", "不能只改分母"], ["5", "異分母加減", "先換成相同大小的份再合併", "通分、相同單位", "1/2＋1/3", "結果？", "5/6", "2/5", "3/6＋2/6＝5/6", "不能直接加分母"], ["5", "分數乘法", "求某個量的幾分之幾", "其中的、幾分之幾", "12顆的1/3", "有幾顆？", "4", "36", "12×1/3＝4", "乘法結果不一定變大"], ["5", "整數相除與分數", "除不盡可用分數表示商", "商、分數", "3個蛋糕平分4人", "每人多少？", "3/4", "4/3", "3÷4＝3/4", "分子是被除數"], ["5", "小數乘法與除法基礎", "依位值處理小數的乘除", "小數位、平均", "1.2公升平分3瓶", "每瓶多少？", "0.4", "4", "1.2÷3＝0.4", "注意小數點"], ["5", "比率與百分率", "部分占全體多少，以百份表示百分率", "占、百分之、比率", "100人中25人", "占多少？", "25%", "75%", "25/100＝25%", "基準量要找對"], ["5", "三角形與多邊形面積", "用切割拼合推導面積", "底、高、梯形、平行四邊形", "三角形底6高4", "面積？", "12", "24", "6×4÷2＝12", "高要垂直底"], ["5", "體積與容積", "物體占空間，容器內部可容納空間", "長寬高、容積", "長4寬3高2公分", "體積？", "24立方公分", "24平方公分", "4×3×2＝24", "容積用內部尺寸"], ["5", "大面積單位", "用較大單位表示土地面積", "公頃、公畝、平方公里", "1公頃", "等於多少平方公尺？", "10000", "100", "100×100＝10000", "平方換算不是長度換算"], ["5", "線對稱", "沿對稱軸摺疊兩側重合", "對稱軸、對應點", "對摺蝴蝶圖", "兩側應如何？", "重合", "只要同色", "對應點到軸等距", "相似不一定對稱"], ["5", "時間乘除", "將時間依相同份數合併或平分", "每次、共多久", "每次30分鐘做3次", "共多久？", "90分鐘", "90小時", "30×3＝90分", "60分才是1小時"], ["6", "質數與質因數", "大於1且只有1和自身兩個正因數", "質數、合數、質因數", "7與9", "哪個是質數？", "7", "9", "9＝3×3", "1不是質數"], ["6", "最大公因數與最小公倍數", "共同因數取最大，共同正倍數取最小", "共同、最大、最小", "12與18的最大公因數", "是多少？", "6", "36", "共同因數1、2、3、6", "公因數與公倍數不同"], ["6", "分數除法", "求每份或包含幾個分數單位", "除以、倒數", "2公升每1/2公升裝一瓶", "幾瓶？", "4", "1", "2÷1/2＝4", "除法結果不一定變小"], ["6", "小數除法", "同時等倍放大被除數和除數不改變商", "商、近似值", "1.2÷0.3", "結果？", "4", "0.4", "12÷3＝4", "兩數都要同倍放大"], ["6", "分數小數四則", "先統一表示方式再依運算順序計算", "等值、混合運算", "0.5＋1/4", "結果？", "0.75", "0.25", "1/2＋1/4＝3/4", "先確認單位與順序"], ["6", "比與比值", "比表示兩量關係，比值是前項除後項", "比、比值、等比", "紅球2藍球3", "紅比藍的比值？", "2/3", "3/2", "2：3", "順序不能顛倒"], ["6", "正比", "一量變幾倍另一量也變相同倍數", "成正比、固定比值", "每枝筆10元", "3枝多少？", "30元", "13元", "10×3＝30", "不是所有增加關係都是正比"], ["6", "百分率應用", "以原本的量為基準求比例", "折扣、原價、加成", "100元打八折", "售價？", "80元", "20元", "100×0.8＝80", "八折不是減80元"], ["6", "速率", "每單位時間走的距離", "每小時、距離、時間", "2小時走120公里", "每小時？", "60公里", "240公里", "120÷2＝60", "時間單位要一致"], ["6", "圓周長與圓面積", "外圍長度與圓內覆蓋面積", "半徑、直徑、圓周率", "半徑3公分", "直徑？", "6公分", "3公分", "直徑＝2×半徑", "半徑不是直徑"], ["6", "扇形", "圓的一部分由圓心角決定比例", "圓心角、扇形", "90度扇形", "占整圓多少？", "1/4", "1/2", "90÷360＝1/4", "同半徑才可直接比較角度比例"], ["6", "比例尺與放縮", "圖上長度與實際長度的比例", "圖上、實際、放大", "比例尺1：100，圖上2公分", "實際多少？", "200公分", "2公分", "2×100＝200", "先統一單位"], ["6", "柱體體積與表面積", "底面積乘高得體積，外表各面合計是表面積", "底面、側面、高", "底面積10高3", "體積？", "30立方單位", "13立方單位", "10×3＝30", "表面積不是體積"], ["6", "和差與倍數問題", "依總量和差距找未知量", "和、差、倍數", "兩人共10顆，相差2顆", "較多者？", "6", "8", "(10＋2)÷2＝6", "總量不是較多者"], ["6", "圓形圖與可能性", "圓形圖呈現部分占全體；可能性描述事件", "占比、必然、不可能", "袋中全是紅球", "抽到藍球？", "不可能", "必然", "藍球數＝0", "可能不代表一定發生"]];
 let lg=grade,li=0,lfb='',lshow=false;
 const originalLanguageHome=langHome;
 langHome=function(){app.innerHTML=`<section><h2>🗣️ 看懂數學的話</h2><p>選年級，再選你想懂的詞。</p><div class="grid">${[1,2,3,4,5,6].map(g=>btn(g+'年級',`lg=${g};langHome()`,g===lg?'':'secondary')).join('')}</div><label>找詞語</label><input id="lsearch" placeholder="例如：相差、分母" oninput="filterLanguage(this.value)"><div id="lunits"></div><hr>${btn('加減乘除故事練習','originalLanguageHome()')}${btn('回首頁','kidHome()','secondary')}</section>`;filterLanguage('')};
-function filterLanguage(q){q=q.trim();$('lunits').innerHTML=languageUnits.map((r,i)=>(q?r.slice(1).join(' ').includes(q):+r[0]===lg)?btn(r[0]+'年級｜'+r[1],`showLanguage(${i})`,'choice'):'').join('')||'<p>找不到，試試別的詞。</p>'}
+function filterLanguage(q){if([3,4,5].includes(+lg)){atlas991.find(q);return}q=q.trim();$('lunits').innerHTML=languageUnits.map((r,i)=>(q?r.slice(1).join(' ').includes(q):+r[0]===lg)?btn(r[0]+'年級｜'+r[1],`showLanguage(${i})`,'choice'):'').join('')||'<p>找不到，試試別的詞。</p>'}
 function showLanguage(i){li=i;lfb='';lshow=false;renderLanguage()}
 function renderLanguage(){let r=languageUnits[li];app.innerHTML=`<section><p>${r[0]}年級</p><h2>${esc(r[1])}是什麼？</h2><h3>${esc(r[2])}</h3><p>🗣️ 平常會說：${esc(r[3])}</p><h3>生活中的例子</h3><p>${esc(r[4])}</p><h3>${esc(r[5])}</h3>${(li%2?[r[7],r[6]]:[r[6],r[7]]).map(x=>btn(x,`checkLanguage(${x===r[6]})`,'choice')).join('')}${btn('我不知道','checkLanguage(false)','secondary')}<p aria-live="polite">${esc(lfb)}</p>${lshow?`<div class="visual"><h3>${esc(r[8])}</h3><p>小心：${esc(r[9])}</p></div>`:''}${btn('看懂算式與常見錯誤','lshow=true;renderLanguage()','secondary')}${btn('請AI換方法教我','languageAsk()','secondary')}${btn('聽一聽','kidSpeak()','secondary')}${btn('回語言教室','langHome()','secondary')}</section>`}
 function checkLanguage(ok){lfb=ok?'答對了！試著用自己的話說一次。':'再想想：'+languageUnits[li][2]+'。'+languageUnits[li][9];lshow=true;renderLanguage()}
@@ -316,7 +482,7 @@ const backButton343=document.createElement('button');backButton343.type='button'
 function backUpdate343(){backButton343.disabled=!backStack343.length;backButton343.title=backStack343.length?'返回前一個操作畫面':'目前沒有上一頁'}
 backButton343.addEventListener('click',()=>{if(backStack343.length)backRestore343(backStack343.pop())});
 let backPending343=null;
-document.addEventListener('click',e=>{if(e.target.closest('#app button,#nav button,#route981 button')&&!e.target.closest('button:disabled'))backPending343=backCapture343()},true);
+document.addEventListener('click',e=>{if(e.target.closest('#lab991 .visual991 button,#lab991 .slide991 button,#lab991 #answers991 button'))return;if(e.target.closest('#app button,#nav button,#route981 button')&&!e.target.closest('button:disabled'))backPending343=backCapture343()},true);
 document.addEventListener('click',()=>{let s=backPending343;backPending343=null;if(s&&s.html!==app.innerHTML&&(!s.flow970||!$('flow970')||viewKey981(s.flow970)!==viewKey981(flow970.state))){backStack343.push(s);if(backStack343.length>60)backStack343.shift();backUpdate343()}},false);
 backUpdate343();
 const visual40=[
@@ -457,8 +623,10 @@ function home5(){guide5=null;role='學生';kidNav();app.innerHTML=`<section><h2>
 kidHome=home=home5;
 function show5(i){guide5={i,j:0,s:0,pass:false,help:false,answers:0};render5()}
 showLanguage=show5;
-function step5(n){guide5.s=Math.max(0,Math.min(7,n));render5()}
-function render5(){let g=guide5,r=languageUnits[g.i],s=g.s;li=g.i;let body=[`<h3>${esc(r[2])}</h3><p>平常會說：${esc(r[3])}</p>`,`<p>${esc(r[4])}</p>${lang41panel(g.i)}`,`<p>選一個觀念，改變數量，看看結果。</p>${sub42panel(g.i)}`,`<p>請用自己的話說明「${esc(r[1])}」，再舉一個生活例子。</p><textarea placeholder="也可以直接說給家長聽"></textarea>`,`<p>畫出數量關係，或使用建構工具。</p>${sub42panel(g.i)}`,`<h3>${esc(r[8])}</h3><p>小心：${esc(r[9])}</p>`,`<h3>${esc(r[5])}</h3>${(g.i%2?[r[7],r[6]]:[r[6],r[7]]).map(x=>btn(esc(x),`answer5(${x===r[6]})`,'choice')).join('')}${btn('我需要提示','hint5()','secondary')}<p id="feedback5" aria-live="polite"></p>`,`<h3>${g.pass?'完成本次練習':'尚需練習'}</h3><p>一次答對不代表精熟。請再做不同情境的題目。</p>${btn('再練習','begin("練習")')}${btn('找出不懂的地方','diag5start('+g.i+')','secondary')}`][s];app.innerHTML=`<section class="guided5"><p>${r[0]}年級｜${esc(r[1])}　${s+1}/8</p><progress max="8" value="${s+1}"></progress><h2>${steps5[s]}</h2>${body}<div class="row">${btn('🔊 聽本步說明',`speak5(${JSON.stringify([r[2]+'。'+r[3],r[4],'改變數量，觀察圖形。','用自己的話說明。','畫出數量關係。',r[8],r[5],'再做不同情境的練習。'][s])})`,'secondary')}${btn('停止朗讀','kidSpeechActive=false;kidSpeechToken++;window.speechSynthesis?.cancel()','secondary')}</div><div class="row">${btn('← 上一步','step5('+ (s-1)+')','secondary')}${s<7?btn('下一步 →','step5('+ (s+1)+')'):btn('回詞語列表','langHome()')}</div><details><summary>更多學習方法</summary>${btn('完整原有詞語教室',`legacyLanguage5(${g.i})`)}${btn('請AI換方法教我','languageAsk()')}${btn('原有圖形工具',`v40unit(${g.i})`)}</details></section>`;if(s===1)lang41draw(app.querySelector('.lang41'));if(s===2||s===4)sub42open(g.i,g.j)}
+function step5(n){if(atlas991.active()){atlas991.stop();stop681()}guide5.s=Math.max(0,Math.min(7,n));render5();if(atlas991.illustrated(guide5.i))app.scrollIntoView({block:'start'})}
+function render5(){let g=guide5,r=languageUnits[g.i],s=g.s;li=g.i;
+ if(s===1&&atlas991.illustrated(g.i)){app.innerHTML=atlas991.layout();atlas991.paint();zy961schedule();return}
+ let body=[`<h3>${esc(r[2])}</h3><p>平常會說：${esc(r[3])}</p>`,`<p>${esc(r[4])}</p>${lang41panel(g.i)}`,`<p>選一個觀念，改變數量，看看結果。</p>${sub42panel(g.i)}`,`<p>請用自己的話說明「${esc(r[1])}」，再舉一個生活例子。</p><textarea placeholder="也可以直接說給家長聽"></textarea>`,`<p>畫出數量關係，或使用建構工具。</p>${sub42panel(g.i)}`,`<h3>${esc(r[8])}</h3><p>小心：${esc(r[9])}</p>`,`<h3>${esc(r[5])}</h3>${(g.i%2?[r[7],r[6]]:[r[6],r[7]]).map(x=>btn(esc(x),`answer5(${x===r[6]})`,'choice')).join('')}${btn('我需要提示','hint5()','secondary')}<p id="feedback5" aria-live="polite"></p>`,`<h3>${g.pass?'完成本次練習':'尚需練習'}</h3><p>一次答對不代表精熟。請再做不同情境的題目。</p>${btn('再練習','begin("練習")')}${btn('找出不懂的地方','diag5start('+g.i+')','secondary')}`][s];app.innerHTML=`<section class="guided5"><p>${r[0]}年級｜${esc(r[1])}　${s+1}/8</p><progress max="8" value="${s+1}"></progress><h2>${steps5[s]}</h2>${body}<div class="row">${btn('🔊 聽本步說明',`speak5(${JSON.stringify([r[2]+'。'+r[3],r[4],'改變數量，觀察圖形。','用自己的話說明。','畫出數量關係。',r[8],r[5],'再做不同情境的練習。'][s])})`,'secondary')}${btn('停止朗讀','kidSpeechActive=false;kidSpeechToken++;window.speechSynthesis?.cancel()','secondary')}</div><div class="row">${btn('← 上一步','step5('+ (s-1)+')','secondary')}${s<7?btn('下一步 →','step5('+ (s+1)+')'):btn('回詞語列表','langHome()')}</div><details><summary>更多學習方法</summary>${btn('完整原有詞語教室',`legacyLanguage5(${g.i})`)}${btn('請AI換方法教我','languageAsk()')}${btn('原有圖形工具',`v40unit(${g.i})`)}</details></section>`;if(s===1)lang41draw(app.querySelector('.lang41'));if(s===2||s===4)sub42open(g.i,g.j)}
 function answer5(ok){let g=guide5,r=languageUnits[g.i];g.answers++;g.pass=ok;let p=progress5[g.i]||{independent:0,assisted:0,wrong:0};if(ok){if(g.help||g.answers>1)p.assisted++;else p.independent++}else{p.wrong++;g.help=true}progress5[g.i]=p;try{schoolStore.setItem('math-v5-progress',JSON.stringify(progress5))}catch{}$('feedback5').textContent=ok?'答對了！':'再想想：'+r[9];}
 function hint5(){guide5.help=true;$('feedback5').textContent=languageUnits[guide5.i][2]}
 function progressView5(){app.innerHTML='<section><h2>我的學習紀錄</h2>'+Object.entries(progress5).map(([i,p])=>`<p>${esc(languageUnits[i][1])}：獨立答對 ${p.independent} 次，提示後答對 ${p.assisted} 次，答錯 ${p.wrong} 次。</p>`).join('')+btn('原有學習報告','report()')+'</section>'}
@@ -529,7 +697,7 @@ function followMake52(i){appendLegacy980(a52,follow52[i],false)}
 function historyView52(){app.innerHTML='<section><h2>提問紀錄</h2><p>這裡列出複製時間、年級、單元及困難。其他學習紀錄的儲存方式請見頁尾。</p>'+history52.map(h=>'<p>'+esc(h.date+'｜'+h.g+'年級｜'+(languageUnits[h.i]?.[1]||'未選單元')+'｜'+(difficulties52[h.d]||'其他'))+'</p>').join('')+btn('清除紀錄','history52=[];schoolStore.removeItem("math-ai52-history");historyView52()','secondary')+btn('回提問教室','start52()')+'</section>'}
 languageAsk=function(){let i=li;start52(i,0,'','從數學語言教室進入')};
 openKidAI=function(){start52(-1,11,question||'',aiContext||'')};
-const renderGuide52=render5;render5=function(){renderGuide52();let g=guide5;app.querySelector('.guided5')?.insertAdjacentHTML('beforeend',btn('🤖 這一步我還是不懂',`start52(${g.i},${[0,1,4,7,4,5,8,10][g.s]},'',${JSON.stringify('八階段教學：'+steps5[g.s])})`,'secondary'))};
+const renderGuide52=render5;render5=function(){renderGuide52();if(atlas991.active())return;let g=guide5;app.querySelector('.guided5')?.insertAdjacentHTML('beforeend',btn('🤖 這一步我還是不懂',`start52(${g.i},${[0,1,4,7,4,5,8,10][g.s]},'',${JSON.stringify('八階段教學：'+steps5[g.s])})`,'secondary'))};
 const renderExam52=examRender51;examRender51=function(){renderExam52();if(exam51.n>=exam51.bank.length){app.querySelector('section').insertAdjacentHTML('beforeend',btn('🤖 幫我設計補救問題','examAI52()'))}};
 function examAI52(){let e=exam51;start52(e.i,2,'','客觀檢查待加強：'+e.results.filter(x=>!x.ok).map(x=>x.name).join('、'))}
 const capture52=backCapture343,restore52=backRestore343;backCapture343=function(){let s=capture52();s.ai52=backClone343(a52);return s};backRestore343=function(s){restore52(s);a52=s.ai52||null};
@@ -1015,7 +1183,7 @@ function graphSpeech682(q,assessment=true){let d=visualData677(q);if(!d)return '
 function options682(){return [...app.querySelectorAll('button.choice')].filter(e=>e.getClientRects().length).map((e,i)=>`選項${i+1}，${e.textContent.trim()}。`).join('')}
 function lessonSpeech682(){let t=lesson66,r=languageUnits[t.i],q=question66(t.i,t.n);return ['先讀生活題意。','注意數學詞語。','想想數量之間的關係。','請觀察畫面上的圖形或文字。','想想哪個數學表示合適。','最後，想想答案在生活中代表什麼。'][t.n]+r[4]+'。'+q.q+'。'+options682()+'想一想，再回答。'}
 function questionSpeech682(t){let q=t?.qs?.[t.n];if(!q)return '';return '請聽題目。'+q.q+'。'+(q.model&&typeof q.model==='object'&&q.model.q&&app.querySelector('svg')?graphSpeech682(q.model):'')+options682()+'想一想，再回答。'}
-const contentBase682=content681;content681=function(){if($('feedback66')&&lesson66)return lessonSpeech682();if($('feedback67')&&run67)return questionSpeech682(run67);if($('feedback65')&&run65)return questionSpeech682(run65);if($('feedback678')&&diag678){let q=diag678.qs[diag678.n];return (q.dim!==8&&q.dim!==17&&q.dim!==12?languageUnits[diag678.i][4]+'。':'')+questionSpeech682(diag678)}if($('ans679')&&cycle679)return '請獨立思考。'+cycle679.tests[cycle679.n].q+'。';if(app.querySelector('.guided5')&&guide5){let g=guide5,k=scripts682[g.i];return [k.intro,k.life+k.observe,'請操作畫面上的工具。','請用自己的話說明這個觀念。',k.observe,k.formula+k.mistake,k.question+options682(),'請再用不同題目確認理解。'][g.s]}return contentBase682()};
+const contentBase682=content681;content681=function(){if($('feedback66')&&lesson66)return lessonSpeech682();if($('feedback67')&&run67)return questionSpeech682(run67);if($('feedback65')&&run65)return questionSpeech682(run65);if($('feedback678')&&diag678){let q=diag678.qs[diag678.n];return (q.dim!==8&&q.dim!==17&&q.dim!==12?languageUnits[diag678.i][4]+'。':'')+questionSpeech682(diag678)}if($('ans679')&&cycle679)return '請獨立思考。'+cycle679.tests[cycle679.n].q+'。';if(atlas991.active())return atlas991.description();if(app.querySelector('.guided5')&&guide5){let g=guide5,k=scripts682[g.i];return [k.intro,k.life+k.observe,'請操作畫面上的工具。','請用自己的話說明這個觀念。',k.observe,k.formula+k.mistake,k.question+options682(),'請再用不同題目確認理解。'][g.s]}return contentBase682()};
 listen66=function(){startVoice681(lessonSpeech682())};listen67=function(){startVoice681(questionSpeech682(run67))};speak64=function(t){startVoice681(t)};
 const speakBase682=speak5;speak5=function(t){if($('feedback65')&&run65)startVoice681(questionSpeech682(run65));else if(app.querySelector('.guided5')&&guide5)startVoice681(content681());else speakBase682(t)};
 function voiceLibrary682(){stop681();app.innerHTML='<section><h2>數學語音教室</h2><p>選擇想聽的數學觀念。這裡是教學模式，不是獨立測驗。</p>'+languageUnits.map((r,i)=>+r[0]===+grade?btn(esc(r[1]),`voiceUnit682(${i})`,'choice'):'').join('')+btn('回AI教室','hub60()','secondary')+'</section>'}
@@ -2322,7 +2490,7 @@ function sync9613(){gradeSelect9613.value=String(grade)}
 const set9613=setGradeKid;setGradeKid=function(g){set9613(Number(g));sync9613();zy961apply()};gradeSelect9613.addEventListener('change',()=>setGradeKid(gradeSelect9613.value));
 const restore9613=backRestore343;backRestore343=function(s){restore9613(s);sync9613();zy961apply()};
 sync9613();zy961apply();
-// v9.9.0: state-based student learning route; legacy tools remain accessible.
+// v9.9.4: state-based student learning route; legacy tools remain accessible.
 const legacy970=hub60, home970base=kidHome, key970='math-session970';
 const strategies980=['請畫圖給我看','請說簡單一點','為什麼這樣算','一次問我一題'];
 // One per-grade activity and one reversible previous activity. No image bytes or file names in storage.
@@ -3250,7 +3418,7 @@ backRestore343=function(s){
   else if(s.hub981)hub970();
   else if(s.studio981){if(flow970.read()?.id===s.studio981){flow970.state=flow970.read();studio981()}else kidHome()}
   else if(s.flow970)restoreView981(s.flow970);
-  else return restore970(s);
+  else {restore970(s);if(atlas991.active()){atlas991.stop();atlas991.paint()}return}
   backUpdate343()
 };
 initBridge981();
@@ -3361,6 +3529,1334 @@ if([14,16,22,23].includes(i)){let groups=[16,23,48].includes(i)?a:i===22?a:b,per
 
 visual80=function(q,k=0){if(q?.model&&valid676(q,q.model.i)&&k===2){let h=semantic972(q,k);if(h)return h}return oldVisual972(q,k)};
 function audit972(){let rows=[];for(let i=0;i<72;i++){let n=0,sem=0;for(let a=2;a<=8;a++)for(let b=2;b<=8;b++){let q;for(let j=0;j<3;j++){q=structured675(i)[0];if(valid676(q,i)&&gradeQuestion971(q.a,q))n++;if([14,16,22,25,36,37,67].includes(i)&&semantic972(q,2)?.includes('<svg'))sem++}}rows.push({i,name:languageUnits[i][1],numeric:n,semanticRenderer:sem})}return rows}
+
+// Illustrated vocabulary for grade 3. One model supplies the picture, readings, checks and AI context.
+const atlas991=(()=>{
+const navy='#173e56',teal='#00756e',mint='#c8efe7',gold='#ffcb58',red='#b34224',peach='#ffdfc6',blue='#3559ab',sky='#d6e6ff',ink='#34566c',paper='#fff',faint='#c9dcdc';
+const all=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const R=(x,y,w,h,fill,rx=8,stroke='none',sw=1)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+const C=(x,y,r,fill,stroke='none',sw=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" stroke="${stroke}" stroke-width="${sw}"/>`;
+const P=(d,stroke=ink,sw=2,fill='none',extra='')=>`<path d="${d}" stroke="${stroke}" stroke-width="${sw}" fill="${fill}" stroke-linecap="round" stroke-linejoin="round" ${extra}/>`;
+const L=(x,y,u,v,c,w,extra)=>P('M'+x+' '+y+'L'+u+' '+v,c,w,'none',extra);
+const T=(x,y,t,c=navy,z=19,a='middle',w=700)=>`<text x="${x}" y="${y}" text-anchor="${a}" font-weight="${w}" font-size="${z}" fill="${c}">${esc(String(t))}</text>`;
+const tag=(x,y,t,w=110,bg=mint,c=teal)=>R(x-w/2,y-22,w,31,bg,15)+T(x,y,t,c,17);
+const pop=(s,i=0)=>`<g class="pop991" style="--delay:${Math.min(i,15)*55}ms">${s}</g>`;
+const trace=(d,c,w=5)=>P(d,c,w,'none','class="trace991" pathLength="1"');
+const shift=(s,x,y,i=0)=>`<g class="shift991" style="--dx:${x}px;--dy:${y}px;--delay:${i*42}ms">${s}</g>`;
+const dot=(x,y,r=9,c=teal)=>C(x,y+2,r,'#25495722')+C(x,y,r,c)+C(x-r*.31,y-r*.32,r*.27,'#ffffff9c');
+const polar=(x,y,r,a)=>[x+r*Math.cos(a*Math.PI/180),y+r*Math.sin(a*Math.PI/180)];
+const pts=v=>v.join(' ');
+const table=[
+ [['位值','千位 百位 十位 個位 千百位 幾個千 算珠',4,0,9,1,'千位上的數字',''],['進位','萬位 十個千 一萬',10,1,10,1,'積木有幾個千','個']],
+ [['分裝','餘數 有剩 每袋 幾組 除數 被除數 商 整袋',14,6,17,1,'糖果總數','顆'],['平分','平均 平均分配 每份 每人',14,6,17,1,'糖果總數','顆']],
+ [['乘除互逆','乘法 除法 份數 總量 驗算 幾倍 每份',3,2,5,1,'每排 4 顆，共有','排']],
+ [['估算','大約 接近 近似 估計 合理 約等於',198,160,240,1,'第一件的價錢','元']],
+ [['分數','等分 分子 分母 平均分 份 整體',1,1,4,1,'取了幾份','份']],
+ [['一位小數','十分之一 十等份 小數點 十分位',3,0,10,1,'塗色格數','格']],
+ [['重量','重量單位 公斤 公克 秤 克 kg g',4,1,6,1,'每包 250 公克，共有','包'],['容量','容量單位 公升 毫升 水 量杯 ml l',4,1,6,1,'每杯 250 毫升，共有','杯']],
+ [['毫米','公分 長度 刻度 直尺 毫米與公分 mm cm',10,1,20,1,'紙條長度','毫米'],['秒','分鐘 時間 時鐘 秒針 秒與分鐘',60,5,90,5,'經過時間','秒']],
+ [['直角','頂點 角度比較 角度 轉角 邊 直角 三角板',90,30,150,15,'張開角度','°']],
+ [['周長','一圈 外圍 邊長 長方形',4,2,7,1,'長方形的寬','公分'],['面積','方格 平方公分 鋪滿 塗滿 單位方格',4,2,7,1,'長方形的寬','公分']],
+ [['統計表','合計 最多 最少 資料 表格 票 統計',5,1,7,1,'乙得到的票數','票']]
+];
+function place(n,k,alt){
+ if(alt){
+  let pic=tag(200,34,'每塊代表 1 千',154);
+  if(k===2&&n===10){
+   pic+=pop(R(127,56,146,114,teal,12)+T(200,123,'1 萬',paper,33))+T(200,211,'10 個千，換成 1 個萬',teal,22)
+  }else{
+   pic+=all(10,j=>{
+    const x=53+j%5*61,y=58+Math.floor(j/5)*59;
+    return R(x,y,50,50,'#edf3f5',8,faint)+(j<n?pop(R(x,y,50,50,j===9?gold:mint,8,j===9?red:teal,2)+T(x+25,y+32,'千',navy,22),j):'')
+   })+T(200,211,n+' 個千'+(k?' ＝ '+n*1000:''),teal,23)
+  }
+  return [pic,'把一千當一塊積木，幾塊能換成一萬？',['一塊是一千，先數一數。','十個千可以合成一個萬。',n===10?'千位滿十，向左換成一個萬。':'再放 '+(10-n)+' 塊，就能換成一個萬。'],n+' × 1000 ＝ '+n*1000,['一萬有幾個千？','10 個','100 個','10 個千就是 10000。']]
+ }
+ const digits=[n,3,2,1],values=[1000,100,10,1];
+ let pic=all(4,i=>{
+  const x=62+92*i,hi=i===0;
+  return R(x-41,14,82,207,hi?'#fff2d7':'#edf5f6',11,hi?'#efbd5d':faint)+T(x,42,'千百十個'[i]+'位',hi?red:ink,18)+
+   L(x,56,x,156,'#95adb4',4)+all(digits[i],j=>pop(R(x-23,146-11*j,46,10,hi?'#f69a31':teal,5),j))+
+   T(x,186,digits[i],hi?red:navy,27)+(k?T(x,211,values[i]*digits[i],hi?red:teal,17):'')
+ });
+ return [pic,'數字放在不同的位置，代表多少？',['同一個數字放在不同位置，表示的大小不同，這叫位值。','從右邊數第四位是千位。這裡有 '+n+' 顆珠，代表 '+n*1000+'。百位有 3 顆，代表 300。','把每個位置的數量合起來，就讀出這個數。'],n*1000+321+' ＝ '+n*1000+'＋300＋20＋1',['把一顆珠從百位換到千位，它代表多少？','1000','100','先讀位名，千位上一顆代表一千。']]
+}
+function divide(n,k,share){
+ const q=Math.floor(n/3),r=n%3,slots=share?3:q,count=share?q:3;
+ const x0=share?27:(400-68*slots)/2;
+ let pic=tag(200,27,'一共 '+n+' 顆',130)+all(n,j=>{
+  const x=200+(j-(n-1)/2)*21;
+  return k?C(x,60,5,'none','#aac8c6',1.4):dot(x,60,8,'#dc7830')
+ });
+ pic+=all(slots,i=>{
+  const w=share?104:60,x=x0+i*(share?121:68);
+  return R(x,91,w,83,k?mint:paper,13,teal,2)+T(x+w/2,114,share?['小晴','小光','小雨'][i]:'第'+(i+1)+'袋',teal,16)+
+   (k?all(count,j=>{
+    const id=share?j*3+i:i*3+j,xx=x+w/2+(j%3-(Math.min(3,count-j+j%3)-1)/2)*(share?23:17),yy=142+(Math.floor(j/3)-(count>3?.5:0))*21;
+    return shift(dot(xx,yy,share?9:7.5),200+(id-(n-1)/2)*21-xx,60-yy,id)
+   }):'')
+ });
+ if(k)pic+=all(r,j=>shift(dot(80+j*25,206,10,'#da6724'),200+(q*3+j-(n-1)/2)*21-(80+j*25),-146,q*3+j))+
+   (k===2?pop(tag(231,212,r?'餘數是 '+r+' 顆':'剛好分完，餘數是 0',202,peach,red),8):T(222,212,'還剩幾顆？',red));
+ else pic+=T(200,210,share?'輪流發，一人拿一顆':'每袋裝滿 3 顆',teal,20);
+ return [pic,n+' 顆糖，'+(share?'平分給 3 人，每人幾顆？':'每袋 3 顆，能裝滿幾袋？'),
+ [share?'先看有幾個人。平分時，每個人拿到的數量要一樣。':'總共 '+n+' 顆是被除數。每 3 顆裝一袋，3 是除數。',share?'輪流發糖，3 人各拿到 '+q+' 顆。商表示每人幾顆。':'一袋 3 顆，裝滿 '+q+' 袋。商表示裝滿幾袋。',r?(share?'餘數是剩下的顆數，已不夠每人再拿一顆。':'剩下的糖不夠再裝一袋，剩下的顆數就叫餘數。')+'餘數 '+r+' 比除數 3 小。':'全部剛好分完，餘數就是 0。'],
+ n+' ÷ 3 ＝ '+q+(share?' 顆':' 袋')+(r?'，餘 '+r+' 顆':''),
+ [share?'這裡的商 '+q+' 表示什麼？':'每袋 3 顆，餘數可能是 3 顆嗎？',share?'每人 '+q+' 顆':'不可能',share?q+' 個人':'可能',share?'3 是人數，商才是每人分到的顆數。':'還有 3 顆就能再裝一袋。']]
+}
+function inverse(n,k){
+ const total=4*n;
+ let pic=R(31,15,184,202,'#e7f5f1',16)+all(n,j=>{let y=116+(j-(n-1)/2)*37;
+ return pop(R(42,y-16,162,32,paper,16)+all(4,i=>dot(66+i*38,y,11,k===2?blue:teal)),j)});
+ pic+=tag(303,50,'每排 4 顆',131,k===2?gold:mint,navy)+(k===1?pop(R(244,66,118,40,sky,10)):'')+T(303,94,'共 '+n+' 排',blue,22)+trace('M253 116 H350',navy,2)+pop(T(303,153,'共 '+total+' 顆',red,25),4)+T(303,192,['合起來','找排數','找每排'][k],teal);
+ return [pic,'每排 4 顆，排了 '+n+' 排。乘法和除法怎麼互相檢查？',['把一排當一份。每份的顆數乘以排數，得到總量。','知道總量和每排幾顆，就能倒過來找排數。','用總量除以排數，得到原來的每排顆數。乘、除可以互相驗算，這叫互逆。'],[ '4 × '+n+' ＝ '+total+' 顆',total+' ÷ 4 ＝ '+n+' 排',total+' ÷ '+n+' ＝ 4 顆'][k],['每排 4 顆，哪個算式可以找出排數？',total+' ÷ 4',total+' × 4','把總量每 4 顆分一排，就能數出排數。']]
+}
+function estimate(n,k){
+ const x=v=>200+(v-200)*3.3;
+ let pic=all(2,j=>{
+  const y=74+j*104,v=j?203:n,u=x(v),a=v<200?'start':'end';
+  return L(33,y,367,y,ink,3)+all(11,i=>L(35+i*33,y-6,35+i*33,y+7,i===5?teal:ink,i===5?4:2))+
+  [150,200,250].map(z=>T(x(z),y+29,z,z===200?teal:ink,17)).join('')+
+  (k?trace('M'+u+' '+(y-4)+' Q'+((u+200)/2)+' '+(y-35)+' 200 '+(y-5),teal,4)+C(200,y,10,'none',teal,3):'')+
+  dot(u,y,7,'#dc662c')+T(u,y-38,v+' 元',red,18,a)+L(u,y-31,u,y-11,red,2)
+ });
+ return [pic,'買兩件物品，'+n+' 元和 203 元，大約要多少錢？',['兩個橘點代表原來的價錢。找找各自離哪個整百數最近。','兩個價錢都接近整百數 200。用 200 加 200 就能估出大概。','實際共 '+(n+203)+' 元。估算幫我們先抓大概，再檢查合理不合理。'],['先找最近的整百數','200 ＋ 200 ＝ 400',n+' ＋ 203 ≈ 400 元'][k],['「≈」表示什麼？','大約等於','一定相等','用接近的數來算，不保證正好相等。']]
+}
+function fraction(n,k,d){
+ const cx=123,cy=115;
+ let pic=C(cx,cy+6,92,'#e3aa67')+C(cx,cy,92,'#fff2cb','#ae6d33',3);
+ pic+=all(d,j=>{
+  const a=360*j/d-90,b=a+360/d,mid=(a+b)/2,pt=polar(cx,cy,60,mid),on=j<n;
+  const wedge=P('M123 115 L'+pts(polar(cx,cy,90,a))+' A90 90 0 0 1 '+pts(polar(cx,cy,90,b))+' Z','#fff',2,on?teal:'#ffe5ac');
+  const fruit=C(...pt,9,on?gold:'#e69963')+C(pt[0]-2,pt[1]-3,2,paper);
+  return k?pop(wedge+fruit,j):fruit
+ });
+ pic+=k?T(300,40,'取了幾份',teal,17)+(k===2?pop(R(268,49,64,44,mint,10)):'')+T(300,83,n,teal,36)+L(268,99,332,99,navy,4)+(k===1?pop(R(268,106,64,44,peach,10)):'')+T(300,143,d,red,36)+T(300,174,'平分幾份',red,17)+tag(300,209,'每份一樣大',130):T(305,98,'一整個',navy,22)+T(305,136,'蛋糕',red,24);
+ return [pic,'一個蛋糕平分成 '+d+' 份，取 '+n+' 份，是多少個蛋糕？',['一整個蛋糕是 1。分數能表示這個整體的一部分。','每塊要一樣大。下面的分母 '+d+' 說的是整個蛋糕平分成幾份。','數有黃點的綠色蛋糕塊。上面的分子 '+n+' 表示取了幾份。'+(n===d?'全部取完，剛好是 1 個。':'')],k===0?'1 個整體':n+'／'+d+' 個蛋糕'+(n===d?' ＝ 1 個':''),[n===d?'放回一塊，沒有重新切，哪個數不變？':'只多拿一塊，沒有重新切，哪個數不變？','分母','分子','切成的總份數沒變，變的是拿走的份數。']]
+}
+function decimal(n,k){
+ let pic=T(200,36,'1 公尺',navy,21)+P('M25 62V52H375V62',navy,2)+
+ all(10,i=>pop(R(25+i*35,75,35,57,i<n?teal:paper,1,navy,1.4)+T(42.5+i*35,111,i+1,i<n?paper:ink,17),i))+
+ T(25,157,'0',ink,16)+T(375,157,'1',ink,16)+
+ (k?(k===1?R(270,181,22,34,mint,6):C(262,204,10,'none',red,2))+T(136,207,n+'／10',blue,26)+T(200,206,'＝',ink,24)+T(245,207,n===10?1:0,navy,29)+C(262,204,4,red)+T(280,207,n%10,teal,29):T(200,202,'每一格都是 1 公尺的十分之一',teal,19));
+ return [pic,'一公尺長的紙帶分成十等份，塗了 '+n+' 格。',['十等份就是平分成十格。每一格是十分之一公尺，也就是 0.1 公尺。','十分位在小數點右邊第一個位置，表示有幾個十分之一。',n===10?'小數點左邊是個位。十格剛好是 1 公尺，1.0 和 1 一樣大。':'紅點是小數點。它的左邊是個位，右邊第一位是十分位。'+n+' 個 0.1 合起來是 '+(n/10).toFixed(1)+'。'],n+'／10 ＝ '+(n/10).toFixed(1),['如果只塗 1 格，是幾公尺？','0.1 公尺','1 公尺','整條是 1 公尺，平均分成十格，每格是 0.1 公尺。']]
+}
+function measures(n,k,liquid){
+ const a=liquid?'毫升':'公克',b=liquid?'公升':'公斤',num=n*250,unit=liquid?'杯':'包';
+ let pic=tag(95,32,'每'+unit+' 250 '+a,164)+all(n,j=>{
+  const x=32+(j%3)*45,y=155-54*Math.floor(j/3);
+  return pop(liquid?P('M'+x+' '+y+'h35l-4 41h-27z',blue,2,sky)+R(x+5,y+9,25,28,'#65b7ee',3):
+   R(x,y,34,43,'#fff0c1',6,'#996d32',1.8)+L(x+4,y+6,x+30,y+6,'#996d32')+T(x+17,y+31,'米',red,17),j)
+ });
+ if(liquid){
+  pic+=R(212,24,86,180,paper,8,blue,3)+P('M298 63h15q20 0 20 21v32q0 18 -20 18h-15',blue,5)+
+  `<rect class="fill991" x="216" y="${200-27*n}" width="78" height="${27*n}" rx="3" fill="#67c3ed"/>`+
+  all(7,i=>L(216,200-27*i,i%2?230:242,200-27*i,navy,2)+(i%2?'':T(375,206-i*27,i*250,ink,16,'end')))+T(369,19,'毫升',blue,15,'end')+L(204,92,302,92,red,3,'stroke-dasharray="6 4"')
+ }else{
+  pic+=R(207,103,164,99,'#8dcfc9',18,teal,3)+R(226,123,126,55,navy,10)+T(289,158,num+' 公克',paper,21)+
+   R(266,89,45,15,teal,2)+R(191,78,196,15,navy,7)+pop(R(237,13,104,64,'#ffefbd',12,'#996d32',2)+T(289,54,n+' 包米',navy,22))
+ }
+ const converted=num<1000?num+a:'1 '+b+(num===1000?'':' '+(num-1000)+' '+a);
+ return [pic,liquid?n+' 杯水倒進量杯，共有多少水？':n+' 包米一起秤，有多重？',[liquid?'容量是容器最多能裝的量。先看刻度，再讀水量。':'每包米重 250 公克。把米放上秤，看看總重量是多少公克。','每 4 '+unit+' 就有 1000 '+a+'，可以換成 1 '+b+'。',liquid?'量杯的刻度差是 250 毫升。紅虛線表示 1 公升。':'重量用公克或公斤。量水有多少，才用毫升或公升。'],k===2&&num>=1000?num+' '+a+' ＝ '+converted:'250 × '+n+' ＝ '+num+' '+a,[liquid?'水壺能裝多少水，適合用什麼單位？':'秤一包米有多重，適合用什麼單位？',a,liquid?'公克':'毫升',liquid?'水壺能裝的量是容量，用毫升或公升表示。':'米的重量用公克或公斤表示。']]
+}
+function lengthTime(n,k,clock){
+ let pic='';
+ if(clock){
+  const rot=n*6;
+  pic=C(121,116,100,navy)+C(121,116,93,paper)+
+  (n>=60?C(121,116,88,'none',mint,9):'')+
+  all(60,i=>L(...polar(121,116,89,i*6),...polar(121,116,i%5?84:79,i*6),navy,i%5?1:3))+
+  all(12,i=>T(...polar(121,122,66,i*30-90),i||12,navy,16))+
+  `<circle cx="121" cy="116" r="54" fill="none" stroke="${n>60?blue:teal}" stroke-width="6" transform="rotate(-90 121 116)" pathLength="60" stroke-dasharray="${n>60?n-60:n} 60" class="clock991"/>`+
+  `<g class="hand991" style="--turn:${rot}deg">${L(121,128,121,64,red,4)+P('M115 64L121 57L127 64Z',red,1,red)+C(121,116,6,gold,red,3)+C(121,29,4,red)}</g>`+
+  T(309,68,'秒針走了',ink,18)+T(309,115,n+' 秒',red,30)+tag(309,161,n===60?'剛好一圈':n>60?'超過一圈':'還沒一圈',135)+T(309,199,'一小格 1 秒',teal,17);
+  return [pic,'秒針從 12 出發，走了 '+n+' 秒。',['秒針每走一小格，時間就過了 1 秒。','數字與數字之間有 5 小格。走完一圈，就是 60 秒。',n>=60?'走完一圈是 1 分鐘。再看看多走幾小格。':'再走 '+(60-n)+' 秒就滿 1 分鐘。'],n>=60?n+' 秒 ＝ 1 分鐘'+(n>60?' '+(n-60)+' 秒':''):n+' 秒，還差 '+(60-n)+' 秒滿 1 分鐘',['從 12 走到 1，秒針走了多久？','5 秒','1 秒','大數字之間有 5 小格，每小格走 1 秒。']]
+ }
+ const end=40+16*n;
+ pic=R(14,116,372,86,'#ffecb7',9,'#bd8839',2)+all(21,i=>L(40+i*16,116,40+i*16,i%10===0?163:i%5===0?151:138,navy,2)+(i%10===0?T(40+i*16,189,i/10,navy,21):''))+
+ T(306,188,'公分',ink,16)+R(40,58,16*n,36,teal,2)+L(40,47,40,117,red,2)+L(end,47,end,117,red,2,'stroke-dasharray="5 4"')+
+ T(Math.max(80,Math.min(311,(40+end)/2)),35,n+' 毫米',teal,21)+
+ (k?trace('M40 213v7h160v-7',red,3)+T(283,225,'10 個小格',red,16):'');
+ return [pic,'把紙條左端對齊尺上的 0，右端到哪一格？',['這把尺放大了。從 0 開始數格子，每一小格是 1 毫米。','從 0 到 1 公分有 10 個小格，所以 1 公分等於 10 毫米。',n<10?'紙條還不到 1 公分。':'先數整公分，再數多出來的小格。'],n<10?'紙條長 '+n+' 毫米':n+' 毫米 ＝ '+Math.floor(n/10)+' 公分'+(n%10?' '+n%10+' 毫米':''),['尺上 1 公分裡有幾個 1 毫米？','10 個','60 個','毫米是長度單位，一公分裡有十個一毫米。']]
+}
+function angle(n,k,turned){
+ const cx=200,cy=169,angle=turned?180:0,dir=turned?1:-1,end=angle+n*dir;
+ const at=(r,a)=>polar(cx,cy,r,a),v=at(124,end),u=at(133,angle),arc='M200 169L'+pts(at(60,angle))+' A60 60 0 0 '+(+turned)+' '+pts(at(60,end))+'Z';
+ const sign=turned?-1:1;
+ let pic=R(200+(turned?-114:0),55,114,114,'#e3efed',0)+P('M200 44V169H'+u[0],'#6b989a',2,'none','stroke-dasharray="5 5"')+
+ P(arc,'none',0,n===90?'#79d8c8':'#ffcd83')+L(cx,cy,...u,navy,9)+
+ `<g class="arm991" style="--turn:${dir*n}deg">${L(cx,cy,...at(124,angle),teal,9)+C(...at(124,angle),6,teal)}</g>`+
+ C(cx,cy,8,gold,navy,3)+T(200,208,'頂點',navy,17)+(k===0?pop(C(200,169,15,'none',red,3)):k===1?T(200+sign*98,195,'邊',navy,18)+T(v[0]-sign*17,v[1], '邊',teal,18):'')+
+ (n===90?pop(P('M'+(cx+sign*23)+' 169v-23h'+(-sign*23),red,3)): '')+
+ tag(81,28,n===90?'剛好是直角':n<90?'比直角小':'比直角大',137,n===90?mint:peach,n===90?teal:red)+T(320,28,n+'°',navy,23);
+ return [pic,'把兩根木棒的一端固定，張開多少才是直角？',['相接的點是頂點。從頂點伸出的兩條邊，夾出一個角。','淺色方塊就像書角。轉動綠棒，讓它和方塊的邊重合。','兩條邊張開四分之一圈就是直角。換個方向，角仍一樣大。'],n===90?'直角 ＝ 四分之一圈 ＝ 90°':n+'° '+(n<90?'＜':'＞')+' 90°',['只把木棒換短，張開的大小不變，角會變嗎？','一樣大','變小','看兩邊張開多少，與木棒長短無關。']]
+}
+function area(n,k,inside){
+ const w=43*n,x=(400-w)/2,y=47,total=3*n,p=2*(3+n);
+ let pic=all(total,i=>{
+  const u=x+i%n*43,v=y+Math.floor(i/n)*43;
+  return R(u,v,43,43,paper,0,'#abc5c8',1.4)+(inside||k===2?pop(R(u+1,v+1,41,41,(i%n+Math.floor(i/n))%2?'#94dfcb':mint,1)+T(u+21.5,v+28,i+1,teal,16),i):'')
+ })+T(200,30,n+' 公分',red,19)+T(x-23,104,'3',red,20)+T(x-23,125,'公分',red,15);
+ if(!inside||k===2)pic+=trace('M'+x+' 47h'+w+'v129h-'+w+'Z',red,5)+C(x,y,7,gold,red,2);
+ pic+=T(200,215,inside?'每格 1 平方公分':'從黃點出發，沿紅線繞一圈',inside?teal:red,18);
+ return [pic,inside?'哪裡是面積？把長方形鋪滿，需要幾格？':'沿著長方形的邊走一圈，要走多遠？',
+ inside?['面積是裡面有多大。用一樣大的小方格來量一量。','邊長 1 公分的方格，面積是 1 平方公分。每排 '+n+' 格，有 3 排。','綠色方格算面積，紅色外框量周長。兩種單位不同。']:['周長是外框一圈的長度。從黃點走回黃點，每條邊走一次。','上、下各 '+n+' 公分，左、右各 3 公分。把四條邊都加起來。','紅線是周長。裡面的方格用來數面積，不用加進周長。'],
+ inside?n+' × 3 ＝ '+total+' 平方公分':[n,3,n,3].join('＋')+' ＝ '+p+' 公分',
+ [inside?'幫地板鋪滿磁磚，要看什麼？':'幫相框繞一圈緞帶，要看什麼？',inside?'面積':'周長',inside?'周長':'面積',inside?'鋪滿看裡面有多大，用面積。':'繞一圈看外邊有多長，用周長。']]
+}
+function votes(n,k){
+ const total=n+3,order=Array.from({length:total},(_,i)=>n<4?i>=3:i%3!==0||i>=9);
+ const ballot=(i,x,y,who)=>shift(R(x-13,y-14,26,28,who?sky:mint,5,who?blue:teal)+T(x,y+6,who?'乙':'甲',who?blue:teal,16),k?200+(i-(total-1)/2)*33-x:0,k?101-y:0,i);
+ let pic=k?R(15,12,370,209,paper,10,ink,2)+R(16,13,368,42,'#dbebf1',9)+[55,110,165].map(y=>L(15,y,385,y,ink,1.4)).join('')+[79,315].map(x=>L(x,13,x,221,ink,1.4)).join('')+
+ T(47,40,'組別',ink,17)+T(196,40,'每張代表一票',ink,17)+T(350,40,'票數',ink,17)+
+ [3,n].map((v,j)=>T(47,90+j*55,j?'乙':'甲',j?blue:teal,21)+all(v,i=>ballot(order.map((b,t)=>+b===j?t:-1).filter(t=>t!==-1)[i],99+i*32,82+j*55,j))+T(350,90+j*55,v,j?blue:teal,24)).join('')+
+ T(47,201,'合計',ink,18)+T(196,201,k===2?'3 ＋ '+n:'兩組共有幾票？',red,18)+T(350,201,k===2?total:'？',red,24):
+ tag(200,45,'每人投一票',148)+all(total,i=>ballot(i,200+(i-(total-1)/2)*33,101,order[i]))+T(200,172,'分成甲、乙兩組再數票',ink,20);
+ return [pic,'全班投票選活動，怎麼整理才好比較？',['統計表把資料分類，讓我們方便比較。每張票只能數一次。','找左邊的組別，沿著同一列讀右邊的票數。',n===3?'兩組一樣多，都是 3 票。合計就是把兩組加起來。':(n>3?'乙最多，甲最少。':'甲最多，乙最少。')+'合計是全部票數，和最多的票數不同。'],'3 ＋ '+n+' ＝ '+total+' 票',['「合計」要看哪個數？',total+' 票',Math.max(n,3)+' 票','把甲和乙都算進去，才是合計。']]
+}
+const scenes=[place,divide,inverse,estimate,fraction,decimal,measures,lengthTime,angle,area,votes];
+// The three navigation keys name the mathematical idea being demonstrated.
+const concepts=[
+ [['位值','千位','讀數'],['千','十個千','萬']],
+ [['分裝','商','餘數'],['平分','每份','餘數']],
+ [['乘法','找份數','驗算']],
+ [['接近','整百數','估算']],
+ [['整體','分母','分子']],
+ [['十等份','十分位','小數點']],
+ [['公克','公斤','重量'],['毫升','公升','容量']],
+ [['毫米','公分','換算'],['秒針','一圈','分鐘']],
+ [['頂點','角的邊','直角']],
+ [['外框','邊長','周長'],['方格','平方公分','面積']],
+ [['分類','看表','合計']]
+];
+const labels=['位值表','糖果工坊','彈珠盤','購物數線','蛋糕店','彩色紙帶','生活量測','尺與時鐘','木棒轉一轉','方格花園','投票箱'];
+const entry=(i,m=0)=>table[i-21][m];
+const illustrated=i=>i>=21&&i<=56;
+const gradeName4=i=>i>=45?'五年級':i>=32?'四年級':'三年級';
+// Fourth grade. Each model returns SVG, question, three readings, result, concept check and captions.
+const fourth=[
+ ['大數分節',big4,
+ ['萬','萬位 千位 萬位與千位 位值 個級 萬級 十進位 讀數',3,1,9,1,'萬位數字','',['分節','萬位','讀數']],
+ ['億','億位 億級 萬級 大數位值',2,1,9,1,'億位數字','',['分節','億位','讀數']]],
+ ['運算路線',order4,
+ ['先乘除','後加減 加法 先乘後加 混合計算',3,1,6,1,'綠色每袋','顆',['讀算式','先乘','再加']],
+ ['括號','括號優先 先加後乘 小括號',3,1,6,1,'綠色每袋','顆',['找括號','先加','再乘']],
+ ['同級','由左到右 先除後乘 同層',3,2,6,1,'要取的份數','份',['同一級','先除','再乘']]],
+ ['方塊實驗室',laws4,
+ ['分配律','分配 拆開',2,1,5,1,'右半部每排','格',['合起來','分兩塊','分配律']],
+ ['交換律','交換 乘法交換律',4,2,7,1,'每排格數','格',['數方格','轉個向','交換律']],
+ ['結合律','結合 乘法結合律',4,2,5,1,'盒數','盒',['看分組','先算袋','結合律']]],
+ ['四捨五入',round4,
+ ['到十位','四捨五入 約 十位 個位 取概數',347,340,349,1,'原來的數','',['找十位','看個位','概數']],
+ ['到百位','百位 整百 進位',350,300,399,1,'原來的數','',['找百位','看十位','概數']]],
+ ['一樣長的紙帶',equal4,
+ ['等值','等值分數 擴分 約分 分子 分母',2,2,6,1,'每半條再分成','份',['一半','再等分','等值']],
+ ['分數分類','真分數 假分數 帶分數 整數部分',5,1,11,1,'拿了幾個四分之一','份',['數份數','滿一條','換寫法']]],
+ ['五等份拼圖',sum4,
+ ['加法','同分母加法 同分母 分數單位 合併',2,1,4,1,'再加幾個五分之一','份',['看單位','合併','分子相加']],
+ ['減法','同分母減法 拿走 減去',2,1,4,1,'拿走幾個五分之一','份',['看單位','拿走','分子相減']]],
+ ['小數百格板',hundred4,
+ ['二位小數','0.05 0.5 百分之一 百分位 小數點 十分位 小數位 百分格 十分之一',35,0,99,1,'塗色方格','格',['整體','十分位','百分位']]],
+ ['量角器',degrees4,
+ ['向右量','度 度數 銳角 鈍角 直角 角度 平角 量角器 頂點 角的大小',120,5,180,5,'張開的角度','°',['對中心','找零度','讀角度']],
+ ['向左量','反向 另一側',120,5,180,5,'張開的角度','°',['對中心','找零度','讀角度']]],
+ ['幾何觀察窗',shapes4,
+ ['平行','平行線 距離 等距 長方形對邊',3,1,5,1,'兩線相距','格',['同方向','量距離','平行']],
+ ['垂直','垂直線 交角 相交 直角 長方形相鄰兩邊',90,30,150,15,'兩線夾角','°',['相交','看夾角','垂直']],
+ ['等腰','等腰三角形 三角形 腰 頂角 底角 對稱',4,2,6,1,'三角形的高','格',['找兩腰','對摺','等腰']],
+ ['多邊形','邊數 頂點 四邊形 正方形 正多邊形',5,3,8,1,'邊數','條',['連線','數頂點','多邊形']]],
+ ['方格地墊',rectangle4,
+ ['量面積','面積 長 寬 平方單位 平方公分 每排',5,2,8,1,'每排方格','格',['一平方','鋪滿','長乘寬']],
+ ['比周長','周長 一圈 外圍',5,2,8,1,'每排方格','格',['沿外框','數四邊','比單位']]],
+ ['立體積木',volume4,
+ ['堆疊','立方公分 長方體體積 體積 立方體 單位立方體 每層',2,1,4,1,'堆疊層數','層',['單位','每層','堆疊']],
+ ['拆層','分層 看不見 隱藏',2,1,4,1,'拆成幾層','層',['一層','拆開','數一數']]],
+ ['路程與時間',convert4,
+ ['公里','公里公尺 公尺 千公尺 km 路程',2,1,5,1,'路程','公里',['出發','走一段','換公尺']],
+ ['經過時間','小時 分鐘 時間換算 相隔 經過 跨時 時刻',45,5,100,5,'經過','分鐘',['起點','跨整點','相隔']],
+ ['分和秒','秒鐘 分秒換算 一分鐘',90,5,180,5,'總共','秒',['秒','滿一分','換算']]],
+ ['一週氣溫',graph4,
+ ['長條圖','長條 比較 最多 最少 高低 刻度',26,20,30,1,'星期三氣溫','°C',['看刻度','比高度','讀數量']],
+ ['折線圖','折線 趨勢 上升 下降 變化 氣溫',26,20,30,1,'星期三氣溫','°C',['時間','連點','看趨勢']]]
+];
+for(const [label,draw,...options] of fourth){
+ labels.push(label);scenes.push(draw);table.push(options.map(x=>x.slice(0,8)));concepts.push(options.map(x=>x[8]))
+}
+const band4=(x,y,w,h,d,n,fill=teal,delay=0)=>all(d,j=>R(x+j*w/d,y,w/d,h,'#fff',1,'#99b6bc',1.4)+(j<n?pop(R(x+j*w/d+1,y+1,w/d-2,h-2,fill,2),j+delay):''));
+const frac4=(x,y,a,b,c=navy)=>T(x,y-8,a,c,21)+L(x-18,y,x+18,y,c,2.4)+T(x,y+24,b,c,21);
+const tile4=(x,y,w,h,col,row,fill)=>all(row*col,j=>pop(R(x+j%col*w/col+1,y+Math.floor(j/col)*h/row+1,w/col-2,h/row-2,typeof fill==='function'?fill(j):fill,3),j));
+const arrow4=(x,y,c=teal)=>P('M'+x+' '+y+'v20m-7 -6l7 7 7-7',c,3);
+const dash4='stroke-dasharray="5 5"';
+function big4(n,k,m){
+ const val=m?100000000:10000,name=m?'億':'萬',zeros=m?8:4;
+ let g=T(200,31,'從右邊開始，每四位一節',ink,18);
+ const step=m?38:56,x=200-(zeros+1)*step/2;
+ g+=all(zeros+1,j=>{
+  const u=x+j*step,h=j===0,idx=zeros-j;
+  return pop(R(u+2,55,step-4,78,h?peach:idx>3?sky:mint,7)+T(u+step/2,84,['個','十','百','千','萬','十萬','百萬','千萬','億'][idx],h?red:navy,idx>4?15:17)+T(u+step/2,120,h?n:0,h?red:teal,28),zeros-j)
+ });
+ g+=all(m?2:1,j=>{
+  const a=x+step*(1+j*4);
+  return P('M'+(a+4)+' 142v7h'+(4*step-8)+'v-7',ink,2)+T(a+step*2,173,m&&!j?'萬級':'個級',ink,17)
+ });
+ g+=T(x+step/2,173,name+'位',red,16)+(k?pop(tag(200,215,n+' 個一'+name+' ＝ '+n+name,228)):T(200,215,'先找最左邊的非零數字',teal,18));
+ return [g,n+name+' 有多少個 0？試著從個位向左數。',['大數可以每四位分一節。從右邊數，先是個級，再來是萬級，接著是億級。','橘色的 '+n+' 在'+name+'位，表示有 '+n+' 個一'+name+'。','讀作「'+['','一','二','三','四','五','六','七','八','九'][n]+name+'」。後面的 '+zeros+' 個 0 要留著，才不會改變位值。'],n+' × '+val+' ＝ '+n*val,['把 '+n+' 放在'+name+'位，右邊留幾個 0？',zeros+' 個',(zeros-1)+' 個','從個位數到'+name+'位，右邊共有 '+zeros+' 位。'],['個、十、百、千是一節',n+name+' ＝ '+n+' 個一'+name]]
+}
+function order4(n,k,m){
+ const par=m===1,div=m===2;
+ const first=div?'24 ÷ 3':par?'2 ＋ '+n:n+' × 4';
+ const a=div?8:par?2+n:n*4,last=div||par?a*(div?n:4):a+2;
+ const rest=div?' × '+n:par?' × 4':'';
+ const expr=div?'24 ÷ 3 × '+n:par?'(2 ＋ '+n+') × 4':'2 ＋ '+n+' × 4';
+ let g=R(36,8,328,47,navy,12)+T(200,40,expr,paper,24);
+ if(div){
+  g+=all(k?n:3,j=>pop(R(200-(k?n:3)*30+j*60+3,77,54,82,j<3?mint:sky,9)+all(8,h=>dot(200-(k?n:3)*30+j*60+18+h%2*23,92+Math.floor(h/2)*17,6,j<3?teal:blue)),j));
+ }else{
+  g+=all(4,j=>{
+   const xx=par?28+j*88:90+j*75;
+   return pop(R(xx,70,par?79:66,109,mint,9,teal)+all(n,t=>dot(xx+(par?26:21)+t%2*25,94+Math.floor(t/2)*23,9))+(par?dot(xx+26,162,9,'#d47424')+dot(xx+51,162,9,'#d47424'):''),j)
+  });
+  if(!par)g+=dot(32,123,10,'#d47424')+dot(58,123,10,'#d47424');
+ }
+ g+=k?pop(tag(200,215,k===1?first+' ＝ '+a:'合起來有 '+last+' 顆',240,peach,red)):T(200,214,div?'先平分成 3 份':par?'每袋都放 2 顆橘球':'袋子外還有 2 顆橘球',ink,18);
+ return [g,expr+' 先算哪一部分？',[div?'乘和除同一級。從左往右讀，先把 24 顆分成 3 份。':par?'括號把加法圈在一起。每袋都有 2 顆橘球和 '+n+' 顆綠球。':'沒有括號時先乘除、後加減。4 袋綠球先合起來。','先算 '+first+'，得到 '+a+'。'+(div?'每份有 8 顆。':par?'這是一袋的顆數。':'這是四袋綠球的總數。'),div?'每份 8 顆，求同樣大小的 '+n+' 份，就乘以 '+n+'。':par?'每袋的全部都要算 4 次。橘球也有 4 組。':'袋外的 2 顆最後只加一次。試著切到「括號」，比較橘球的數量。'],expr+' ＝ '+last,['這個算式第一步算什麼？',first,div?'3 × '+n:par?n+' × 4':'2 ＋ '+n,div?'乘除同級，從左往右算。':par?'有括號，先算括號內的加法。':'乘法要比加法先算。'],['找出先算的部分',(div||par?a+rest:'2 ＋ '+a)+' ＝ ？']]
+}
+function laws4(n,k,m){
+ let pic;
+ if(m===0){
+  let w=21,x=200-(10+n)*w/2;
+  pic=tile4(x,74,(10+n)*w,78,10+n,3,j=>!k||j%(10+n)<10?teal:'#e88c3b')+
+   (k?T(x+105,55,'每排 10 格',teal,18)+T(x+210+n*w/2,55,'＋'+n,red,18)+trace('M'+(x+210)+' 65v96',red,2):tag(200,48,'每排 '+(10+n)+' 格',160))+
+   T(200,195,k?'3 排都要分成兩邊':'一共有 3 排',navy,20);
+  return [pic,'方格一共有 3 排，每排有 10 格和另外 '+n+' 格。可以怎麼拆？',['先把每排的格數加起來，再乘 3。','沿紅線分成兩塊。左邊有 3 排，右邊也有 3 排。','分配律讓 3 分別乘到括號裡的兩個數。拆開後總格數不變。'],'3 × 10 ＋ 3 × '+n+' ＝ '+3*(10+n),['拆開後，右邊那塊有幾格？','3 × '+n,n+' 格','每排多 '+n+' 格，3 排都要算。'],['3 × (10 ＋ '+n+')','左邊 3 × 10，右邊 3 × '+n]]
+ }
+ if(m===1){
+  const w=24*n;
+  pic=tag(200,20,k?'把整塊轉四分之一圈':'先數每排，再數排數',228)+
+  '<g '+(k?'class="rotate992"':'')+'>'+tile4(200-w/2,85,w,72,n,3,j=>j===0?'#e88c3b':teal)+'</g>'+T(200,226,k?'每排 3 格，共 '+n+' 排':'每排 '+n+' 格，共 3 排',ink,17);
+  return [pic,'把 '+n+' × 3 的方格板轉向，格子會變多嗎？',['找出橘色那一格，記住它在板子的哪裡。','轉向後，原本一排的 '+n+' 格變成一列。','乘法交換律就是兩數交換位置，積不變。減法、除法不能隨便交換。'],n+' × 3 ＝ 3 × '+n+' ＝ '+3*n,['換方向之後，總格數呢？','一樣多','多 3 格','每格都還在，橘色的一格也沒有消失。'],[n+' × 3','3 × '+n]]
+ }
+ pic=tag(200,37,'每袋 2 顆，每盒 3 袋',223)+all(n,j=>{
+   const x=200-n*36+j*72;
+   return R(x+3,57,66,121,k===1?'#f2f5fa':sky,11,k===1?faint:blue,2)+all(3,h=>pop(R(x+10,65+h*37,52,30,paper,9,teal,1.5)+dot(x+26,80+h*37)+dot(x+46,80+h*37),j*3+h))
+ })+T(200,211,k?'先數 '+3*n+' 袋':'每盒 6 顆',navy);
+ return [pic,'同樣的 '+n+' 盒糖，先算每盒幾顆，還是先算有幾袋？',['先算一盒。2 × 3 是每盒 6 顆，再乘盒數。','也能先數全部有 3 × '+n+' 袋。每袋仍然是 2 顆。','結合律改變先算哪兩個數。數的順序不變，積也不變。'],'(2 × 3) × '+n+' ＝ 2 × (3 × '+n+')',['只改乘法的括號位置，糖果會變多嗎？','不會','會','只是先分組的方式不同，一直都是 '+6*n+' 顆。'],['(2 × 3) × '+n,'2 × (3 × '+n+')']]
+}
+function round4(n,k,m){
+ const u=m?100:10,lo=Math.floor(n/u)*u,hi=lo+u,mid=lo+u/2,v=n>=mid?hi:lo,target=m?0:1,judge=Math.floor(n/(u/10))%10,x=40+(n-lo)*320/u;
+ let g=all(3,j=>R(116+j*58,8,52,61,j===target?(k===1?sky:mint):j===target+1&&k>0?peach:paper,8)+T(142+j*58,29,['百位','十位','個位'][j],ink,15)+T(142+j*58,60,String(n)[j],j===target?teal:j===target+1&&k?red:ink,27))+
+  L(40,145,360,145,navy,3)+all(11,j=>L(40+32*j,136,40+32*j,155,j===5?red:navy,2))+
+  [lo,mid,hi].map((t,j)=>T(40+160*j,181,t,j===1?red:navy,18)).join('')+
+  L(200,110,200,147,red,2,dash4)+dot(x,145,8,blue)+T(x,103,n,blue,19);
+ if(k===2&&v!==n)g+=trace('M'+x+' 132 Q'+((x+(v===lo?40:360))/2)+' 78 '+(v===lo?40:360)+' 132',teal,3)+C(v===lo?40:360,145,12,'none',teal,3);
+ g+=T(200,218,k===0?'先找要保留的位':k===1?'紅色虛線是中點 '+mid:n===v?'已經在左端，數值不變':judge<5?'不到中點，往下取':'到達或超過中點，往上取',ink,17);
+ return [g,n+' 用四捨五入取到'+(m?'百':'十')+'位，會選哪個數？',['概數是接近原數的數。先看要保留到哪一位，找出左右兩端。','只看右邊一位，這裡是 '+judge+'。0 到 4 捨去，5 到 9 進一。','取到中點也要進一。試著把原數調到 '+(mid-1)+' 和 '+mid+' 比較。'],n+(n===v?' ＝ ':' ≈ ')+v,[mid+' 正好在中點，四捨五入選哪個？',String(hi),String(lo),'看右邊那一位是 5，所以進一。'],[lo+' 和 '+hi+' 之間','右邊一位是 '+judge]]
+}
+function equal4(n,k,m){
+ if(!m){
+  const d=2*n;
+  let g=T(200,25,'兩條紙帶一樣長',ink,18)+band4(24,44,278,45,2,1)+frac4(352,66,1,2,teal)+
+   band4(24,129,278,45,k?d:2,k?n:1,blue)+frac4(352,152,k?n:1,k?d:2,blue)+
+   L(163,37,163,186,red,2,dash4)+T(200,215,k?'都塗到紅色虛線':'上下都塗半條',red,17);
+  return [g,'每半條再平分成 '+n+' 份，塗色的長度會變嗎？',['先對齊兩條一樣長的紙帶，各塗一半。','下方每一份都再切成 '+n+' 小份。總份數和塗色份數同時變成 '+n+' 倍。','分子、分母同乘一個數，大小不變，叫做擴分。反過來同除以公因數，就是約分。'],'1／2 ＝ '+n+'／'+d,['下方紙帶切得更細，塗色量呢？','一樣多','變得更多','兩條紙帶一樣長，而且塗到同一位置，這就是等值分數。'],['每條的 1／2','每半條有 '+n+' 小份']]
+ }
+ const whole=Math.floor(n/4),left=n%4,type=n<4?'真分數':'假分數',out=whole&&left?whole+' 又 '+left+'／4':whole?String(whole):n+'／4';
+ let g=all(3,j=>band4(65,24+j*59,222,40,4,Math.max(0,Math.min(4,n-j*4)),j<whole&&k?teal:blue)+T(333,51+j*59,n>=4*(j+1)&&k?'1 條':Math.max(0,Math.min(4,n-j*4))+' 份',ink,17))+
+  T(200,222,k?whole+' 整條，還有 '+left+' 小份':'一條有 4 等份',ink,20);
+ return [g,'有 '+n+' 個四分之一條，能合成幾條完整的紙帶？',['分子比分母小，叫做真分數。分子大於或等於分母，叫做假分數。','每 4 小份湊成 1 整條。數數看，還有幾小份？',whole&&left?'把完整的條數和剩下的真分數寫在一起，就是帶分數。':whole?'剛好合成整條，這個假分數也能寫成整數。':'還不到一整條。把份數加到 5，看看怎麼寫成帶分數。'],n+'／4'+(whole?' ＝ '+out:' ＜ 1'),[n+'／4 是哪種分數？',type,whole?'真分數':'假分數','分子 '+n+(whole?' 大於或等於':' 小於')+' 分母 4。'],[n+' 個 1／4',whole+' 條和 '+left+'／4 條']]
+}
+function sum4(n,k,m){
+ const a=m?4:1,b=m?4-n:1+n,op=m?' − ':' ＋ ';
+ let g=T(200,32,m?'原來塗了四份':'原來塗了一份',ink,19)+band4(35,47,330,48,5,a)+arrow4(200,102);
+ g+=band4(35,132,330,48,5,m?b:1);
+ g+=all(n,j=>{
+  let x=35+(j+(m?b:1))*66;
+  return m?pop(R(x+2,134,62,44,peach,3)+P('M'+(x+20)+' 144l26 24m-26 0l26 -24',red,3),j):
+    shift(R(x+2,134,62,44,blue,3)+T(x+33,163,'＋',paper,22),0,-80,j)
+ });
+ g+=T(200,214,m?'打叉的 '+n+' 份被拿走':'藍色是新加的 '+n+' 份',m?red:blue,18);
+ return [g,'把紙帶平分成 5 份，從 '+a+'／5 '+(m?'拿走':'再加')+' '+n+'／5。',['同分母表示用一樣大的分數單位。這裡每小份都是整條的五分之一。',m?'從 4 份中拿走 '+n+' 份，數數沒打叉的塗色部分。':'原來 1 份，加上藍色的 '+n+' 份。只加份數。','沒有重新切紙帶，每份仍然是五分之一，所以分母不變。'],a+'／5'+op+n+'／5 ＝ '+b+'／5'+(b===5?' ＝ 1':b===0?' ＝ 0':''),['算完後，每小份還是多大？','1／5','1／10','改變的是份數，原來的五等份沒有變。'],['每份是 1／5',a+op+n+' ＝ '+b+' 份']]
+}
+function hundred4(n,k){
+ const a=Math.floor(n/10),b=n%10,d=(n/100).toFixed(2);
+ let g=R(10,13,210,210,paper,8,faint)+all(100,j=>{
+  let x=15+Math.floor(j/10)*20,y=18+j%10*20;
+  return R(x,y,19,19,'#edf3f5',1,'#c4d6dc',.8)+(j<n?pop(R(x,y,19,19,j<a*10?teal:'#ee9b38',1),Math.floor(j/10)):'')
+ })+T(307,44,'整板是 1',navy,20)+
+  T(279,108,'0.',navy,34)+T(318,108,a,teal,34)+T(348,108,b,red,34)+
+  tag(308,153,a+' 個 0.1',150)+tag(308,200,b+' 個 0.01',150,peach,red);
+ if(k===1&&a)g+=P('M15 16h'+(20*a)+'v202H15Z',navy,3);
+ if(k===2&&b)g+=P('M'+(15+a*20)+' 18h20v'+b*20+'h-20Z',red,2);
+ return [g,'把正方形平分成 100 格，塗 '+n+' 格是多少？',['整板是 1，100 個小格一樣大。1 小格是百分之一，寫成 0.01。','直的一整列有 10 格，代表 0.1。綠色有 '+a+' 整列，所以十分位寫 '+a+'。','還有 '+b+' 格，百分位寫 '+b+'。試試只塗 5 格，再塗 50 格。'],d+' ＝ '+(a/10).toFixed(1)+' ＋ '+(b/100).toFixed(2),['把一整列的 10 格塗滿，代表多少？','0.10','0.01','每格是 0.01，一列是 10 個 0.01，等於 0.1。'],[n+'／100',a+' 個 0.1 和 '+b+' 個 0.01']]
+}
+function degrees4(n,k,m){
+ const x=200,y=190,theta=v=>m?v:180-v,pt=(r,v)=>polar(x,y,r,theta(v)-180);
+ const end=pt(166,n),base=pt(169,0),type=n<90?'銳角':n===90?'直角':n<180?'鈍角':'平角';
+ let g=P('M28 190 A172 172 0 0 1 372 190Z','#9abfc1',2,'#e1f3ef')+
+  all(37,j=>L(...pt(170,j*5),...pt(j%6?j%2?160:155:146,j*5),j%6?ink:navy,j%6?1.5:2.5))+
+  P('M200 190 L'+pts(pt(69,0))+'A69 69 0 0 '+m+' '+pts(pt(69,n))+'Z','none',0,'#ffcf6e')+
+  L(x,y,...base,navy,5)+
+  '<g style="--turn:'+((m?1:-1)*n)+'deg" class="ray992">'+L(x,y,...pt(166,0),teal,5)+C(...pt(166,0),7,teal,paper,2)+'</g>'+
+  all(7,j=>{const [px,py]=pt(122,j*30);return R(px-17,py-12,34,22,j===0&&k===1?gold:paper,5)+T(px,py+5,j*30,j===0?red:ink,15)})+
+  C(x,y,7,red,paper,2)+T(200,223,k===0?'紅點對頂點':k===1?(m?'從左邊 0° 起讀':'從右邊 0° 起讀'):n+'°  ·  '+type,navy,20);
+ if(n===90)g+=P('M200 168h'+(m?-22:22)+'v22',red,3);
+ return [g,'從'+(m?'左':'右')+'邊開始，綠色指針張開 '+n+'°，是哪一種角？',['量角器中心對準角的頂點。沿圓弧拖動綠點，也可以用下方滑桿。','讓深色底邊對準 0°，從這一側讀刻度。這張圖每小格是 5°。',n===90?'張開四分之一圈是直角。':n===180?'兩邊連成一直線，是 180 度的平角。':n<90?'比直角小，這是銳角。':'比直角大、比平角小，這是鈍角。'],n+'°  是'+type,[n+'° 是哪種角？',type,n<90?'鈍角':'銳角','直角是 90°，平角是 180°。比一比張開的大小。'],['中心對頂點','從 0° 起，每小格 5°']]
+}
+function shapes4(n,k,m){
+ const grid=all(17,j=>L(40+j*20,18,40+j*20,218,'#d3e3e3',1))+all(11,j=>L(40,18+j*20,360,18+j*20,'#d3e3e3',1));
+ if(m===0){
+  const y=58+20*n;
+  const g=grid+L(29,58,371,58,navy,5)+trace('M29 '+y+'H371',teal)+[95,200,305].map((x,j)=>pop(L(x,58,x,y,red,2,dash4)+P('M'+x+' 68h10v-10',red,2),j*3)).join('')+tag(200,203,'垂直距離 '+n+' 格',173);
+  return [g,'兩條直線相距 '+n+' 格。往兩邊一直延長，會碰到嗎？',['同一平面上，兩條不同直線往兩端延長都不相交，就叫平行。','沿著紅色虛線量，三個位置的垂直距離都是 '+n+' 格。','改變間距，兩條線方向仍相同。平行看的是方向和間距，不用比畫得多長。'],'兩條直線互相平行',['只把上面的線畫長，還平行嗎？','還是平行','不再平行','畫長不會改變方向。'],['兩條線都向左右延伸',n+' 格 ＝ '+n+' 格']]
+ }
+ if(m===1){
+  const end=a=>polar(200,118,100,a);
+  const g=grid+L(34,118,366,118,navy,5)+L(...end(-n),...end(180-n),teal,5)+C(200,118,6,red)+
+   (n===90?P('M228 118v-28h-28',red,3):P('M240 118A40 40 0 0 0 '+pts(polar(200,118,40,-n)),red,3))+
+   tag(80,41,n+'°',85,peach,red);
+  return [g,'兩條線相交，夾角是 '+n+'°。一定垂直嗎？',['交在一點叫相交。相交可以形成許多不同大小的角。','調到 90°，看交點附近是否出現紅色直角記號。','兩條直線相交成直角，才叫互相垂直。這時四個角都是直角。'],n===90?'90°，互相垂直':'相交，但不垂直',['只知道兩條線相交，能確定垂直嗎？','不能','能','必須有直角才是垂直。'],['先找交點',n+'° 和 90° 比一比']]
+ }
+ if(m===2){
+  const y=198-20*n;
+  const g=grid+P('M90 198L200 '+y+'L310 198Z',navy,3,mint)+
+    (k?'<g class="fold992">'+P('M90 198L200 '+y+'V198Z',teal,3,'#67cebd')+'</g>':'')+
+    L(200,y,200,198,red,2,dash4)+[145,255].map((x,j)=>L(x-8,(198+y)/2+(j?8:-8),x+8,(198+y)/2+(j?-8:8),red,4)+T(j?286:114,(198+y)/2,'腰',navy,18)).join('')+T(200,224,'底邊',ink,18);
+  return [g,'把高調到 '+n+' 格，左右兩條腰還一樣長嗎？',['有兩條邊一樣長的三角形叫等腰三角形。相同的短線記號表示等長。','沿中間虛線對摺，左半和右半能重合。','頂點沿中線上下移動，兩腰一直一樣長，兩個底角也相等。'],'兩腰等長，兩底角相等',['兩條腰的長度有什麼關係？','一樣長','左邊比較長','沿中線對摺，兩條腰能重合。'],['找相同的記號','沿中線對摺']]
+ }
+ const pts4=Array.from({length:n},(_,j)=>polar(200,110,91,360*j/n-90+(n===4?45:0))),name=['','','','三角形','四邊形','五邊形','六邊形','七邊形','八邊形'][n];
+ const d='M'+pts4.map(pts).join('L')+'Z';
+ return [P(d,'none',0,mint)+trace(d,teal,4)+pts4.map(([x,y],j)=>pop(C(x,y,6,red),j*2)).join('')+T(200,119,n+' 邊',navy,25)+T(200,228,'紅點是頂點',red,17),'用 '+n+' 條線段首尾相接圍起來，叫什麼圖形？',['多邊形由線段首尾相接圍成。圖中每一段直線都是一條邊。','兩條相鄰的邊碰在一起的地方叫頂點。沿外框數紅點。','邊數和頂點數相同。'+n+' 條邊就叫'+name+'。'],n+' 條邊，'+n+' 個頂點',['圖中有幾個頂點？',n+' 個',(n+1)+' 個','沿著邊走一圈，出發的紅點只算一次。'],['首尾相接','一個紅點算一次']]
+}
+function rectangle4(n,k,m){
+ const w=n*40,x=200-w/2,ar=n*3,per=2*(n+3);
+ let g=R(x,58,w,120,paper,0,navy,2)+all(n*3,j=>{
+  const xx=x+(j%n)*40,yy=58+40*Math.floor(j/n);
+  return R(xx,yy,40,40,'none',0,faint)+pop(R(xx+1,yy+1,38,38,m?(k===2?mint:'#f2f5f7'):j<n?mint:k?sky:paper,2)+(!m&&(k||j<n)?T(xx+20,yy+26,j+1,navy,16):''),j)
+ })+T(200,39,n+' 公分',navy,20)+T(x-19,111,'3',ink,17)+T(x-19,132,'公分',ink,14);
+ if(m)g+=trace('M'+x+' 58h'+w+'v120h-'+w+'Z',red)+C(x,58,6,gold,red,2);
+ g+=T(200,216,m?'紅線量一圈有多長':'每格邊長 1 公分',m?red:teal,18);
+ return [g,'長方形的兩邊是 '+n+' 公分和 3 公分。'+(m?'繞一圈要幾公分？':'能鋪幾塊 1 平方公分的小磁磚？'),
+ m?['沿著四條邊走一圈，量到的長度叫周長。','兩組對邊一樣長。把長和寬相加後再乘 2。','周長是 '+per+' 公分，面積是 '+ar+' 平方公分。先看要量的是邊還是裡面。']:['每塊磁磚面積是 1 平方公分。先看第一排有 '+n+' 塊。','不重疊也不留縫，每排 '+n+' 格，共有 3 排。','長方形的面積是長乘以寬。用公分量兩邊，面積就用平方公分。'],
+ m?'('+n+' ＋ 3) × 2 ＝ '+per+' 公分':n+' × 3 ＝ '+ar+' 平方公分',
+ [m?'繞一圈的長度用什麼單位？':'鋪滿裡面的面積用什麼單位？',m?'公分':'平方公分',m?'平方公分':'公分',m?'周長是長度，用公分。':'單位是邊長 1 公分的小正方形。'],m?['從黃點沿紅線出發',n+' ＋ 3 ＋ '+n+' ＋ 3']:['第一排有 '+n+' 格',n+' ＋ '+n+' ＋ '+n]]
+}
+function volume4(n,k,m){
+ // Isometric projection. Draw far cubes first, then the nearer ones, layer by layer.
+ const layers=k===0?1:k===1&&!m?1:n,split=m&&k>0;
+ const palettes=[['#92e2d4','#279b92','#11726e'],['#ffdf95','#eeab4e','#b96926'],['#a8d6fd','#5d9bdb','#346da7'],['#edc2ed','#b675bd','#885195']];
+ const a=split&&n>2?24:30,b=split&&n===4?6:split&&n===3?8:11,h=split&&n===4?17:split&&n===3?20:25;
+ const size=4*b+h,rise=split?size+8:h;
+ function cube(x,y,z,j){
+  const c=palettes[z%4];
+  const face=(p,color)=>P('M'+p.map(([u,v])=>(x+u)+' '+(y+v)).join('L')+'Z',paper,1.6,color);
+  const top=face([[0,0],[a,b],[0,2*b],[-a,b]],c[0]),left=face([[-a,b],[0,2*b],[0,2*b+h],[-a,b+h]],c[1]),right=face([[0,2*b],[a,b],[a,b+h],[0,2*b+h]],c[2]);
+  return shift(left+right+top,0,-16,2*z+j)
+ }
+ const base=(209-size+(layers-1)*rise)/2+4;
+ let g='';
+ for(let z=0;z<layers;z++){
+  const y=base-z*rise;
+  for(let r=0;r<2;r++)for(let col=0;col<2;col++)g+=cube(119+(col-r)*a,y+(col+r)*b,z,r*2+col);
+  g+=R(193,y+size/2-7,13,13,palettes[z][1],3)+T(217,y+size/2+6,'第 '+(z+1)+' 層 · 4 顆',navy,17,'start')
+ }
+ g+=T(200,228,m?'把每一層拉開來數':'每顆積木是 1 立方公分',ink,17);
+ return [g,'每層排成 2 × 2，堆 '+n+' 層。積木占多少空間？',
+ ['體積表示物體占了多少空間。每顆正方體的邊長都是 1 公分，體積是 1 立方公分。',m?'拉開來看，底下被擋住的積木也要算，每層 4 顆。':'從上面看，每排 2 顆，一層排 2 排。先算一層有幾顆。','每層 4 顆，總共 '+n+' 層。每一顆都要算一次，連被蓋住的也一樣。'],
+ '4 × '+n+' ＝ '+4*n+' 立方公分',['再放上同樣的一層，體積增加多少？','4 立方公分','1 立方公分','一層有 4 顆單位立方體，所以多 4 立方公分。'],['先看最底層','2 × 2 ＝ 4 顆']]
+}
+function convert4(n,k,m){
+ if(!m){
+  let g=R(20,116,360,43,'#647d8b',8)+L(24,137,376,137,paper,2,'stroke-dasharray="10 8"')+
+   trace('M30 137H'+(30+68*n),gold,6)+all(6,j=>L(30+j*68,92,30+j*68,137,navy,2)+C(30+j*68,137,6,j<=n?gold:paper,navy,2)+T(30+j*68,181,j,ink,17))+
+   all(n,j=>pop(R(35+68*j,68,58,28,mint,6)+T(64+68*j,88,'1000',teal,16),j*3))+
+   T(200,35,'每段 1000 公尺',teal)+T(200,217,'里程牌（公里）',ink,17);
+  return [g,'從 0 公里走到 '+n+' 公里，共走了幾公尺？',['公里和公尺都是長度單位。相鄰兩個里程牌相隔 1 公里。','每段是 1000 公尺，數數走了幾段。','把公里換成公尺，單位變小，同一段路的數字要乘 1000。'],n+' 公里 ＝ '+n*1000+' 公尺',['多走 1 公里，要多加幾公尺？','1000 公尺','100 公尺','兩個相鄰里程牌之間就是 1000 公尺。'],['先看走了幾段',n+' 個 1000 公尺']]
+ }
+ if(m===2){
+  const min=Math.floor(n/60),s=n%60;
+  const g=all(3,j=>{
+   const v=Math.min(60,Math.max(0,n-j*60));
+   return band4(25,22+57*j,258,37,12,v/5,j%2?blue:teal)+T(333,47+j*57,v+' 秒',ink,18)
+  })+tag(200,217,'每小格是 5 秒，滿一排是 1 分鐘',339);
+  return [g,'計時器走了 '+n+' 秒，有幾分幾秒？',['每格 5 秒，一排 12 格。秒是量時間長短的單位。','每湊滿 60 秒，就可以換成 1 分鐘。','整排有 '+min+' 排，還有 '+s+' 秒。時間換算要看 60。'],n+' 秒 ＝ '+min+' 分 '+s+' 秒',['2 分鐘等於多少秒？','120 秒','200 秒','一分鐘 60 秒，兩個 60 是 120。'],['12 × 5 ＝ 60 秒','滿 60 秒換 1 分鐘']]
+ }
+ const start=8*60+45,end=start+n,fmt=t=>Math.floor(t/60)+':'+String(t%60).padStart(2,'0');
+ const dial=(x,t,c)=>{
+  const hand=(r,a,w,color)=>L(x,77,...polar(x,77,r,a-90),color,w);
+  return C(x,77,61,paper,c,3)+all(12,j=>L(...polar(x,77,50,j*30),...polar(x,77,56,j*30),ink,2))+hand(32,t*.5,6,navy)+hand(48,t*6,3,c)+C(x,77,5,red)+T(x,165,fmt(t),c,21)
+ };
+ const cuts=[0,15,75,100],xx=v=>30+v*3.4;
+ const g=dial(91,start,teal)+dial(309,end,blue)+T(200,69,'經過',ink,16)+T(200,96,n+' 分',red,19)+
+ L(30,190,370,190,faint,7)+all(3,j=>n>cuts[j]?trace('M'+xx(cuts[j])+' 190H'+xx(Math.min(n,cuts[j+1])),[teal,blue,'#df8229'][j],7):'')+
+ [0,15,75,100].map(v=>L(xx(v),183,xx(v),197,navy,2)+T(xx(v),219,fmt(start+v),ink,15)).join('')+C(xx(n),190,6,gold,navy,2);
+ return [g,'上午 8:45 出發，經過 '+n+' 分鐘，幾點到？',['時刻是鐘面上的時間，經過時間是兩個時刻相隔多久。',n<15?'還不到 9 點，從 45 分直接往後數。':'8:45 到 9:00 要 15 分鐘。還要從 9:00 往後走 '+(n-15)+' 分鐘。','分針走一圈是 60 分鐘，時針前進一大格。看看終點的時刻。'],'8:45 過 '+n+' 分鐘 → '+fmt(end),['從 8:45 到 9:00 相隔多久？','15 分鐘','55 分鐘','到整點是 60 減 45，還差 15 分鐘。'],['先讀出發時間',n<15?'還沒到 9:00':'先走 15 分鐘，再走 '+(n-15)+' 分鐘']]
+}
+function graph4(n,k,m){
+ const vals=[22,24,n,25,23],days=['一','二','三','四','五'],xx=j=>86+j*68,yy=v=>185-v*5;
+ const hi=Math.max(...vals),winners=days.filter((d,j)=>vals[j]===hi).map(t=>'週'+t).join('、');
+ let g=T(17,22,'°C',ink,15)+all(7,j=>L(47,yy(j*5),387,yy(j*5),'#bbd2db',1)+T(32,yy(j*5)+5,5*j,ink,15))+
+  P('M47 26V185H390',navy,2)+all(5,j=>T(xx(j),211,'週'+days[j],j===2?red:ink,16));
+ if(m&&k)g+=trace('M'+vals.map((v,j)=>xx(j)+' '+yy(v)).join('L'),teal,4);
+ if(k&&!m)g+=L(47,yy(hi),385,yy(hi),red,2,dash4);
+ g+=vals.map((v,j)=>{
+  const x=xx(j),y=yy(v),c=j===2?'#db6a32':teal;
+  return (m?pop(C(x,y,7,c,paper,2),j*3):'<g class="grow992" style="--delay:'+j*65+'ms">'+R(x-20,y,40,185-y,c,3)+'</g>')+R(x-14,y-27,28,19,paper,5)+T(x,y-11,v,j===2?red:navy,17)
+ }).join('');
+ const trend=n>24?'上升 '+(n-24)+'°C':n===24?'持平':'下降 '+(24-n)+'°C';
+ return [g,'週一到週五的氣溫是 '+vals.join('、')+' 度。'+(m?'哪天升溫或降溫？':'哪一天最熱？'),
+ m?['折線圖用點標出各天的氣溫。橫軸是星期，縱軸是氣溫。','按時間順序把點連起來。從左往右看，往上是上升，往下是下降，水平表示沒變。','從週二到週三，氣溫'+trend+'。試把週三調成 24 度，再觀察。']:['長條圖用長條的高度比較數量。從 0 開始讀，這張圖每大格是 5 度。','沿最高的長條看回縱軸。紅虛線標出最高溫，有時會並列。','最高溫出現在'+winners+'。同一組資料切到折線圖，還能觀察升降。'],
+ m?'週二 → 週三：'+trend:winners+'最高，'+hi+'°C',
+ m?['從週四到週五，氣溫如何變化？','下降 2 度','上升 2 度','從 25 度變成 23 度，後面的點比較低。']:['縱軸相鄰兩條水平線差幾度？','5 度','1 度','從 0 到 5 是一格，從 5 到 10 也是一格。'],m?['每一天對應一個點','從左到右看升降']:['先讀縱軸的刻度','找最高的長條']]
+}
+// Drag on the arc, or use the same accessible range/step buttons.
+function attachArc4(){
+ const host=$('scene991');
+ if(guide5.i!==39||!host||host.dataset.arc)return;
+ host.dataset.arc='yes';
+ let pointer=null;
+ function update(e){
+  const svg=host.querySelector('svg'),matrix=svg?.getScreenCTM();
+  if(!matrix)return;
+  const pt=new DOMPoint(e.clientX,e.clientY).matrixTransform(matrix.inverse());
+  const dx=(pt.x-200)*(get().m?-1:1),dy=Math.max(0,190-pt.y);
+  if(Math.hypot(dx,dy)<35)return;
+  change(5*Math.round(Math.atan2(dy,dx)*36/Math.PI),true)
+ }
+ host.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0)return;
+  pointer=e.pointerId;host.setPointerCapture(pointer);update(e)
+ };
+ host.onpointermove=e=>{if(e.pointerId===pointer)update(e)};
+ host.onpointerup=host.onlostpointercapture=host.onpointercancel=e=>{if(pointer===e.pointerId)pointer=null}
+}
+
+// Allow a reader to open a specific illustration directly, without a keyboard.
+const picks4=[
+ '萬位 億位','先乘除 括號 同級','分配律 交換律 結合律','到十位 到百位',
+ '等值分數 真分數 假分數 帶分數','同分母加法 同分母減法','百分之一 0.05 0.5',
+ '銳角 直角 鈍角 平角','平行 垂直 等腰三角形 多邊形','面積 周長',
+ '堆疊 拆層','公里 經過時間 分和秒','長條圖 折線圖'
+].map(row=>row.split(' '));
+const prompts4=[
+ ['把同一個數字從萬位移到億位，代表的量怎麼變？','怎麼用四位一節，找出一億有幾個零？'],
+ ['為什麼有 2 顆球要留到最後才加？','加了括號，橘球要算幾次？','乘法和除法都出現時，要怎麼決定順序？'],
+ ['為什麼拆成兩塊後，兩邊都要乘 3？','方格轉了方向，什麼變了？什麼沒變？','先數袋和先數盒有什麼不同？'],
+ ['344 和 345 只差 1，取到十位為什麼不同？','取到百位時，為什麼要看十位？'],
+ ['紙帶分得更細，塗色的量有變嗎？','要怎麼從圖上看出假分數裡有幾個 1？'],
+ ['為什麼把份數加起來，分母還是 5？','為什麼拿走幾份，剩下的每份還是一樣大？'],
+ ['怎麼用百格板分辨 0.5 和 0.05？'],
+ ['怎麼知道要從哪個 0 度開始讀？','底邊朝左時，刻度要從哪裡讀？'],
+ ['哪裡看得出兩條線的距離沒變？','線碰在一起就算垂直嗎？','為什麼沿中線對摺，兩條腰會重合？','沿著外框走一圈，怎麼數才不會重複？'],
+ ['怎麼從一排的格數算出整塊面積？','為什麼量外框和量裡面要用不同的單位？'],
+ ['被擋住的積木怎麼數？','拆開後，怎麼確認沒有漏掉積木？'],
+ ['同一段路，改用公尺表示時，數字怎麼變？','經過整點時，時間要怎麼分兩段算？','怎麼看出剩下的秒數不夠一分鐘？'],
+ ['如果有兩天並列最高，圖上會長什麼樣子？','從週二到週三的線往下，表示什麼？']
+];
+
+// Grade 5: each row supplies its own search terms, control, three steps and prompt hint.
+const fifth=[
+ ['整除觀察站',groups5,
+ ['因數','整除 餘數 分組 因數與倍數',3,1,12,1,'12 顆每組放','顆','分組 看剩下 因數','每組的顆數改變後，怎麼從剩下的球判斷能不能整除？'],
+ ['倍數','往前跳 乘積',4,1,8,1,'每次跳 3 格，共跳','次','起點 連跳 倍數','為什麼每次跳一樣遠，就會踩到倍數？'],
+ ['公因數','共同因數 同時整除',3,1,6,1,'兩排每組都放','顆','分兩排 比餘數 找共同','為什麼只看其中一排還不能決定？'],
+ ['公倍數','共同倍數 相遇',4,2,8,1,'藍色每次跳','格','兩種跳法 找交會 公倍數','從同一個起點跳，怎麼找到兩邊都會踩到的格子？']],
+ ['等長紙帶',reduce5,
+ ['約分','最簡分數 公因數 分子 分母',3,2,6,1,'每幾小格併成一份','格','數小格 合併 最簡分數','為什麼分子、分母都變小，塗色長度卻不變？'],
+ ['擴分','等值分數 等分',3,2,6,1,'每份再切成','份','看原圖 再等分 等值','為什麼分子和分母要一起乘？'],
+ ['通分','公分母 共同分母',6,6,18,6,'每條分成','份','比大小 切同份 公分母','用 6 和 12 當公分母，兩條紙帶的塗色長度有差嗎？']],
+ ['分數拼接台',combine5,
+ ['異分母加法','加法 通分 相同單位 合併 異分母加減',1,1,3,1,'再加幾個三分之一','份','看單位 通分 接起來','為什麼不能把二分之一和三分之一加成五分之二？'],
+ ['異分母減法','減法 減去 剩下',1,1,3,1,'從四分之三拿走幾個六分之一','份','看單位 通分 拿走','圖上每小格代表多少？拿走的格數怎麼數？']],
+ ['分數取一部分',product5,
+ ['整數的幾分之幾','其中的 幾分之幾 整數乘分數 12顆 分數乘法',1,1,3,1,'3 組中取','組','平分 取幾組 合起來','12 顆的三分之二，為什麼要先分成 3 組？'],
+ ['分數乘分數','重疊 面積模型 分數的幾分之幾',2,1,3,1,'把四分之三分成 3 排，取','排','先塗 再取 重疊','為什麼只數兩次都選到的部分？']],
+ ['一人能分多少',share5,
+ ['平分','整數相除 分數 除不盡 被除數 除數 平均 分數表示商',3,1,7,1,'要分給 4 人的蛋糕','個','切四份 分給人 每人得','為什麼蛋糕數寫在分子，人數寫在分母？'],
+ ['商','數線 假分數 帶分數 餘數',5,1,8,1,'要除以 4 的數','', '一小步 走幾步 看商','有餘數時，怎麼在數線上找到精確的商？']],
+ ['小數量杯',decimal5,
+ ['小數乘法','小數位 位值 小數乘整數',3,1,5,1,'每杯 0.4 公升，共有','杯','一杯 倒一起 看位值','為什麼 4 個 0.1 乘 3，就超過一公升？'],
+ ['小數除法','平均 小數除以整數 等分 平分',3,2,6,1,'1.2 公升平均分成','杯','總量 平均分 每杯','1.2 公升分 5 杯時，為什麼需要用到百分位？']],
+ ['從部分看全體',ratio5,
+ ['比率','占 部分 全體 比值',5,0,20,1,'20 人中戴帽子的有','人','找全體 數部分 比率','同樣是 5 人，全體不同時，比率會一樣嗎？'],
+ ['百分率','百分之 百分比 % ％',25,0,100,1,'百格板塗了','格','當作百份 數格子 百分率','怎麼把百格板上的塗色寫成分數、小數和百分率？'],
+ ['折扣','打折 折價 原價 售價',8,1,10,1,'原價 200 元，現在打','折','原價 付幾份 省多少','打八折時，80% 是付的部分還是省下的部分？']],
+ ['剪一剪，拼面積',area5,
+ ['三角形','底 高 底邊 垂直 三角形面積',4,2,6,1,'垂直的高','公分','找底高 拼兩片 除以二','為什麼兩個一樣的三角形能拼出平行四邊形？'],
+ ['平行四邊形','平行四邊形面積 剪拼 斜邊',4,2,6,1,'垂直的高','公分','找高 剪一角 移過去','為什麼用垂直的高，不能直接用斜邊？'],
+ ['梯形','上底 下底 梯形面積',3,1,5,1,'上底長','公分','認兩底 轉半圈 拼起來','為什麼兩個梯形拼起來，底是上底加下底？']],
+ ['空間實驗室',space5,
+ ['體積','長寬高 長方體 立方公分 單位立方體',2,1,4,1,'每層 4 × 3，堆','層','一排 一層 堆起來','看不到的積木也要算，怎麼確認沒漏掉？'],
+ ['容積','內部 內長 內寬 內高 容器 厚度',4,1,5,1,'盒子的內高','公分','看外面 量裡面 可容納','為什麼要量盒子裡面的長、寬、高？'],
+ ['容量','公升 毫升 水量 水位 容量換算',6,1,10,1,'水深','公分','看底面 加水 換單位','怎麼用水箱說明 1 公升等於 1000 立方公分？']],
+ ['土地放大鏡',land5,
+ ['公畝','平方公尺 土地',3,1,10,1,'相連的公畝數','公畝','看邊長 數方格 換算'],
+ ['公頃','公頃換算',1,1,10,1,'相連的公頃數','公頃','看邊長 數公畝 換算'],
+ ['平方公里','平方千米 平方公里換算',2,1,10,1,'相連的平方公里數','平方公里','看邊長 數公頃 換算']],
+ ['鏡子兩邊',mirror5,
+ ['對稱軸','線對稱 對摺 蝴蝶 重合',3,1,4,1,'翅膀上的圓點離中線','格','找中線 對摺 重合','怎麼用對摺來檢查這條線是不是對稱軸？'],
+ ['對應點','鏡射 等距 垂直平分',3,1,5,1,'左邊的點離中線','格','找原點 量距離 找對點','兩個點和軸的距離一樣，還要檢查什麼？'],
+ ['找錯','不對稱 判斷',2,1,5,1,'右邊的點離中線','格','比位置 對摺 驗證','為什麼對摺之後兩個點沒有碰在一起？']],
+ ['時間積木',time5,
+ ['時間乘法','每次 共多久 合計 分鐘 小時 時間乘除',3,1,6,1,'每次 30 分鐘，共','次','每次 放一起 滿一時','為什麼 90 分鐘是 1 小時 30 分鐘，不能寫成 1.3 小時？'],
+ ['時間除法','平分 每份 換算 小時換分鐘',4,2,6,1,'把 2 小時平分成','份','換成分 平分 每份','平分時間時，先換成分鐘有什麼好處？']]
+];
+for(const [title,fn,...modes] of fifth){
+ labels.push(title);scenes.push(fn);
+ table.push(modes.map(a=>a.slice(0,8)));concepts.push(modes.map(a=>a[8].split(' ')));
+ picks4.push(modes.map(a=>a[0]));prompts4.push(modes.map(a=>a[9]||'邊長變成 10 倍，為什麼面積變成 100 倍？'));
+}
+const line5=(s,c=navy,y=219)=>T(200,y,s,c,18);
+const box5=(x,y,t,w=140,b=mint,c=teal)=>tag(x,y,t,w,b,c);
+const tile5=(x,y,a,b,w,h,c,fn)=>all(a*b,j=>{
+ const u=x+j%a*w,v=y+Math.floor(j/a)*h;
+ return R(u+1,v+1,w-2,h-2,typeof c==='function'?c(j):c,2)+ (fn?fn(j,u,v):'')
+});
+const strip5=(y,a,b,c=teal,t=b+'／'+a)=>band4(19,y,280,39,a,b,c)+T(351,y+26,t,c,19);
+const pair5=(q,a,b,why)=>[q,String(a),String(b),why];
+const dec5=x=>String(+x.toFixed(3));
+function groups5(n,k,m){
+ if(m===0||m===2){
+  const joint=m===2,ok=12%n===0&&(!joint||18%n===0),name=joint?'公因數':'因數';
+  function row(total,y){
+   const len=joint?18:25,left=200-total*len/2,r=total%n;
+   return T(200,y-12,total+' 顆'+(k?'，'+Math.floor(total/n)+' 組，剩 '+r+' 顆':''),navy,18)+
+   (k?all(Math.floor(total/n),j=>pop(R(left+j*n*len,y-1,n*len-1,36,mint,7,teal,1.5),j)):'')+
+   all(total,j=>dot(left+(j+.5)*len,y+17,len*.35,k&&j>=total-r?'#df652c':teal))
+  }
+  const g=row(12,joint?40:78)+(joint?row(18,127):'')+line5(!k?'每組放 '+n+' 顆':ok?'每顆都分好了':'橘色的球還不夠一組',ok?teal:red,207);
+  return [g,(joint?'12 顆和 18 顆分別':'12 顆球')+'每 '+n+' 顆一組，能剛好分完嗎？',
+   ['先數球，再按每組的顆數圈起來。'+(joint?'兩排分開圈。':''),'剛好分完就是整除，餘數是 0。試著調整每組的顆數。',joint?'能同時整除兩個數的數，是它們的公因數。':'12 除以一個正整數沒有剩下，這個數就是 12 的因數。'],
+   n+(ok?' 是':' 不是')+(joint?' 12 和 18':' 12')+' 的'+name,pair5(joint?'哪個數能同時整除 12 和 18？':'哪個數是 12 的因數？',joint?6:4,joint?4:5,joint?'12 和 18 除以 6 都沒有餘數。':'12 可以排成 3 組，每組 4 顆。'),['先看每組有幾顆','12 ÷ '+n+' ＝ '+Math.floor(12/n)+' 餘 '+12%n]]
+ }
+ const joint=m===3,max=24,x=j=>20+j*15;
+ const common=Array.from({length:24},(_,i)=>i+1).filter(v=>v%3===0&&v%n===0);
+ function steps(d,y,count,c){
+  return L(20,y,380,y,ink,2)+all(25,j=>L(x(j),y-5,x(j),y+6,ink,1.3)+(j%d===0?T(x(j),y+24,j,c,14):''))+
+   all(count,j=>pop(P('M'+x(j*d)+' '+y+'q'+(d*7.5)+' -52 '+d*15+' 0',c,2.7)+C(x((j+1)*d),y,5,c),j*2))
+ }
+ let g=T(200,24,'綠色每次跳 3 格',teal,18)+steps(3,65,joint?8:n,teal);
+ if(joint)g+=T(200,123,'藍色每次跳 '+n+' 格',blue,18)+steps(n,166,Math.floor(max/n),blue)+(k?common.map(v=>L(x(v),94,x(v),103,red,2,dash4)+L(x(v),129,x(v),160,red,2,dash4)+C(x(v),65,9,'none',red,2)+C(x(v),166,9,'none',red,2)).join(''):'');
+ else g+=box5(200,157,'從 0 跳了 '+n+' 次',182)+C(x(n*3),65,9,'none',red,2);
+ g+=line5(joint?(k?'紅圈是共同的落點':'從 0 出發，只比正數'):'每一步都一樣長',navy,222);
+ return [g,joint?'3 和 '+n+' 的正倍數，哪些在 24 以內相遇？':'每次跳 3 格，跳 '+n+' 次會到哪裡？',
+ ['從 0 出發，步子一樣大。這裡先看正的倍數。',joint?'把兩條數線對齊，找兩邊都會停下的數。':'每次多 3。觀察綠點，從左數到最後一個。',joint?'兩個數共同的倍數叫公倍數。紅圈標出 24 以內的正公倍數。':'3 乘以整數得到的數就是 3 的倍數。'],
+ joint?common.join('、'):'3 × '+n+' ＝ '+3*n,pair5(joint?'公倍數要符合哪個條件？':'第 5 次跳到哪裡？',joint?'兩邊都到':15,joint?'一邊到就好':8,joint?'要同時是兩個數的倍數。':'每次跳 3 格，跳 5 次共 15 格。'),['先看每一步',joint?'比對上下兩排':'跳了 '+n+' 次']]
+}
+function reduce5(n,k,m){
+ if(m===2){
+  const d=k?n:0;
+  const g=strip5(29,d||2,d?d/2:1)+strip5(114,d||3,d?d/3:1,blue)+(d?L(19+280/n,24,19+280/n,162,red,2,dash4):'')+line5(d?'每格都是 1／'+n:'先把左端對齊');
+  return [g,'1／2 和 1／3，怎麼讓每一小份都一樣大？',['分母不同，每一份的大小也不同。','把兩條紙帶都平分成 '+n+' 份。這個分母是 2 和 3 的公倍數。','把分母改成相同的數，分數大小不變，就叫通分。現在可以直接比塗了幾格。'],n/2+'／'+n+' ＞ '+n/3+'／'+n,pair5('哪個數也能當 2 和 3 的公分母？',24,8,'24 可以同時被 2 和 3 整除。'),['一格有多大？','公分母是 '+n]]
+ }
+ const a=m?1:n,b=m?n:1;
+ const g=strip5(32,3*a,2*a)+strip5(130,3*(k?b:a),2*(k?b:a),blue)+
+  [1,2].map(j=>L(19+j*280/3,26,19+j*280/3,177,red,2,dash4)).join('')+box5(158,107,(m?'每份切成 ':'每組合併 ')+n+' 格',177)+line5('紅線對齊，塗色一樣長');
+ return [g,(m?'把 2／3 的每份再切成 '+n+' 格':'把 '+2*n+'／'+3*n+' 每 '+n+' 格合成一份')+'，大小會變嗎？',
+ ['兩條紙帶一樣長。先看上面塗了幾份。',m?'每一份切得更細，總份數和塗色份數都變成 '+n+' 倍。':'沿著紅線看，每 '+n+' 個小格變成一大格。總份數和塗色份數都除以 '+n+'。',m?'分子和分母同乘一個正整數，大小不變，叫擴分。':'分子、分母同除以公因數叫約分。2 和 3 的公因數只有 1，所以 2／3 是最簡分數。'],
+ 2*a+'／'+3*a+' ＝ '+2*b+'／'+3*b,pair5('哪個和 2／3 一樣大？','4／6','2／6','分子和分母都乘 2，塗色的比例不變。'),['先看上面的紙帶','分子、分母都'+(m?'乘':'除以')+' '+n]]
+}
+function combine5(n,k,m){
+ const d=m?12:6,a=m?9:3,b=2*n,total=m?a-b:a+b,end=m?12:Math.max(6,total),op=m?' − ':' ＋ ',v=m?'3／4':'1／2',w=n+'／'+(m?6:3);
+ const band=(y,len,bits,c,label)=>band4(21,y,252,36,len,bits,c)+T(337,y+25,label,c,19);
+ let g=band(17,k?d:m?4:2,k?a:m?3:1,teal,k?a+'／'+d:v)+band(79,k?d:m?6:3,k?b:n,blue,k?b+'／'+d:w)+T(146,73,op,navy,22);
+ if(k===2){
+  const width=252/d;
+  g+=all(end,j=>R(21+j*width,151,width,36,j<a?teal:paper,2,faint)+
+   (j>=a&&!m&&j<total?shift(R(22+j*width,152,width-2,34,blue,2),-a*width,-72,j-a):'')+
+   (m&&j>=total&&j<a?pop(R(21+j*width,151,width,36,peach,2)+T(21+(j+.5)*width,176,'×',red,19),a-j):''))+
+   (end>d?L(273,143,273,196,red,3,dash4):'')+line5(total+' 格，每格都是 1／'+d);
+ }else g+=line5(k?'現在每一格同樣大':'同樣長的兩條紙帶',ink,180);
+ return [g,v+op+w+'，可以直接算份數嗎？',['先看上下兩條紙帶，一格代表的量不同。','通分後每一格都是 1／'+d+'。塗色長度不變。',m?'從上面的 '+a+' 格拿走 '+b+' 格，剩 '+total+' 格。':'把藍色的 '+b+' 格接在綠色後面。'+(total>d?'超過一條也可以繼續接。':'分母仍然是 6。')],
+ a+'／'+d+op+b+'／'+d+' ＝ '+total+'／'+d,pair5('通分後一格代表多少？','1／'+d,'1／'+(m?10:5),'每條紙帶都切成了 '+d+' 等份。'),[v+op+w,a+' 格'+op+b+' 格']]
+}
+function product5(n,k,m){
+ const v=4*n;
+ if(!m){
+  const g=all(3,j=>{
+   const x=28+j*117,sel=k&&j<n;
+   return R(x,35,106,127,sel?mint:paper,15,sel?teal:faint,2)+all(4,t=>pop(dot(x+30+t%2*46,76+Math.floor(t/2)*45,16,k&&!sel?'#a5b9c6':teal),j*3+t))+T(x+53,188,sel?'取這組':'4 顆',sel?teal:ink,17)
+  })+line5('每組是全部的 1／3');
+  return [g,'12 顆球的 '+n+'／3 是幾顆？',['分母是 3，把 12 顆球平分成 3 組。','分子是 '+n+'，從中取 '+n+' 組。','每組 4 顆，取 '+n+' 組就有 '+v+' 顆。'],'12 × '+n+'／3 ＝ '+v,pair5('每一組有幾顆球？',4,3,'12 顆平分成 3 組，每組 4 顆。'),['12 ÷ 3 ＝ 4','每組 4 顆，取 '+n+' 組']]
+ }
+ const g=tile5(66,31,4,3,67,52,j=>j%4===3?paper:!k||j>=4*n?mint:teal,(j,x,y)=>R(x,y,67,52,'none',0,ink,1)+
+  (k&&j%4<3&&j<4*n?pop(T(x+33,y+34,'✓',paper,24),j):''))+
+  (k?trace('M62 27H271V'+(35+52*n)+'H62Z',red,3):'')+line5(k?'只數打勾的 '+3*n+' 格':'左邊三列占整張的 3／4');
+ return [g,'先取整張的 3／4，再取這一塊的 '+n+'／3，剩下整張的多少？',['先看直的 4 列，左邊 3 列是整張的四分之三。','把這 3 列平分成 3 排，從上面取 '+n+' 排。','整張有 12 格。打勾的部分同時符合兩個條件，占整張的 '+3*n+'／12。'],'3／4 × '+n+'／3 ＝ '+3*n+'／12',pair5('每一小格是整張的多少？','1／12','1／7','每排 4 格，共有 3 排。'),['先取 3／4','再取其中 '+n+'／3']]
+}
+function share5(n,k,m){
+ const a=Math.floor(n/4),b=n%4,out=n+'／4'+(a?' ＝ '+a+(b?' 又 '+b+'／4':''):'');
+ let g='';
+ if(m){
+  g=all(9,j=>L(36+j*41,105,36+j*41,131,navy,j%4?1.5:4)+(j%4?T(36+j*41,151,j,ink,16)+L(26+j*41,157,46+j*41,157,ink,1.7)+T(36+j*41,175,4,ink,16):T(36+j*41,163,j/4,navy,19)))+L(36,118,364,118,navy,2)+
+  all(n,j=>pop(P('M'+(36+41*j)+' 112q20.5 -59 41 0',teal,3),j*2))+C(36+41*n,118,7,red)+T(36+41*n,65,n+'／4',red,19)+line5('從 0 往右，每一步是 1／4');
+ }else{
+  const x=j=>200-(n-1)*26+52*j;
+  g=all(n,j=>C(x(j),60,24,'#ffdc93',red,1.4)+P('M'+x(j)+' 60v-24a24 24 0 0 1 24 24Z',paper,1.5,k?teal:'#ffdc93')+L(x(j)-24,60,x(j)+24,60,paper,2)+L(x(j),36,x(j),84,paper,2))+
+  (k?all(n,j=>shift(P('M'+(x(j)-12)+' 161v-24a24 24 0 0 1 24 24Z',teal,1.6,mint),12,-101,j)):arrow4(200,100))+
+  line5(k?'同一人從每個蛋糕拿一份':'每個蛋糕平分成 4 份',ink,205)
+ }
+ return [g,m?n+' ÷ 4 的商在數線哪裡？':n+' 個一樣大的蛋糕平分給 4 人，每人分到多少個？',
+ [m?'0 到 1 平分成 4 段，每一段長四分之一。':'每個蛋糕都切成一樣大的 4 份，讓 4 人各拿一份。',m?'從 0 出發走 '+n+' 小步，紅點就是商。':'綠色代表其中一人拿的部分，每個蛋糕拿四分之一。','被除數寫在分子，除數寫在分母。'+(a?'每 4 個四分之一合成 1 個整體。':'商小於 1。')],
+ n+' ÷ 4 ＝ '+out,pair5('改成 1 個蛋糕平分給 4 人，每人拿多少？','1／4 個','4 個','把一整個分成 4 等份，每個人只拿其中一份。'),['每份 1／4',n+' 個 1／4']]
+}
+function decimal5(n,k,m){
+ const ml=m?1200/n:400,per=dec5(ml/1000),sum=dec5(n*ml/1000);
+ function glass(x,y,w,h,f,label,delay){
+  const water=h*f;
+  return R(x,y,w,h,paper,3)+
+    (water?'<g class="water993" style="--y:'+(y+h)+'px;--delay:'+delay*90+'ms">'+R(x+1,y+h-water,w-2,water,'#71d2dd',2)+'</g>':'')+
+    P('M'+x+' '+y+'v'+h+'h'+w+'v-'+h,navy,2.5)+
+    all(9,j=>L(x,y+h*(j+1)/10,x+(j===4?10:5),y+h*(j+1)/10,ink,1.5))+
+    T(x+w/2,y+h+23,label,navy,16)
+ }
+ let g=T(200,25,'每個小杯裝滿是 1 公升',ink,17)+all(n,j=>glass(200-30*n+j*60+6,45,48,81,m&&!k?0:ml/1000,m&&!k?'？':per,j));
+ g+=box5(200,208,m?'總量 1.2 公升':k?'合起來 '+sum+' 公升':'每杯 0.4 公升',213,sky,blue)+
+  (m?P('M200 185v-24m-6 7l6-7 6 7',blue,2.5):arrow4(200,156,teal));
+ return [g,m?'1.2 公升平均倒進 '+n+' 個杯子，每杯有多少公升？':'每杯裝 0.4 公升，'+n+' 杯共有多少公升？',
+  m?['1.2 公升就是 1200 毫升。換成小單位比較好分。','每杯分到 '+ml+' 毫升，各杯水面一樣高。','1000 毫升是 1 公升。把每杯的毫升換回公升。']:['杯子分成 10 等份，水面在第 4 格，每杯裝了 4 個 0.1 公升。','把 '+n+' 杯的量加起來，共有 '+4*n+' 個 0.1 公升。','每 10 個 0.1 湊成 1。小數乘整數也能用相同的量一直加。'],
+  (m?'1.2 ÷ '+n+' ＝ '+per:'0.4 × '+n+' ＝ '+sum)+' 公升',
+  pair5(m?'1.2 公升等於多少毫升？':'0.4 公升是幾個 0.1 公升？',m?1200:4,m?120:40,m?'1 公升加 0.2 公升就是 1000 加 200 毫升。':'每個小格是 0.1 公升，4 格就是 0.4 公升。'),m?['1.2 公升 ＝ 1200 毫升','1200 ÷ '+n+' ＝ '+ml+' 毫升']:['0.4 是 4 個 0.1','4 × '+n+' ＝ '+4*n+' 格']]
+}
+function ratio5(n,k,m){
+ if(m===2){
+  const pay=20*n;
+  const g=box5(200,43,'原價 200 元',165)+tile5(25,77,10,1,35,69,j=>!k||j<n?teal:peach,(j,x,y)=>T(x+17,y+41,20,!k||j<n?paper:red,16))+
+   (k?L(25+35*n,68,25+35*n,155,red,2.5,dash4):'')+line5(k?'付 '+n+' 份，省下 '+(10-n)+' 份':'原價分成 10 份，每份 20 元',navy,195);
+  return [g,'原價 200 元，打 '+n+' 折要付多少錢？',['把原價當成 100%，分成 10 等份。','打 '+n+' 折就是付原價的 '+10*n+'%。綠色是要付的部分。','用原價減掉付款金額，就知道省下多少錢。'],'付 '+pay+' 元，省 '+(200-pay)+' 元',pair5('打七折是付原價的多少？','70%','30%','付七成，省三成。'),['每份占 10%','20 × '+n+' 元']]
+ }
+ const total=m?100:20,p=n*100/total;
+ let g=m?tile5(12,18,10,10,20,20,j=>j<n?teal:'#dce7ec',(j,x,y)=>j<n&&j%10===9?T(x+10,y+15,'✓',paper,13):''):
+ all(20,j=>{
+  const x=36+j%5*39,y=40+Math.floor(j/5)*48;
+  return C(x,y,12,'#ffe1b4',ink,1.3)+C(x-4,y+1,1.5,ink)+C(x+4,y+1,1.5,ink)+P('M'+(x-4)+' '+(y+5)+'q4 4 8 0',ink,1.4)+
+  (j<n?pop(P('M'+(x-13)+' '+(y-4)+'a13 13 0 0 1 26 0Z',teal,2,teal)+L(x-13,y-4,x+18,y-4,teal,4),j):'')
+ });
+ g+=T(304,43,m?'全部 100 格':'全班 20 人',navy,19)+frac4(304,105,n,total,teal)+
+  (k?box5(304,182,k===1?dec5(n/total):p+'%',123,sky,blue):T(304,183,'部分 ÷ 全體',blue,17));
+ return [g,m?'塗了 '+n+' 格，占百格板的百分之幾？':'全班 20 人，'+n+' 人戴帽子。戴帽子的比率是多少？',
+ ['先找全體。這裡把全部 '+total+(m?' 格':' 人')+' 看成 1。','比率是部分除以全體。分母放全體，分子放要看的部分。','百分率是把全體看成 100 等份。'+(m?'每格代表 1%。':'每人占 5%。')],n+'／'+total+' ＝ '+dec5(n/total)+' ＝ '+p+'%',pair5('全部都選到，百分率是多少？','100%','1%','全部占全體的 1，也就是 100%。'),['先找全體 '+total,n+' ÷ '+total+' ＝ '+dec5(n/total)]]
+}
+function area5(n,k,m){
+ // Both copies use congruent geometry; the translated cut and half-turn preserve area.
+ const trap=m===2,tri=m===0,scale=trap?27:24,h=trap?4:n,y=183-h*scale,x=trap?200-(n+7)*scale/2:106,
+  b=6*scale,s=trap?scale:48,r=x+s+(trap?n*scale:0),bottom=183;
+ const path=(p,c,f)=>P('M'+p.map(pts).join('L')+'Z',c,2.6,f);
+ const A=[x,bottom],B=[x+b,bottom],D=[x+s,y],E=[x+s,bottom],F=[x+s+b,y],H=[x+s+b,bottom],G=[r,y],J=[x+b+n*scale,bottom];
+ const flip=(pic,u,v)=>'<g class="turn993" style="transform-origin:'+u+'px '+v+'px">'+pic+'</g>';
+ let g=path(tri?[A,B,D]:trap?[A,B,G,D]:[A,B,F,D],teal,mint);
+ if(m===1&&k){
+  g=path([E,B,F,D],teal,mint)+P('M'+pts(A)+'L'+pts(D)+'L'+pts(E)+'Z',ink,2,'none',dash4)+
+  (k===1?path([A,D,E],red,peach):shift(path([B,F,H],red,peach),-b,0));
+ }else if(k){
+  if(tri)g+=flip(path([A,B,D],blue,sky),(B[0]+D[0])/2,(y+bottom)/2);
+  if(trap)g+=flip(path([A,B,G,D],blue,sky),(B[0]+G[0])/2,(y+bottom)/2);
+ }
+ g+=L(x+s,y,x+s,bottom,red,2.5,dash4)+P('M'+(x+s)+' 171h12v12',red,2.3)+
+  R(x+s+4,(y+bottom)/2-14,40,23,paper,4)+T(x+s+24,(y+bottom)/2+3,'高 '+h,red,16)+
+  T(x+b/2,207,trap?'下底 6':'底 6',teal,17);
+ if(trap)g+=T(x+s+n*scale/2,y-10,'上底 '+n,teal,17)+(k?T(x+b+n*scale/2,207,n,blue,17)+T(r+b/2,y-10,6,blue,17):'');
+ else g+=T(200,y-12,k?(tri?'兩片一樣大':k===1?'沿虛線剪開':'平移後沒有空隙'):'紅色虛線是高',navy,17);
+ g+=T(200,230,'長度單位為公分',ink,15);
+ const f=trap?'(6 ＋ '+n+') × 4 ÷ 2':tri?'6 × '+n+' ÷ 2':'6 × '+n;
+ if(k&&m!==1)g='<g class="wide993">'+g+'</g>';
+ return [g,trap?'上底 '+n+'、下底 6、高 4。兩個相同的梯形能拼成什麼？':'底 6 公分，高 '+n+' 公分。'+(tri?'兩個相同的三角形能拼成什麼？':'把左邊的三角形移到右邊，面積會變嗎？'),
+ [trap?'平行的兩邊是上底和下底。它們之間的垂直距離就是高。':'選一條邊當底。紅色虛線和底垂直，小方角表示直角。',m===1?'沿高剪下一個三角形。移動時不拉長，也不縮小。':'複製一片，繞著斜邊的中點轉半圈。兩片正好拼成平行四邊形。',trap?'拼成的底是上底加下底，高不變。算一個梯形時要除以 2。':tri?'拼起來的面積是底乘高。只要一片，所以除以 2。':'左邊剪下的角正好補滿右側。長方形的長是原來的底，寬是原來的高。'],
+ f+' ＝ '+(trap?(6+n)*2:tri?3*n:6*n)+' 平方公分',pair5(m===1?'剪拼後面積會怎樣？':'為什麼最後要除以 2？',m===1?'一樣大':'拼了兩片',m===1?'變大':'有兩條斜邊',m===1?'只移動原來的一片，沒有增加或減少。':'兩片全等，原圖只占一半。'),[trap?'先找平行的兩邊':'高和底要垂直',trap?'拼成的底是 '+(n+6):tri?'拼成底 6、高 '+n+' 的圖形':'把左邊移到右邊']]
+}
+function space5(n,k,m){
+ if(!m){
+  const depth=k?3:1,layers=k===2?n:1;
+  const face=(p,c)=>P('M'+p.map(pts).join('L')+'Z',paper,1.5,c);
+  let g='';
+  for(let z=0;z<layers;z++)for(let a=0;a<4;a++)for(let b=0;b<depth;b++){
+   const x=110+24*(a-b),y=90+(a+b)*11-z*24+12*(layers-1)-5*(depth-1),c=[['#87ded1','#199584','#076b64'],['#ffd78a','#e9952e','#b45b17'],['#a1d1ff','#4587c7','#325897'],['#eac4f4','#ab78be','#764293']][z];
+   const cube=face([[x,y],[x+24,y+11],[x,y+22],[x-24,y+11]],c[0])+face([[x-24,y+11],[x,y+22],[x,y+46],[x-24,y+35]],c[1])+face([[x,y+22],[x+24,y+11],[x+24,y+35],[x,y+46]],c[2]);
+   g+=shift(cube,0,-25,z*4+b+a)
+  }
+  g+=T(306,64,'每排 4 顆',navy,18)+T(306,107,'每層 3 排',ink,18)+box5(306,155,'共 '+n+' 層',122)+line5('每顆積木是 1 立方公分');
+  return [g,'長 4、寬 3、高 '+n+' 公分。要多少顆單位積木才能排滿？',['從一排開始，每顆積木的邊長都是 1 公分。','一排 4 顆，3 排鋪成一個底層。每層有 12 顆。','體積是占有的空間。每層 12 顆，乘以層數，也包含被擋住的積木。'],'4 × 3 × '+n+' ＝ '+12*n+' 立方公分',pair5('多疊一層增加多少體積？','12 立方公分','7 立方公分','每層都排 4 × 3 顆。'),['先排滿 4 顆','4 × 3 ＝ 12 顆']]
+ }
+ const tank=m===2,h=tank?10:n,scale=tank?15:26,inside=tank?10:6,depth=tank?10:4,x=200-inside*scale/2,y=180-h*scale,w=inside*scale,thick=tank?6:scale;
+ const g=R(x-thick,y,w+2*thick,180-y+thick,'#7293a8',3)+R(x,y,w,180-y,paper,0)+
+  ((tank||k)?'<g class="water993" style="--y:180px;--delay:0ms">'+R(x,180-n*scale,w,n*scale,'#79d8e5',0)+'</g>':'')+
+  all(h+1,j=>L(x+w,180-scale*j,x+w+10,180-scale*j,ink,2))+
+  T(x+w+49,186-scale*n,(tank?'深 ':'高 ')+n,navy,16)+
+  (tank?T(200,22,'內底 10 × 10 平方公分',navy,17):T(200,y-23,'內寬 4 公分',navy,18))+
+  L(x,170,x+w,170,navy,2)+T(200,165,'內長 '+inside,navy,16)+
+  T(200,228,tank?'每格高 1 公分':'兩側和底部各厚 1 公分',ink,16);
+ return [g,tank?'內底長、寬各 10 公分，水深 '+n+' 公分。有多少毫升？':'盒子內長 6、內寬 4、內高 '+n+' 公分。能裝多少水？',
+ tank?['底面積是 10 乘 10，等於 100 平方公分。','水深每增加 1 公分，水的體積就多 100 立方公分。','1 立方公分的水是 1 毫升。1000 毫升就是 1 公升。']:['這是從正面看到的盒子。灰藍色是盒壁，裡面空的部分才可以裝水。','容積是容器內部能容納的空間。裝滿時，水和盒子的內部一樣大。','用裡面的長、寬、高相乘。不能把盒壁和底板也算進去。'],
+ tank?n*100+' 毫升 ＝ '+dec5(n/10)+' 公升':'6 × 4 × '+n+' ＝ '+24*n+' 立方公分',pair5(tank?'100 立方公分的水是多少？':'算盒子的容積，要用哪一種長度？',tank?'100 毫升':'內長',tank?'1 毫升':'外長',tank?'每 1 立方公分等於 1 毫升。':'盒壁占掉的空間不能裝水。'),[tank?'底面積 100 平方公分':'看清盒壁厚度',tank?'100 × '+n+' 立方公分':'內底面積 24 平方公分']]
+}
+function land5(n,k,m){
+ const units=['平方公尺','公畝','公頃','平方公里'],u=units[m+1],small=units[m],len=[10,100,1000][m];
+ const g=T(112,26,'邊長 '+len+' 公尺',ink,17)+R(22,36,180,180,mint,0,teal,2)+
+  (k?tile5(22,36,10,10,18,18,j=>j<10?teal:j%2?'#a8e2d7':'#70c8bd'): '')+
+  T(301,48,'左圖是 1 '+u,navy,17)+T(301,83,k?'每格 1 '+small:'先看一塊',ink,16)+
+  all(n,j=>pop(R(224+j%5*31,106+Math.floor(j/5)*31,28,28,mint,3,teal,1.5)+T(238+j%5*31,126+Math.floor(j/5)*31,j+1,teal,15),j))+
+  T(301,199,'共有 '+n+' 塊',teal,18);
+ return [g,n+' '+u+' 等於多少'+small+'？',['左圖只畫其中一塊。邊長 '+len+' 公尺的正方形，面積是 1 '+u+'。','每邊分成 10 份，直的 10 排、橫的 10 列，共 100 格。每格是 1 '+small+'。','面積要數整片方格。一塊有 100 格，'+n+' 塊有 '+100*n+' 格。'],n+' '+u+' ＝ '+100*n+' '+small,pair5('邊長變成 10 倍，正方形面積變幾倍？','100 倍','10 倍','長和寬各有 10 倍，面積是 10 × 10 倍。'),['一塊土地是 1 '+u,'10 × 10 ＝ 100 格']]
+}
+function mirror5(n,k,m){
+ const l=m===2?3:n,r=n,x=200-30*l,u=200+30*r,y=108,ok=l===r;
+ const wing=P('M200 104C61 -72 15 85 100 126C47 199 144 225 200 137Z',teal,3,'#ace9da')+
+  P('M200 123Q92 52 99 126Q148 151 200 123Z',teal,1.5,'#50bfae')+C(143,161,17,gold,teal,2);
+ const fold=(!m?k===1:m===2&&k===1);
+ let g=all(13,j=>L(20+j*30,11,20+j*30,198,'#c3dadd',1))+all(7,j=>L(20,18+j*30,380,18+j*30,'#c3dadd',1));
+ if(!m)g+=wing+'<g transform="translate(400 0) scale(-1 1)">'+wing+'</g>'+R(194,78,12,92,ink,6)+P('M200 87q-9 -32 -22 -30M200 87q9 -32 22 -30',ink,3);
+ g+=(m===1&&!k?'':C(u,y,10,blue,paper,2)+T(u,85,'B',blue,17))+
+  '<g'+(fold?' class="fold993"':'')+'>'+(fold&&!m?wing:'')+C(x,y,8,red,paper,2)+'</g>'+
+  (fold?C(x,y,8,'none',red,1.7):'')+T(x,85,'A',red,17)+L(200,6,200,199,navy,2.5,dash4);
+ if(k&&!fold)g+=L(x,y,u,y,red,2,dash4)+P('M200 94h14v14',red,2)+
+  [l,r].map((a,j)=>R(200+(j?1:-1)*a*15-19,119,38,22,paper,5)+T(200+(j?1:-1)*a*15,136,a+'格',navy,15)).join('');
+ g+=line5(fold?(ok?'兩點疊在一起':'兩點還差 '+Math.abs(l-r)+' 格'):m===1&&!k?'點一下右邊，試著找 B':'中間的虛線是摺線');
+ return [g,m===2?'A 離摺線 3 格，B 離摺線 '+n+' 格。對摺後會重合嗎？':m?'A 在摺線左邊 '+n+' 格。對應點 B 在哪裡？':'蝴蝶兩邊的翅膀沿中線對摺，會完全重合嗎？',
+ [m===2?'看兩個點到中間虛線各有幾格。調整右邊的點試試看。':m?'從 A 水平走到虛線，數一數有幾格。':'線對稱圖形沿著對稱軸對摺，兩邊能完全重合。',m===1?'垂直穿過對稱軸，再往右走同樣的格數。':'把左邊翻到右邊。看紅點能不能蓋到藍點上。','一對對應點的連線和對稱軸垂直，而且兩點到軸的距離相等。'],
+ ok?'兩邊各 '+l+' 格，對摺會重合':'距離不同，兩點不會重合',pair5('點在軸左邊 4 格，對應點在哪裡？','軸右邊 4 格','軸右邊 2 格','沿著與軸垂直的方向，兩邊距離都要是 4 格。'),['先找中間的虛線',fold?'沿線對摺':'從中線向右數 '+n+' 格']]
+}
+function time5(n,k,m){
+ const mins=m?120:n*30,part=mins/n;
+ const g=T(200,29,m?'總共 2 小時':'每次 30 分鐘',navy,20)+
+  all(m?2:3,j=>R(34,55+j*47,332,37,'#e2edf2',5)+L(200,55+j*47,200,92+j*47,ink,1.5,dash4))+
+  all(m&&!k?2:n,j=>{
+   const size=m&&!k?60:part,t=j*size,off=t%60,y=55+47*Math.floor(t/60),a=Math.min(60-off,size),c=[teal,blue,'#9e4f11','#6f46a4','#a33252','#147896'][j];
+   const block=(left,Y,v)=>R(35+left*332/60,Y+1,v*332/60-2,35,c,4)+T(34+(left+v/2)*332/60,Y+25,v+' 分',paper,v<15?14:16);
+   return pop(block(off,y,a)+(size>a?block(0,y+47,size-a):''),j*2)
+  })+line5(m&&k?'同色合起來是同一份':'每一整排代表 60 分鐘');
+ return [g,m?'把 2 小時平分成 '+n+' 份，每份幾分鐘？':'每次練習 30 分鐘，做 '+n+' 次共有多久？',
+  m?['先換成同一單位。1 小時是 60 分鐘，2 小時是 120 分鐘。','用不同顏色表示各份。跨到下一排時，同一份會延續相同顏色。','把每份分鐘數乘回份數，確認共 120 分鐘。']:['一排是 1 小時。半排就是 30 分鐘。','有幾次就放幾塊，每 2 塊湊滿 1 小時。','把全部的分鐘數換成時和分。滿 60 分鐘就進 1 小時。'],
+  m?'120 ÷ '+n+' ＝ '+part+' 分鐘':mins+' 分鐘 ＝ '+Math.floor(mins/60)+' 小時 '+mins%60+' 分鐘',pair5('1 小時平分成 3 份，每份多久？','20 分鐘','30 分鐘','60 ÷ 3 ＝ 20。'),m?['2 × 60 ＝ 120 分鐘','120 分成 '+n+' 份']:['每次占半排','30 × '+n+' ＝ '+mins+' 分鐘']]
+}
+// Keep the reference in the current illustration only. Nothing is sent out automatically.
+function ref5(){
+ const s=get();stop();stop681();
+ s.ref=s.ref==null?s.n:null;
+ paint()
+}
+function swap5(){
+ const s=get();if(s.ref==null)return;
+ const v=s.ref;s.ref=s.n;change(v)
+}
+function compare5(s,i){
+ const same=s.ref===s.n,has=s.ref!=null;
+ $('save993').textContent=has?'清除對照':'記下這次';
+ $('swap993').hidden=!has||same;
+ $('compare993').textContent=has?(same?'已記下。動動滑桿，看看哪裡變了。':comparison5(i,s)):'記下數值，再換一個試試。';
+ $('idea991').placeholder=has&&!same?'我把 '+s.ref+' 改成 '+s.n+'，發現……我想問……':'我看到……，但不懂……';
+ const host=$('scene991'),m=s.m;
+ const tap=i===55&&m===1&&!s.k?'找 B 點，點右邊的格線':i===51&&m===1?'點格子，試著塗到那一格':i===53&&m===2?'點水箱裡面，改變水位':i===48&&!m?'點一組，取到這一組':'';
+ const helper=$('touch993');
+ helper.textContent=tap;
+ host.classList.toggle('tap993',!!tap);
+ host.onclick=tap?e=>{
+  const svg=host.querySelector('svg'),p=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse()),x=p.x,y=p.y;
+  if(i===51&&x>=12&&x<212&&y>=18&&y<218)change(Math.floor((x-12)/20)+10*Math.floor((y-18)/20)+1);
+  if(i===53&&x>=125&&x<=275&&y>=30&&y<=180)change(Math.max(1,Math.round((180-y)/15)));
+  if(i===48&&x>=28&&x<373&&y>=35&&y<=162)change(1+Math.floor((x-28)/117));
+  if(i===55&&x>200){
+   const d=Math.round((x-200)/30);
+   if(d===s.n&&Math.abs(y-108)<=15){move(2);helper.textContent='找到了！兩個點在同一排，離中線一樣遠。'}
+   else{
+    stop();stop681();
+    host.querySelector('.trial993')?.remove();
+    svg.insertAdjacentHTML('beforeend','<g class="trial993">'+C(x,y,9,peach,red,2)+'</g>');
+    helper.textContent=Math.abs(y-108)>15?'先找和 A 同一排的格線。':'從中線向右數 '+s.n+' 格，再點一次。'
+   }
+  }
+ }:null
+}
+function comparison5(i,s){
+ const [,,,,,,label,unit]=entry(i,s.m);
+ const show=n=>scenes[i-21](n,s.k,s.m)[3];
+ return label+' '+s.ref+unit+' → '+s.n+unit+'。'+(s.k===2?'原來的結果是 '+show(s.ref)+'。現在是 '+show(s.n)+'。':'哪裡改變了？哪裡一樣？')
+}
+
+// Each entry is a fifth-grade investigation. The statement is a local exercise, not a live AI reply.
+const extra94=[
+ ['因數配對','因數對 成對因數 排長方形 所有因數',12,6,24,1,'方塊總數','塊','排一列 試排 找成對','怎麼找齊所有因數，又不重複算長方形？',pairs94],
+ ['最簡分數','最簡 約到最簡 不能再約',8,1,11,1,'12 格中塗','格','塗色 找分組 最簡','怎麼知道這個分數已經不能再約了？',simple94],
+ ['借一','退位 借位 帶分數減法 異分母帶分數減法',3,2,6,1,'從 1 又 1／4 減去幾個 1／6','份','通分 拆一個 再減','把 1 拆成 12／12 時，原來的量怎麼沒有改變？',borrow94],
+ ['積的大小','乘數 積 乘法變小 乘以真分數',3,1,8,1,'8 公尺取幾個四分之一','份','看原長 取幾份 比長度','乘法的結果一定比原來大嗎？我可以用哪個例子檢查？',scale94],
+ ['分母與人數','分子與分母 公平分配 除數與商',4,2,6,1,'3 張蔥油餅要分給','人','看總量 每張切 每人分','餅一樣多，為什麼人多了，每人分到的量會變小？',split94],
+ ['小數乘小數','小數點 百分位 百分之一 小數乘以小數',4,1,9,1,'取幾個十分之一','份','塗直列 取橫排 數重疊','為什麼兩個十分之一相乘，會得到百分之一？',hundred94],
+ ['達成率','超過百分之百 超過100% 目標 基準量 比較量',12,5,16,1,'目標讀 10 頁，實際讀','頁','定目標 比一比 達成率','百分率什麼時候可以超過 100%？這裡的 100% 指什麼？',goal94],
+ ['等底等高','等積 高在外面 高在外 延長線 鈍角三角形 三角形的高',5,0,12,1,'頂點離左邊界','格','移頂點 找垂線 比面積','如果頂點移到底邊外面，三角形的高要畫在哪裡？',slide94],
+ ['排水量','水位上升 不規則體 排水法 石頭',2,1,5,1,'水面上升','公分','原水位 放石頭 量上升','為什麼算石頭的體積只用水面上升的高度？',water94],
+ ['邊長與面積','面積單位換算 邊長變化 平方 單位換算',3,1,10,1,'正方形每邊有幾段 10 公尺','段','看邊長 鋪公畝 換單位','邊長變成 3 倍，面積為什麼不是 3 倍？',field94],
+ ['對稱軸條數','正方形 長方形 對角線 對稱軸數量',4,2,7,1,'固定橫邊 6 格，直邊長','格','看邊長 試對角 數條數','為什麼有些長方形沿對角線摺，兩邊不能重合？',axes94],
+ ['跨時進位','進位 時分換算 複名數 時間進位',3,1,5,1,'每次 1 小時 20 分，共','次','分開乘 湊一時 合起來','把小時和分鐘分開乘後，什麼時候要進 1 小時？',clock94]
+];
+const define94=[
+ ['能把一個數整除的正整數，就是它的因數。','把一個數乘上整數，得到的數是它的倍數。','能同時整除兩個數的正整數，是它們的公因數。','兩個數的倍數中，兩邊都有的數就是公倍數。','兩個正整數相乘得到指定的數，就找到一對因數。'],
+ ['把分子和分母同除以大於 1 的公因數，分數一樣大。','把分子和分母同乘一個大於 1 的整數，分數一樣大。','把分母不同的分數換成同分母的等值分數。','分子和分母的公因數只有 1，就不能再約分了。'],
+ ['先把每一份變得一樣大，才可以把份數加起來。','先讓每一份一樣大，再從原有的份數中扣掉要拿走的份數。','小份不夠減時，從整數拿出 1，換成同樣大小的小份。'],
+ ['分母說明要平分成幾組，分子說明要取幾組。','先取整體的一部分，再從這部分取指定的比例。','看正數乘以幾倍。乘數比 1 小，積就比原來小。'],
+ ['把總量平分，每一份都要一樣多。','做除法得到的結果是商，除不盡也能用分數表示。','把幾張餅分給幾個人，每人的份量可以用餅數除以人數來表示。'],
+ ['每一杯一樣多，合起來的量就是每杯的量乘杯數。','把總量平均分開，商就是一份的量。','求一個小數的幾分之幾，可以在百格板上看重疊的部分。'],
+ ['部分占全體的比率，可以用部分除以全體來求。','把當作 1 的量分成 100 等份，用 % 表示占了幾份。','打幾折就是付原價的十分之幾。','把目標當成 100%，用實際完成量除以目標量。'],
+ ['兩個全等的三角形能拼成一個同底、同高的平行四邊形。','剪下的一角移到另一端，就能用長方形算面積。','上底和下底是平行的兩邊，高是它們之間的垂直距離。','三角形的底一樣長、高也相同，面積就相等。'],
+ ['體積是物體占了多少空間。','容積是容器裡面可以容納的空間。','容量表示能裝多少，常用公升和毫升來量。','物體完全浸入水中時，擠開的水和物體占的空間一樣大。'],
+ ['邊長 10 公尺的正方形，面積是 1 公畝。','邊長 100 公尺的正方形，面積是 1 公頃。','邊長 1 公里的正方形，面積是 1 平方公里。','面積要數整片的方格，橫向和直向都要算。'],
+ ['沿一條線對摺，兩邊完全重合，這條線就是對稱軸。','對摺時會疊在一起的兩個點叫做對應點。','對摺後只要有一個地方對不上，這條線就不是對稱軸。','每一條能讓圖形對摺後完全重合的直線都算一條。'],
+ ['把每次相同的時間合起來，可以用乘法。','把一段時間平均分成幾份，可以用除法。','分鐘每湊滿 60，就能換成 1 小時。']
+];
+for(const [j,a] of extra94.entries()){
+ const idx=24+j,previous=scenes[idx],mode=table[idx].length;
+ table[idx].push(a.slice(0,8));concepts[idx].push(a[8].split(' '));
+ prompts4[j+13].push(a[9]);picks4[j+13].push(a[0]);
+ scenes[idx]=(n,k,m)=>m===mode?a[10](n,k):previous(n,k,m);
+}
+const special94=(i,m)=>i>=45&&i<=56&&m===table[i-21].length-1;
+const check94=(claim,valid,proof)=>['「'+claim+'」',valid?'說得對':'有問題',valid?'有問題':'說得對',(valid?'這句話符合圖上的結果。':'這句話有問題。')+proof];
+const gcd94=(a,b)=>b?gcd94(b,a%b):a;
+function pairs94(n,k){
+ const pairs=[];
+ for(let a=1;a*a<=n;a++)if(n%a===0)pairs.push([a,n/a]);
+ const list=[...new Set(pairs.flat())].sort((a,b)=>a-b);
+ let g=T(200,26,'先排成 1 × '+n,navy,18);
+ const w=Math.min(20,348/n,...pairs.slice(1).map(([a,b])=>Math.min(83/a,(366/(pairs.length-1)-6)/b)));
+ g+=tile5(200-n*w/2,39,n,1,w,w,teal);
+ const other=pairs.slice(1);
+ if(k&&other.length){
+  const box=366/other.length;
+  other.forEach(([a,b],j)=>{
+   let u=17+box*(j+.5),sz=w;
+   g+=pop(tile5(u-sz*b/2,113-a*sz/2,b,a,sz,sz,[blue,'#ce681f',teal][j])+T(u,179,a+' × '+b,navy,17),j*4)
+  })
+ }else g+=line5(k?'沒有其他整齊的排法':'還可以排成幾排？',ink,136);
+ g+=line5('旋轉後相同的排法只算一次',teal);
+ return [g,n+' 塊小方磚，不剩下一塊，可以排出哪些長方形？',['排成一排時，1 和 '+n+' 就是一對因數。','每一種剛好排滿的長方形，都用掉同樣多的方磚。','把每種排法的排數和每排塊數都寫下來，相同的數只寫一次。'],'因數有 '+list.join('、'),check94('把長方形轉個方向，就會多出新的因數。',false,'兩個邊長只是交換位置。'),['先看 1 和 '+n,'共找到 '+pairs.length+' 對因數']]
+}
+function simple94(n,k){
+ const d=gcd94(n,12),a=n/d,b=12/d;
+ let g=strip5(24,12,n);
+ if(k)g+=all(b+1,j=>L(19+j*280/b,18,19+j*280/b,72,red,2.3,dash4));
+ g+=box5(159,108,k?(d===1?'不能再合併':'每 '+d+' 格合成 1 份'):'分母是 12',196,peach,red)+
+ strip5(135,k===2?b:12,k===2?a:n,blue)+line5(k===2?'塗色長度一樣，分數一樣大':'上下兩條一樣長');
+ return [g,n+'／12 還能約分嗎？',['看塗色格數和總格數。要能同時分組，才可以約分。','兩個數最大的共同因數是 '+d+'。'+(d===1?'除了 1，沒有能同時整除的數。':'試著把每 '+d+' 格當成一組。'),'現在 '+a+' 和 '+b+' 只剩公因數 1，已經是最簡分數。'],d>1?n+'／12 ＝ '+a+'／'+b:n+'／12 已經最簡',check94(n+'／12 已經是最簡分數。',d===1,d===1?'分子、分母只有公因數 1。':'分子和分母還能同除以 '+d+'。'),['數一數塗了幾格','最大公因數是 '+d]]
+}
+function borrow94(n,k){
+ const left=15-n*2;
+ let g=T(200,27,'1 整條 ＋ 1／4 條',navy,18);
+ const rows=band4(20,41,288,41,k?12:1,k?12:1,teal)+band4(308,41,72,41,k?3:1,k?3:1,blue)+L(308,34,308,88,red,2.2,dash4);
+ g+=rows+arrow4(200,93);
+ if(k)g+=all(15,j=>{
+  const cross=k===2&&j>=left,x=21+j*24;
+  return shift(R(x,130,23,43,cross?peach:blue,3)+(cross?T(x+11,158,'×',red,20):''),0,-89,j)
+ });
+ g+=line5(!k?'只有四分之一條，夠減嗎？':k===1?'12 格 ＋ 3 格，每格是 1／12':'拿走 '+n*2+' 格，還有 '+left+' 格');
+ return [g,'1 又 1／4 減去 '+n+'／6，零頭不夠減怎麼辦？',['先把 1／4 換成 3／12，要減的 '+n+'／6 是 '+2*n+'／12。','拿出 1 整條，換成 12 個十二分之一，再接上原來的 3 格。上下每格一樣大。','現在可以從 15 格拿走 '+2*n+' 格。剩下的每格仍然代表十二分之一。'],'15／12 − '+n*2+'／12 ＝ '+left+'／12',check94('把 1 整條換成 12／12，總量不變。',true,'只是把一整條切成 12 等份。'),['先通分成十二分之幾','1 又 3／12 ＝ 15／12']]
+}
+function scale94(n,k){
+ const rel=n<4?'短':n>4?'長':'一樣長',d=n<4?'＜':n>4?'＞':'＝';
+ let g=all(8,j=>R(25+44*j,125,42,42,'#edf5f5',4,faint))+T(100,35,'原長 8 公尺',navy,18)+band4(24,50,176,42,4,4,teal)+L(200,37,200,184,red,2,dash4)+
+  (k?all(n,j=>pop(R(25+44*j,125,42,42,j<4?blue:'#c56220',4)+T(46+44*j,153,'2',paper,18),j*2)):T(104,113,'每一份長 2 公尺',ink,17))+
+  line5(k?'取 '+n+' 份，共 '+2*n+' 公尺':'把原長當成 1');
+ return [g,'把 8 公尺的 '+n+'／4 和原長比，哪個長？',['上面的紙帶分成 4 份，每份長 2 公尺。','下面連續取 '+n+' 份。紅虛線是原來的終點。','乘數 '+n+'／4 '+d+' 1，所以結果和原長相比'+(n===4?'一樣長。':'更'+rel+'。')],'8 × '+n+'／4 ＝ '+2*n+' 公尺',check94('8 乘以 '+n+'／4，結果比 8 大。',n>4,'比較下方紙帶的右端和紅線。'+n+'／4 '+d+' 1。'),['8 ÷ 4 ＝ 2','取 '+n+' 個 2 公尺']]
+}
+function split94(n,k){
+ const slice=(x,y,j,fill)=>P('M'+x+' '+y+'L'+pts(polar(x,y,47,360*j/n-90))+'A47 47 0 0 1 '+pts(polar(x,y,47,360*(j+1)/n-90))+'Z',paper,2,fill);
+ let g=all(3,j=>{
+  const x=78+122*j;
+  return C(x,76,48,'#f5bf64',red,2)+all(n,t=>slice(x,76,t,k&&t===0?teal:'#f5bd68'))+
+   (k===2?shift('<g transform="translate('+x+' 189) rotate('+(-180/n)+')">'+slice(0,0,0,teal)+'</g>',0,-113,j*3):'')
+ });
+ g+=T(200,21,'每張都平分成 '+n+' 份',navy,17)+line5(k===2?'一人拿到 3 小片':k?'看同一人分到的綠色部分':'3 張一樣大的餅',teal,k===2?225:187);
+ return [g,'3 張蔥油餅分給 '+n+' 人，每個人分到幾張？',['每張餅都分成 '+n+' 個一樣大的扇形。','每個人從每張餅拿 1 小片，每片是 1／'+n+' 張。','同一個人拿了 3 小片。分的人愈多，每一片愈小。'],'3 ÷ '+n+' ＝ 3／'+n+' 張'+(n===3?' ＝ 1 張':''),check94('人數增加，每人還是拿 3 片，所以拿到的量不變。',false,'片數相同，但每片的大小改變了。'),['先看一張餅','一張取 1／'+n]]
+}
+function hundred94(n,k){
+ const f=dec5(n/10),val=(6*n/100).toFixed(2);
+ const g=tile5(11,19,10,10,20,20,j=>j%10<6?(k&&j<10*n?teal:mint):'#e1e9f0',(j,x,y)=>k===2&&j%10<6&&j<10*n?pop(C(x+10,y+10,3,paper),j%10+Math.floor(j/10)):'')+
+  (k?trace('M10 18h122v'+(20*n+2)+'H10Z',red,2.4):'')+
+  T(303,40,'先取 6 列',navy,18)+box5(303,83,'0.6',116)+
+  T(303,135,'再取 '+n+' 排',navy,18)+box5(303,178,f,116,peach,red)+T(302,216,k?'選中 '+6*n+' 格':'整板是 1',teal,17);
+ return [g,'0.6 × '+f+'，小數點要放在哪裡？',['整板是 1，分成 100 個小格。先塗直的 6 列，表示 0.6。','從這 6 列裡取上面 '+n+' 排，深綠色就是重疊部分。','白點有 '+n*6+' 個，每個小格是 0.01。從格數就能決定小數點的位置。'],'0.6 × '+f+' ＝ '+val,check94('每個小格都是整張的 0.1。',false,'一整列才是 0.1。一格是 1／100。'),['一列占整板的 0.1','6 × '+n+' ＝ '+6*n+' 格']]
+}
+function goal94(n,k){
+ const g=T(127,35,'目標 10 頁',teal,19)+band4(24,49,220,36,10,10,teal)+
+  L(244,29,244,179,red,2,dash4)+T(283,41,'100%',red,17)+
+  all(16,j=>(j<n?pop(R(25+j*22,118,20,41,k&&j>=10?'#cf641b':blue,3),j):R(25+j*22,118,20,41,'none',3,faint)))+
+  line5(k?(n===10?'剛好完成':n>10?'超過 '+(n-10)+' 頁':'還差 '+(10-n)+' 頁'):'讀了 '+n+' 頁',navy,206);
+ return [g,'目標是讀 10 頁，實際讀了 '+n+' 頁，達成率是多少？',['先把目標當作 100%。一頁占目標的 10%。','下面每格是讀完的 1 頁。把它的終點和紅線比一比。','實際頁數除以目標頁數，結果用百分率表示。超過目標時，達成率可以大於 100%。'],n+' ÷ 10 ＝ '+(n*10)+'%',check94('讀完 '+n+' 頁，已經達到目標。',n>=10,'紅線表示 10 頁。達到或超過紅線就算完成。'),['10 頁算作 100%','每頁占 10%']]
+}
+function slide94(n,k){
+ const x=32+n*28,base=173,h=61,left=116,right=284;
+ const tri=(u,f,c)=>P('M116 173L284 173L'+u+' 61Z',c,2.8,f);
+ const g=all(13,j=>L(32+28*j,44,32+28*j,189,faint,1))+all(5,j=>L(24,61+28*j,376,61+28*j,faint,1))+
+  (k===2?tri(200,'#b5d8fa',blue):'')+tri(x,'#33b59577',teal)+
+  L(32,h,368,h,teal,2,dash4)+L(116,base,284,base,navy,4)+
+  (k?L(x,h,x,base,red,2.6,dash4)+L(Math.min(x,left),base,Math.max(x,right),base,red,1.6,dash4)+P('M'+x+' 161h'+(x>200?-12:12)+'v12',red,2.3)+
+    R((x>200?x-28:x+28)-20,100,40,24,paper,5)+T(x>200?x-28:x+28,118,'高 4',red,17):'')+
+  C(x,h,11,gold,red,2)+T(200,27,'頂點沿綠線左右移動',navy,18)+T(200,210,'底 6 格',navy,18);
+ return [g,'把三角形頂點沿綠線移動，面積會變嗎？',['水平移動頂點，下面的底固定是 6 格。','高是頂點到底邊所在直線的垂直距離。'+(x<left||x>right?'現在垂足落在延長線上。':'把黃點拉到左端，看看高在哪裡。'),'藍色三角形的頂點在中間。兩個三角形的底和高都相同，所以面積相等。'],'6 × 4 ÷ 2 ＝ 12 平方格',check94('只要頂點往右移，面積一定變大。',false,'黃點一直在離底 4 格的線上，高沒有變。'),['固定底邊，移動頂點','垂直距離一直是 4 格']]
+}
+function water94(n,k){
+ const top=125-n*18,y=k?top:125;
+ const rock=P('M-32 2L-28 -12L-7 -21L23 -13L33 6L18 18L-11 20Z','#573e49',2,'#826779')+P('M-27 -8L-8 -19L13 -12L-4 -2Z','none',0,'#baa5b3');
+ const g=P('M46 20V199H248V20',ink,6,paper)+R(49,125,196,71,'#b4e5fa',0)+
+  (k?'<g class="water993" style="--y:125px;--delay:0ms">'+R(49,top,196,125-top,'#5ac8c3',0)+'</g>':'')+
+  '<g transform="translate(147 '+(k?169:57)+') scale('+(0.78*Math.cbrt(n))+')">'+(k?shift(rock,0,-78):rock)+'</g>'+
+  L(48,125,270,125,blue,2,dash4)+L(48,y,248,y,teal,2)+
+  all(10,j=>L(235,35+j*18,248,35+j*18,navy,1.6))+
+  T(318,147,'原水位',blue,17)+(k?P('M259 125V'+y+'m-6 7l6-7 6 7',red,2.6)+T(319,y+6,'升 '+n+' 公分',red,17):T(315,77,'準備放入',ink,17))+
+  T(200,227,'直筒水箱底面積 100 平方公分',navy,16);
+ return [g,'石頭完全浸入水裡，水位升高 '+n+' 公分。石頭的體積有多大？',['記住藍線的高度。水箱上下同樣寬，水沒有溢出，石頭也不吸水。','石頭完全浸沒後，水面升高。淺綠色是新水位和原水位之間的部分。','石頭擠開的水和石頭一樣大。用底面積乘水面升高的高度。'],'100 × '+n+' ＝ '+100*n+' 立方公分',check94('算石頭體積，要用水面上升的高度。',true,'原來的水也占空間，所以只量增加的部分。'),['先標記原水位','水面上升 '+n+' 公分']]
+}
+function field94(n,k){
+ const a=n*n,x=19,y=207-n*18;
+ const g=R(19,27,180,180,'#eaf3f4',0,faint,1)+
+  all(11,j=>L(19+j*18,27,19+j*18,207,faint,1)+L(19,27+j*18,199,27+j*18,faint,1))+
+  (k?tile5(x,y,n,n,18,18,j=>j<n&&k===1?'#d6772a':teal,(j,u,v)=>k===1?pop(C(u+9,v+9,2,paper),Math.floor(j/n)):'' ):R(x,y,n*18,n*18,mint,0,teal,2))+
+  T(109,21,'整板是 1 公頃',navy,16)+T(109,229,'一格是 1 公畝',ink,16)+
+  T(297,52,'邊長 '+10*n+' 公尺',navy,18)+box5(297,103,'每排 '+n+' 格',149)+T(297,151,'共 '+n+' 排',ink,18)+
+  (k===2?box5(297,199,a+' 公畝',146,peach,red):'');
+ return [g,'正方形的邊長是 '+10*n+' 公尺，面積有幾公畝？',['每一格的邊長都是 10 公尺。從左下角看著色正方形。','橘色一排有 '+n+' 格。向下有 '+n+' 排，一共有 '+a+' 格。','每格是 1 公畝，也就是 100 平方公尺。把格數乘 100 就得到平方公尺數。'],a+' 公畝 ＝ '+100*a+' 平方公尺',check94('這塊地的面積是 '+(n*n)+' 公畝。',true,'橫向和直向各有 '+n+' 格，格數是 '+n+' × '+n+'。'),['沿著邊數格子',n+' × '+n+' ＝ '+a+' 格']]
+}
+function axes94(n,k){
+ const x=134,y=111-n*11,w=132,h=n*22,b=y+h,square=n===6;
+ // Reflect the lower-left triangle across the diagonal, using the true Euclidean reflection.
+ const t=h*h/(w*w+h*h),u=x+2*w*t,v=y+2*h*t-h;
+ const tri=P('M'+x+' '+y+'L266 '+b+'L'+x+' '+b+'Z',teal,2,'#2fb99d88');
+ const g=tile5(x,y,6,n,22,22,mint)+R(x,y,w,h,'none',0,navy,2)+
+ (k===1?'<g class="diag994" style="--u:'+x+'px;--v:'+y+'px;--a:'+Math.atan(h/w)+'rad">'+tri+'</g>'+
+   L(x,y,266,b,red,3,dash4)+C(266,y,6,blue,paper,2)+pop(C(u,v,4,red),14):
+   trace('M200 20V202M102 111H298',teal,2.8)+(k===2&&square?trace('M134 '+y+'L266 '+b+'M134 '+b+'L266 '+y,blue,2.8):''))+
+ T(66,116,n+' 格',ink,17)+line5(k===1?(square?'兩角重合':'紅、藍兩角對不上'):k===2?'一共有 '+(square?4:2)+' 條對稱軸':'橫邊 6 格，先看兩條中線',navy,225);
+ return [g,'橫邊 6 格、直邊 '+n+' 格。沿對角線摺，也能完全重合嗎？',['橫向和直向的中線都能把圖形摺成完全重合的兩半。','試著沿對角線把左下角摺上去，看它能不能碰到右上角。',square?'兩邊都長 6 格，這是正方形。兩條對角線也都是對稱軸。':'兩條鄰邊不同長，對角線不是對稱軸。把直邊調成 6 格再試一次。'],square?'2 條中線 ＋ 2 條對角線 ＝ 4 條':'只有 2 條對稱軸',check94('圖中的對角線也是對稱軸。',square,square?'四條邊一樣長，沿對角線對摺能完全重合。':'兩條鄰邊不一樣長，摺過去會多出一角。'),['先找兩條中線','沿紅色虛線摺一摺']]
+}
+function clock94(n,k){
+ const hrs=n+Math.floor(n/3),mins=n*20%60;
+ const g=all(5,j=>R(24,43+30*j,146,26,'#edf5f5',5,faint))+T(100,26,'每次 1 小時',teal,17)+T(291,26,'再加 20 分鐘',blue,17)+
+  all(n,j=>pop(R(24,43+30*j,146,26,mint,5)+T(97,62+j*30,'1 小時',teal,16),j))+
+  all(n,j=>{
+   const full=j<3&&n>=3&&k===2;
+   return shift(R(220+(k?j%3:0)*49,43+(k?Math.floor(j/3):j)*30,47,26,full?peach:sky,4)+
+   T(243+(k?j%3:0)*49,62+(k?Math.floor(j/3):j)*30,'20',full?red:blue,16),k?-(j%3)*49:0,k?(j-Math.floor(j/3))*30:0,j)
+  })+(k&&n>=3?pop(P('M216 40h155v32H216Z',red,2.2)+T(293,133,'60 分鐘',red,19)+T(293,160,'＝ 1 小時',red,17),12):'')+
+  line5(k?'每 3 塊合起來是 1 小時':'每一排是一次練習',navy,221);
+ return [g,'每次練習 1 小時 20 分鐘，'+n+' 次共多久？',['左邊數小時，右邊數分鐘。不要把 1 小時 20 分當成 1.2 小時。','先把小時和分鐘分開乘。右邊每 3 個 20 分鐘合成 60 分鐘。',n>=3?'滿 60 分鐘換成 1 小時，再加回左邊的小時數。':'分鐘還不到 60，暫時不用進位。'],'共 '+hrs+' 小時 '+mins+' 分鐘',check94('這次的分鐘數已經可以湊出 1 小時。',n>=3,'20 × '+n+' ＝ '+n*20+' 分鐘。每 60 分鐘換 1 小時。'),['每排 1 小時 20 分鐘',n+' 小時 ＋ '+n*20+' 分鐘']]
+}
+function drag94(s,i){
+ const host=$('scene991');
+ if(host.dataset.bound994==='yes'&&i===52&&special94(i,s.m)){$('touch993').textContent='拖動黃點，或用下方的 ＋ 和 −。';return}
+ delete host.dataset.bound994;
+ host.onpointerdown=host.onpointermove=host.onpointerup=host.onpointercancel=host.onlostpointercapture=null;
+ host.classList.remove('dragPoint994');
+ if(!special94(i,s.m))return;
+ const taps={
+  46:['點上排第 1 至 11 格，改變塗色。',(x,y)=>x>=19&&x<19+280*11/12&&y>11&&y<73?Math.floor((x-19)*12/280)+1:null],
+  48:['點下排，改變要取的份數。',(x,y)=>x>=24&&x<376&&y>=116&&y<=176?Math.floor((x-24)/44)+1:null],
+  50:['點百格板的第 1 至 9 排選取排數。',(x,y)=>x>=10&&x<211&&y>=18&&y<198?Math.floor((y-18)/20)+1:null],
+  51:['點下排第 5 至 16 格，改變頁數。',(x,y)=>x>=112&&x<376&&y>107&&y<170?Math.floor((x-24)/22)+1:null],
+  54:['點方格，從左下角鋪出正方形。',(x,y)=>x>=19&&x<=199&&y>=27&&y<=207?Math.ceil(Math.max(x-19,207-y)/18):null],
+  55:['點圖形，看沿對角線摺的結果。',()=>null],
+  56:['點左邊，選練習次數。',(x,y)=>x>=24&&x<180&&y>=43&&y<193?Math.floor((y-43)/30)+1:null]
+ };
+ if(taps[i]){
+  const [text,calc]=taps[i];
+  $('touch993').textContent=text;
+  host.classList.add('tap993');
+  host.onclick=e=>{
+   if(i===55){move(s.k===1?2:1);return}
+   const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(host.querySelector('svg').getScreenCTM().inverse());
+   const v=calc(p.x,p.y);
+   if(v!=null)change(v);
+  };
+  return
+ }
+ if(i!==52)return;
+ $('touch993').textContent='拖動黃點，或用下方的 ＋ 和 −。';
+ host.classList.add('dragPoint994');host.dataset.bound994='yes';
+ let id=null;
+ function sample(e){
+  const mat=host.querySelector('svg').getScreenCTM();if(!mat)return;
+  const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(mat.inverse());
+  if(id===null){
+   if(Math.abs(p.y-61)>36||e.button!==0||!e.isPrimary)return;
+   id=e.pointerId;host.setPointerCapture(id)
+  }
+  if(id===e.pointerId){
+   const v=Math.max(0,Math.min(12,Math.round((p.x-32)/28)));
+   if(v!==s.n){stop();stop681();s.n=v;s.answer=-1;s.k=1;paint(true)}
+  }
+ }
+ host.onpointerdown=sample;
+ host.onpointermove=e=>{if(id!==null)sample(e)};
+ host.onpointerup=host.onpointercancel=host.onlostpointercapture=e=>{if(id===e.pointerId){id=null;move(2)}}
+}
+
+let timer=null,session=null;
+function setup(i,m=0,k=0){
+ return {m,k,n:entry(i,m)[2],d:4,turned:false,answer:-1,reason:'',query:$('lsearch')?.value||''}
+}
+function get(){return guide5.v991??=setup(guide5.i)}
+function scene(){
+ const s=get(),i=guide5.i;
+ return scenes[i-21](s.n,s.k,i===25?s.d:i===29?s.turned:i>=32?s.m:!!s.m)
+}
+function description(){
+ const s=get(),[pic,q,notes,formula,,steps]=scene();
+ const read=String(s.k===2?formula:steps?.[s.k]??stageLine(guide5.i,s,formula)).replace(/(\d+)／(\d+)/g,'$2 分之 $1').replace(/≈/g,'大約等於').replace(/°/g,'度').replace(/＜/g,'小於').replace(/＞/g,'大於');
+ const v=entry(guide5.i,s.m);
+ const measured=guide5.i>=45||[21,29,30,31,39,40,42].includes(guide5.i)?v[6]+' '+s.n+v[7]:'';
+ return [v[0],guide5.i>=45?define94[guide5.i-45][s.m]:'',q,measured,notes[s.k],read].filter(Boolean).join('。').replace(/。+/g,'。')
+}
+function active(){return !!($('lab991')&&guide5?.s===1&&illustrated(guide5.i))}
+function freeze(){
+ if(!timer)return;
+ stop();$('scene991')?.getAnimations({subtree:true}).forEach(a=>a.pause());
+ const el=$('play991');if(el){el.textContent='▶ 繼續';el.setAttribute('aria-pressed','false');el.dataset.paused='yes'}
+}
+function stop(){
+ clearInterval(timer);timer=null;session=null;
+ if($('play991')?.dataset.paused)$('scene991')?.getAnimations({subtree:true}).forEach(a=>a.finish());
+ const el=$('play991');if(el&&active()){delete el.dataset.paused;el.textContent=get().k===2?'↻ 再看一次':guide5.i>=45?'▶ 播動畫':'▶ 播放';el.setAttribute('aria-pressed','false')}
+}
+function play(){
+ if(timer){freeze();return}
+ const paused=$('play991').dataset.paused;
+ stop681();
+ const s=get();if(s.k===2)s.k=0;
+ const root=$('lab991');session=root;
+ timer=setInterval(()=>{
+  if(!root.isConnected||session!==root||!active()||s!==get()||document.hidden){stop();return}
+  s.k++;if(s.k===2)stop();paint()
+ },4800);
+ if(paused){const el=$('play991');delete el.dataset.paused;el.textContent='Ⅱ 暫停';el.setAttribute('aria-pressed','true');$('scene991').getAnimations({subtree:true}).forEach(a=>a.play())}else paint()
+}
+function move(k){
+ stop();stop681();get().k=k;paint()
+}
+function change(n,drag=false){
+ const s=get(),[,,,min,max]=entry(guide5.i,s.m);
+ stop();stop681();
+ s.n=Math.min(max,Math.max(min,+n));s.answer=-1;
+ if(s.k===0&&[22,25,31,36].includes(guide5.i))s.k=1;if(guide5.i===42||guide5.i>=45)s.k=2;
+ paint(drag)
+}
+function toggle(m){
+ stop();stop681();
+ const s=get(),i=guide5.i;
+ if(i===25){s.d=m;s.n=Math.min(m,s.n);s.k=1}
+ else if(i===29){s.turned=!s.turned}
+ else if(s.m!==m){
+  const wasExtra=special94(i,s.m);
+  if(i>=45){
+   s.drafts??={};
+   s.drafts[s.m]={reason:s.reason,n:s.n,ref:s.ref,k:s.k};
+   s.reason=s.drafts[m]?.reason||'';
+   $('idea991').value=s.reason
+  }
+  s.m=m;
+  if(i>=45){
+   s.ref=null;
+   const keep=!wasExtra&&!special94(i,m)&&([47,48].includes(i)||i===52&&m<2&&s.n>=2);
+   if(!keep)s.n=entry(i,m)[2]
+  }
+  if(i===21||i===28||[32,34,36,40,43].includes(i)||(i===35&&!m&&s.n>349)||(i===35&&!m&&s.n<340))s.n=entry(i,m)[2];
+  const [,,,low,high]=entry(i,m);s.n=Math.max(low,Math.min(high,s.n));
+  s.k=i===42?2:i>=45?0:1;
+  if(i>=45&&s.drafts[m]&&(s.reason||s.drafts[m].ref!=null))Object.assign(s,s.drafts[m])
+ }
+ s.answer=-1;paint()
+}
+function reset(){
+ stop();stop681();const s=get();
+ Object.assign(s,{ref:null,k:0,n:entry(guide5.i,s.m)[2],d:4,turned:false,answer:-1});paint()
+}
+function check(index){
+ stop();stop681();get().answer=index;if(special94(guide5.i,get().m)){get().k=2;paint();}
+ quiz(scene()[4]);$('result991').scrollIntoView({block:'nearest'})
+}
+function quiz([q,yes,no,why]){
+ const s=get(),i=guide5.i,order=(i+s.n+s.m)%2;
+ $('question991').textContent=q;
+ const b=$('answers991').querySelectorAll('button');
+ b.forEach((el,j)=>{
+  const pick=j===order;
+  el.textContent=pick?yes:no;
+  el.setAttribute('aria-pressed',String(s.answer===j));
+  el.dataset.mark=s.answer===j?(pick?'ok':'retry'):''
+ });
+ $('result991').textContent=s.answer<0?'':(s.answer===order?'答對了！':'再看一眼。')+why;
+}
+function paint(drag=false){
+ $('scene991').classList.toggle('drag991',drag);
+ const s=get(),i=guide5.i,[pic,q,notes,formula,test,steps]=scene(),[label,,start,min,hi,step,name,unit]=entry(i,s.m);
+ const max=i===25?s.d:hi;
+ const v=$('value991'),control=$('range991');
+ control.min=min;control.max=max;control.step=step;control.value=s.n;
+ const val=s.n+' '+unit;
+ v.textContent=val.trim();
+ control.setAttribute('aria-label',name);control.setAttribute('aria-valuetext',val);
+ $('name991').textContent=name;
+ $('less991').disabled=s.n<=min;$('more991').disabled=s.n>=max;
+ $('less991').setAttribute('aria-label','減少 '+step+' '+unit);
+ $('more991').setAttribute('aria-label','增加 '+step+' '+unit);
+ $('scene991').innerHTML=`<svg role="img" aria-label="${esc(q+' '+notes[s.k])}" viewBox="0 0 400 236" xmlns="http://www.w3.org/2000/svg"><title>${esc(label)}</title>${pic}</svg>`;
+ $('formula991').textContent=s.k===2?formula:steps?.[s.k]??stageLine(i,s,formula);
+ if(i===39)attachArc4();if(i>=32)$('hint992').textContent=prompts4[i-32][s.m];
+ $('story991').textContent=q;
+ $('detail991').textContent=notes[s.k];
+ $('play991').textContent=timer?'Ⅱ 暫停':s.k===2?'↻ 再看一次':i>=45?'▶ 播動畫':'▶ 播放';
+ $('play991').setAttribute('aria-pressed',String(!!timer));
+ $('stages991').querySelectorAll('button').forEach((b,j)=>{b.textContent=(j+1)+' '+concepts[i-21][s.m][j];b.setAttribute('aria-pressed',String(j===s.k))});
+ $('types991').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.option===(i===25?s.d:i===29?+s.turned:s.m))));
+ quiz(test);if(i>=45){
+  compare5(s,i);drag94(s,i);
+  const extra=special94(i,s.m);
+  $('meaning994').innerHTML='<b>'+esc(label)+'</b>　'+esc(define94[i-45][s.m]);
+  $('check994').dataset.ai=String(extra);
+  $('check994').querySelector('h3').textContent=extra?'AI 說得對嗎？':'換我想一想';
+  $('sim994').hidden=!extra;
+  $('askLabel994').textContent=extra?'圖上有什麼證據？我還想問……':'看完圖，我還不懂……';
+  if(extra&&!s.reason)$('idea991').placeholder='我從圖上看到……，請教我怎麼驗證……';
+ }
+}
+function stageLine(i,s,f){
+ if(i>=32)return scene()[5][s.k];
+ if(i===23||i===24||i===29||i===30)return f;
+ if(i===21)return s.m?'1 千 ＝ 1000':'千位 → 百位 → 十位 → 個位';
+ if(i===22)return !s.k?(s.m?'分給 3 人':'每 3 顆裝一袋'):s.n+' ÷ 3 ＝ '+Math.floor(s.n/3)+(s.m?' 顆':' 袋')+'，餘幾顆？';
+ if(i===25)return s.k?'分母是 '+s.d+'，分子是幾？':'先看整個蛋糕';
+ if(i===26)return s.k?'10 格 ＝ 1 公尺':'一格是幾公尺？';
+ if(i===27)return s.m?'1 公升 ＝ 1000 毫升':'1 公斤 ＝ 1000 公克';
+ if(i===28)return s.m?'1 分鐘 ＝ 60 秒':'1 公分 ＝ 10 毫米';
+ return s.k?'3 ＋ '+s.n+' ＝ ？':'先分組，再計票'
+}
+const action=(t,func,attrs='')=>`<button type="button" ${attrs} onclick="atlas991.${func}">${esc(t)}</button>`;
+function layout(){
+ const i=guide5.i,s=get(),r=languageUnits[i];
+ const opts=i===25?[[4,'切 4 份'],[6,'切 6 份'],[8,'切 8 份']]:i===29?[[1,'左右翻轉']]:table[i-21].length<2?[]:table[i-21].map((e,m)=>[m,e[0]]);
+ return `<section class="guided5" id="lab991" data-grade="${r[0]}">
+  <div class="top991"><div><small>${gradeName4(i)} · 看懂 2／8</small><h2>${esc(r[1])}</h2></div>${action('找詞語','list()','class="lite991"')}</div>
+  <div class="spread991">
+   <div class="visual991">
+    <div class="cap991"><strong>${labels[i-21]}</strong><div id="types991">${opts.map(([m,t])=>action(t,'toggle('+m+')','data-option="'+m+'"')).join('')}</div></div>
+    ${i>=45?'<div id="meaning994"></div>':''}
+    <p id="story991"></p>
+    <div id="scene991"></div><div id="formula991"></div>${i>=45?'<div id="touch993" role="status"></div>':''}
+    <div class="desc991"><div id="stages991" role="group" aria-label="選擇圖解步驟">${['1','2','3'].map((t,j)=>action(t,'move('+j+')')).join('')}</div>
+    <p id="detail991" aria-live="polite"></p></div>
+    <div class="tools991">${action('▶ 播放','play()','id="play991"')}${action('聽解說','listen()','class="lite991"')}${action('重設','reset()','class="lite991"')}</div>
+   </div>
+   <div class="activity991">
+    <div class="box991"><div class="caption991"><label for="range991" id="name991"></label><output id="value991" for="range991"></output></div>
+    <div class="slide991">${action('−','adjust(-1)','id="less991"')}<input id="range991" type="range" oninput="atlas991.change(this.value,true)">${action('＋','adjust(1)','id="more991"')}</div>
+    ${i>=45?`<div class="ref993">${action('記下這次','ref5()','class="lite991" id="save993"')}${action('交換看圖','swap5()','class="lite991" id="swap993" hidden')}<span id="compare993" aria-live="polite"></span></div>`:''}</div>
+    <div class="box991" id="check994"><h3>換我想一想</h3><small id="sim994" hidden>以下是模擬回答，可能有錯。用圖檢查。</small><p id="question991"></p>
+    <div id="answers991">${[0,1].map(j=>action('','check('+j+')')).join('')}</div><p id="result991" role="status"></p></div>
+    <div class="box991 ask991"><h3>我想問 AI</h3><label id="askLabel994" for="idea991">看完圖，我還不懂……</label>
+    ${i>=32?'<details><summary>想不到怎麼問？</summary><p id="hint992"></p><p>試著說「我看到……，但不懂……，請用另一個例子提示我。」</p></details>':''}
+    <textarea id="idea991"  rows="2" oninput="atlas991.note(this.value)" placeholder="可以先說說你看到的變化">${esc(s.reason)}</textarea>
+    ${action('用這張圖的例子練提問','ask()')}<small>只帶入文字說明。請勿填個資。</small></div>
+   </div>
+  </div>
+  <div class="foot991">${btn('← 聽懂','step5(0)','secondary')}${btn('動手做 →','step5(2)')}</div>
+  <details><summary>更多學習方法</summary>${btn('完整原有詞語教室','legacyLanguage5('+i+')')}${btn('原有圖形工具','v40unit('+i+')','secondary')}${btn('請 AI 換方法教我','languageAsk()','secondary')}</details>
+ </section>`
+}
+function listen(){
+ if(timer)freeze();
+ if(voice681Run){stop681();return}
+ startVoice681(description())
+}
+function ask(){
+ stop();stop681();
+ const i=guide5.i,s=get(),[pic,q,notes,formula]=scene();
+ const prompt=gradeName4(i)+'「'+languageUnits[i][1]+'」的圖解。'+q;
+ const detail=[i===21?(s.m?s.n+' 個千':'千位是 '+s.n):'',i===25?'平分成 '+s.d+' 份，取 '+s.n+' 份':'',i===29?'張開 '+s.n+' 度':'',i===30?'每格邊長 1 公分，橫向 '+s.n+' 格，直向 3 格':'',i===31?'甲 3 票、乙 '+s.n+' 票':''].filter(Boolean);
+ if(i>=32){
+   const spec=entry(i,s.m);
+   detail.push('圖解主題：'+spec[0]+'。'+spec[6]+' '+s.n+spec[7]+'。');
+   if(special94(i,s.m)){
+    detail.push('這是待查證的模擬回答，可能有錯：'+scene()[4][0]+(s.answer>=0?' 我的判斷是「'+$('answers991').children[s.answer].textContent+'」。':' 我還在想。')+'請先請我指出圖上的證據，再引導我用不同數值查證。')
+   }else if(s.answer>=0)detail.push('我在圖解練習「'+scene()[4][0]+'」選了「'+$('answers991').children[s.answer].textContent+'」。')
+ }
+ if(i>=45&&s.ref!=null&&s.ref!==s.n)detail.push('我做了兩次觀察。'+comparison5(i,s)+' 請先讓我說出哪裡變了，哪裡相同。');
+ const desc=[...detail,notes[s.k],s.k===2?formula:'','請先問我怎麼看圖，不要先給答案。'].filter(Boolean).join(' ');
+ const current=flow970.read(),reason=$('idea991').value.trim();
+ if(current?.problem===prompt&&current.i===i&&current.support===desc&&current.thought===reason){
+   flow970.state=current
+ }else{
+   if(!new981(i))return;
+   Object.assign(flow970.state,{problem:prompt,support:desc,thought:reason});
+   mark981(flow970.state,'詞語圖解')
+ }
+ // Keep the illustration as the return destination, even after a new question clears history.
+ backPending343=backCapture343();
+ flow970.save();start990()
+}
+function list(){
+ const query=get().query;stop();stop681();lg=+languageUnits[guide5.i][0];langHome();
+ if($('lsearch')){$('lsearch').value=query;filterLanguage(query);const target=+lg>=4&&!query?$('unit992-'+guide5.i):null;(target||$('lsearch')).scrollIntoView({block:target?'center':'start'})}
+}
+function matches(i,q){
+ if(i>=45){
+  const title=table[i-21].findIndex(row=>row[0]===q);
+  if(title>=0)return title
+ }
+ if(i>=32){
+  const exact=table[i-21].findIndex(([title,keys])=>[title,...keys.split(' ')].includes(q));
+  if(exact>=0)return exact
+ }
+ const match=concepts[i-21].findIndex(terms=>terms.includes(q));
+ if(match>=0)return match;
+ if(i===22&&q==='分裝與餘數'||i===25&&q==='分子與分母')return 0;
+ return table[i-21].findIndex(([title,keys])=>[title,...keys.split(' ')].some(x=>x.toLowerCase().includes(q)))
+}
+function open(i,direct,pick){
+ const q=$('lsearch')?.value||'',word=picks4[i-32]?.[pick]??(i>=45?q.normalize('NFKC').replace(/\s/g,''):q.trim()).toLowerCase();
+ const m=word?Math.max(0,matches(i,word)):0;
+ const v=setup(i,m,0);v.query=q;
+ if(['分組','百位','刻度','十分位'].includes(word))v.k=1;
+ const target=concepts[i-21][m].indexOf(word);
+ if(target>=0)v.k=target;
+ else if(['餘數','分裝與餘數','合計','最多','最少','直角','小數點','萬位','一萬','周長','面積','統計表','乘除互逆'].includes(word))v.k=2;
+ else if(['等分','平均分','角度比較','分母','分子與分母','每份','千位','張開','分裝與餘數'].includes(word))v.k=1;
+ if(i>=32){
+  if(i===36&&['真分數','假分數','帶分數'].includes(word)){v.n=word==='真分數'?3:5;v.k=word==='帶分數'?2:0}
+  if(i===39&&['銳角','直角','鈍角','平角'].includes(word)){v.n=({銳角:45,直角:90,鈍角:120,平角:180})[word];v.k=2}
+  if(i===44&&['上升','下降','趨勢'].includes(word)){v.n=word==='下降'?22:26;v.k=2}
+  if(i===38&&['百分之一','0.05','0.5','十分之一'].includes(word)){v.k=2;v.n=({'百分之一':1,'0.05':5,'0.5':50,'十分之一':10})[word]}
+  if(i===42&&(m===1||word==='堆疊'))v.k=2;
+  if(i===36&&!m&&word&&direct)v.k=1;
+  if(i===40&&word==='正方形')v.n=4;
+  if(i===40&&word==='四邊形')v.n=4;
+  if(i===40&&word==='三角形')v.n=3;
+ }
+ if(i>=45){
+  v.k=['共同分母','公分母','假分數','帶分數','餘數','小數位','百分之','內高','內寬','內長','容量換算','每份'].includes(word)?2:['整除','重合','對摺','剪拼','相同單位'].includes(word)?1:0;
+ }
+ lg=+languageUnits[i][0];guide5={i,j:0,s:direct?1:0,pass:false,help:false,answers:0,v991:v};render5();
+ app.scrollIntoView({block:'start'})
+}
+function find(q){
+ const query=(+lg===5?q.normalize('NFKC').replace(/\s/g,''):q.trim()).toLowerCase();
+ const el=$('lunits');el.className='list991';
+ if(+lg>=4){
+  const note=document.createElement('p');note.id='pick992';note.textContent=+lg===5?'五年級 · 點詞語看圖解。選 ✦ 練習檢查 AI 的回答。':'四年級 · 點下面的詞語看圖解。';
+  if(!$('pick992'))el.before(note)
+ }else $('pick992')?.remove();
+ el.innerHTML=languageUnits.map((r,i)=>{
+  if(!illustrated(i)||+r[0]!==+lg)return '';
+  const m=matches(i,query);
+  if(query&&m<0&&!(i>=32?[r[1],r[3]]:r.slice(1)).join(' ').toLowerCase().includes(query))return '';
+
+  if(i>=32){
+   const shortcuts=picks4[i-32].map((name,j)=>action(name,'open('+i+',true,'+j+')',i>=45?'class="'+(special94(i,j)?'challenge994 ':'')+(query&&j===m?'match994':'')+'"':'')).join('');
+   return `<div class="item991 card992" id="unit992-${i}"><button class="title991" onclick="atlas991.open(${i},false)"><b>${esc(r[1])}</b></button>${action('▶ 看懂','open('+i+',true)')}<div class="picks992" role="group" aria-label="${esc(r[1])}的圖解">${shortcuts}</div></div>`
+  }
+  return `<div class="item991"><button class="title991" onclick="atlas991.open(${i},false)"><b>${r[0]}年級｜${esc(r[1])}</b><small>${esc(r[3])}</small></button>${action('▶ 看懂','open('+i+',true)')}</div>`
+ }).join('')||'<p>這個年級找不到，請試試其他詞語或換個年級。</p>';
+ $('lsearch').placeholder=+lg===5?'例如：通分、梯形':+lg===4?'例如：帶分數、鈍角':'例如：餘數、分母、毫升、秒';
+ $('lsearch').setAttribute('aria-label',(+lg===5?'五':+lg===4?'四':'三')+'年級找詞語')
+}
+function adjust(sign){change(get().n+sign*entry(guide5.i,get().m)[5])}
+new MutationObserver(()=>{if(session&&!session.isConnected)stop()}).observe(app,{childList:true});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&timer)freeze()});
+return {ref5,swap5,illustrated,layout,paint,active,description,change,adjust,move,stop,reset,toggle,check,play,listen,note:v=>get().reason=v,ask,open,list,find,scene}
+})();
 
 initPrivacy980();
 </script></body></html>
