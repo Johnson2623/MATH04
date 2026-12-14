@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.10.0</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.10.1</title>
 <style>.aiActions9618{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:8px 0}.aiActions9618>button{margin:0;min-width:0;flex:1 1 auto}.aiActions9618>a{min-width:0;flex:1 1 auto;text-align:center;overflow-wrap:anywhere;line-height:1.4}@media(max-width:600px){.aiActions9618{gap:5px}.aiActions9618>button,.aiActions9618>a{font-size:14px;padding:8px 4px}}</style><style>*{box-sizing:border-box}body{margin:0;background:#f0f5fa;color:#18334a;font:18px/1.65 system-ui,sans-serif}header{background:#164e63;color:white;padding:20px}header h1{margin:0;font-size:26px}main{max-width:1100px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}button,select,input,textarea{font:inherit;border-radius:10px;padding:10px;border:1px solid #a7c0cc}button{background:#087e8b;color:white;border:0;cursor:pointer}button.secondary{background:#e1edf4;color:#173b52}button:focus-visible{outline:3px solid orange}button:disabled{opacity:.5}section,.panel{background:white;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px #1232}h2,h3{line-height:1.3}label{display:block;margin:12px 0 4px;font-weight:bold}textarea,input,select{width:100%;background:white;color:#18334a}textarea{min-height:90px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.grid button{min-height:65px}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.note{color:#496579;font-size:15px}.visual{padding:15px;background:#eef8fc;border-radius:12px;overflow:auto}.dots{display:flex;flex-wrap:wrap;gap:6px}.dot{display:inline-block;width:25px;height:25px;background:#38a3a5;border-radius:50%}.bar{height:28px;background:#60a5fa;border-radius:5px;margin:8px 0;color:#102a43;text-align:center}.bad{color:#a33}.good{color:#08745c}progress{width:100%}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;font:inherit} @media(max-width:600px){main{padding:10px}section{padding:14px}header h1{font-size:21px}body{font-size:17px}}body[data-grade=low],body[data-grade=mid]{font-size:inherit}.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#e1edf4;color:#173b52;min-height:54px}.kidgrid button{min-height:100px;font-size:1.2em}button{min-height:48px}section button{margin:4px}body[data-grade=low] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){main{padding:8px}section{padding:14px}.kidgrid button{min-height:90px}} input[type=checkbox],input[type=radio]{width:auto;min-width:20px;min-height:20px;vertical-align:middle;margin-right:8px}button{touch-action:manipulation;overflow-wrap:anywhere}textarea{font-size:inherit} .kidgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kidgrid small{display:block;font-size:.68em;font-weight:normal;margin-top:5px}.step64{color:#164e63;font-weight:bold}.summary64{background:#eef8fc;padding:12px;border-radius:12px}details summary{cursor:pointer;padding:10px 0}body[data-grade=low] .choice{font-size:1.05em} @media(max-width:480px){.kidgrid button{font-size:1em;padding:8px}nav button{font-size:.8em}section{overflow-wrap:anywhere}} .study680{border:1px solid #b5cbd6;border-radius:12px;padding:12px;margin:12px 0}.study680 button{display:block;width:calc(100% - 8px);text-align:left}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #087e8b;outline-offset:2px}
 .voice681,.voice681settings{position:fixed;bottom:12px;right:12px;z-index:9999;background:#fff;color:#163747;border:2px solid #16818a;border-radius:14px;padding:12px;max-width:min(420px,94vw);box-shadow:0 4px 20px #0003}.voice681settings{bottom:120px;max-height:70vh;overflow:auto}.voice681settings label{display:block;margin:8px 0}.voice681settings input[type=checkbox]{width:auto}.voice681 button,.voice681settings button{margin:3px}.voice681 p{margin:6px 0}
 .flow86 .card{border:1px solid #b9d5dd;border-radius:12px;padding:14px;margin:12px 0}.flow86 button{margin:4px;min-height:44px}.flow86 h3{margin:0 0 8px}@media(max-width:600px){.flow86 button{width:100%;margin:4px 0}}
@@ -397,9 +397,49 @@ section:has(#pick992) #lsearch{font-size:20px;padding:10px}
 #voice681player button:nth-child(2){background:#006f67;color:#fff}
 #voice681player button:last-child{background:#fff0e6;color:#8a350b}
 #voice681player button:disabled{opacity:.53}
-</style></head><body><header><h1>🌱 AI 數學小老師 v9.10.0</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
+#settings681 .title911,#settings681 .sampleRow911,#settings681 .pair911,#voice681player .status911{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#settings681 .title911{margin:12px 0 8px}
+#settings681 .title911 strong{font-size:20px;color:#005e57}
+#settings681 .grades911{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+#settings681 .grades911 button,#settings681 #recommended911{margin:0;padding:4px;background:#eaf4f5;color:#14465c;border:1px solid transparent;font-weight:650}
+#settings681 .grades911 button[aria-pressed=true]{color:white;background:#006e65}
+#settings681 .rateBox911{margin:12px 0 8px;background:#eff7f8;border-radius:14px;padding:6px 12px 3px}
+#settings681 .rateBox911 :is(.title911,label){margin:0}
+#settings681 #rateOut911{color:#006e65;font-weight:bold;font-size:19px}
+#settings681 #recommended911{font-size:15px;border-color:#b2d3d6;background:white;padding:3px 8px;min-height:40px}
+#settings681 #rate911{height:30px;margin:0;padding:0}
+#settings681 .pair911{margin:6px 0 1px;font-weight:600}
+#settings681 .pair911 select{width:63%;font-weight:500}
+#settings681 .sampleRow911 select{flex:1}
+#settings681 .sampleRow911 button{margin:0;padding:6px 12px;white-space:nowrap;flex:none}
+#settings681 .listen910{border:1px solid #b4ddd5;padding:8px 10px 4px;margin-bottom:4px}
+#settings681 .listen910 p{line-height:1.6}
+#settings681 #resetGrade911,#settings681 #resetShared911{display:block;padding:7px 3px;background:transparent;color:#175d74;font-size:16px;text-decoration:underline;text-underline-offset:3px;margin:2px auto}
+#settings681 #shared911{margin:12px 0 0;background:#f4f8fa;padding:10px;border-radius:12px;color:#154e68}
+#settings681 summary{cursor:pointer;font-weight:650}
+#settings681 hr{border:none;border-top:1px solid #d4e5ea;margin:5px 0}
+#voice681player progress{display:block;accent-color:#006e65;width:100%;height:6px;margin:5px 0 0}
+#voice681player .status911{font-size:14px}
+#voice681player #kind911{color:#00655c;font-weight:700;white-space:nowrap}
+#voice681player .pace911{display:grid;grid-template-columns:1fr .82fr 1fr 1.55fr;gap:4px;margin-top:6px}
+#voice681player .pace911 button,#voice681player .pace911 select{min-width:0;border:1px solid #b6d5de;color:#12465e;background:white;font-size:clamp(15px,4.2vw,17px);min-height:44px;margin:0;padding:2px 0;border-radius:10px}
+#voice681player .pace911 select{width:100%;text-align:center;padding-left:2px}
+#voice681player p{max-height:min(15vh,125px);line-height:1.5}
+#voice681player button:focus-visible,#settings681 button:focus-visible{outline:3px solid #dd8a29;outline-offset:-3px}
+body:has(#voice681player){padding-bottom:calc(var(--player910) + 25px)}
+@media(max-width:369px){
+ #settings681{padding:0 10px 10px}
+ #settings681 .grades911{gap:3px}
+ #voice681player{padding:9px}
+ #voice681player .status911,#voice681player small{font-size:13px}
+}
+@media(max-height:530px){
+ #voice681player{max-height:54dvh}
+ #voice681player p{max-height:10dvh;margin:2px 0}
+}
+</style></head><body><header><h1>🌱 AI 數學小老師 v9.10.1</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
 'use strict';
-// v9.10.0 • All learning records share one storage policy. Voice files/preferences stay separate.
+// v9.10.1 • All learning records share one storage policy. Voice files/preferences stay separate.
 const schoolStore = (() => {
   const modeKey = 'math-v980-device', memory = new Map();
   let personal = false, failed = false;
@@ -1042,7 +1082,7 @@ function graph66(i){let dots=(n,x,y,c)=>Array.from({length:n},(_,j)=>`<circle cx
 function choose66(){app.innerHTML='<section><h2>六步看懂數學的話</h2><p>選一個觀念，一次學一步。</p>'+languageUnits.map((r,i)=>+r[0]===+grade?btn(esc(r[1]),`start66(${i})`,'choice'):'').join('')+btn('回首頁','home64()','secondary')+'</section>'}
 function start66(i){lesson66={i,n:0,results:[],help:false,done:false,stack:[],rem:null};render66()}
 function question66(i,n){let r=languageUnits[i],o=languageUnits[(i+1)%72];return [{q:'這個觀念在生活中怎麼說？',a:r[3],b:o[3]},{q:'「'+r[1]+'」的數學意思是什麼？',a:r[2],b:o[2]},{q:'哪個數量或概念關係適合這個例子？',a:rel66[i],b:rel66[(i+1)%72]},{q:graph66(i)?'看圖，再找出符合例題的關係。':'這個例子應注意哪個關係？（本單元尚無專用圖）',a:rel66[i],b:rel66[(i+1)%72]},{q:'哪個數學表示符合例題？',a:r[8],b:o[8]},{q:r[5],a:r[6],b:r[7]}][n]}
-function render66(){let t=lesson66,r=languageUnits[t.i],q=question66(t.i,t.n);let choices=(t.order980??={})[t.n]??=options980(q);if(q.a===q.b)choices=[q.a];app.innerHTML='<section data-route975="render66"><h2>'+esc(r[1])+'｜'+stages66[t.n]+'</h2><p>第 '+(t.n+1)+' / 6 步</p><progress max="6" value="'+(t.n+1)+'" style="width:100%"></progress><p>'+esc(r[4])+'</p>'+(t.n===3?graph66(t.i):'')+'<h3>'+esc(q.q)+'</h3>'+choices.map((x,j)=>btn(esc(x),`answer66(${j})`,'choice')).join('')+btn('我不知道','answer66(-1)','secondary')+btn('🔊 聽一聽','listen66()','secondary')+btn('給我提示','hint66()','secondary')+'<p id="feedback66" aria-live="polite"></p><div id="next66"></div>'+btn('回AI教室','hub60()','secondary')+'</section>';t.choices=choices}
+function render66(){let t=lesson66,r=languageUnits[t.i],q=question66(t.i,t.n);let choices=(t.order980??={})[t.n]??=options980(q);if(q.a===q.b)choices=[q.a];app.innerHTML='<section data-route975="render66" data-speech-grade="'+r[0]+'"><h2>'+esc(r[1])+'｜'+stages66[t.n]+'</h2><p>第 '+(t.n+1)+' / 6 步</p><progress max="6" value="'+(t.n+1)+'" style="width:100%"></progress><p>'+esc(r[4])+'</p>'+(t.n===3?graph66(t.i):'')+'<h3>'+esc(q.q)+'</h3>'+choices.map((x,j)=>btn(esc(x),`answer66(${j})`,'choice')).join('')+btn('我不知道','answer66(-1)','secondary')+btn('🔊 聽一聽','listen66()','secondary')+btn('給我提示','hint66()','secondary')+'<p id="feedback66" aria-live="polite"></p><div id="next66"></div>'+btn('回AI教室','hub60()','secondary')+'</section>';t.choices=choices}
 function listen66(){let t=lesson66;speak64(languageUnits[t.i][4]+'。'+question66(t.i,t.n).q)}
 function hint66(){let t=lesson66;if(t.done)return;t.help=true;$('feedback66').textContent=t.n<2?'想想生活中什麼時候會用到這個觀念。':'先說出已知條件和要找的量，別只看關鍵字。'}
 function answer66(j){let t=lesson66;if(t.done)return;let q=question66(t.i,t.n),ok=equal943(t.choices[j],q.a,q.q);t.done=true;t.results.push({n:t.n,ok,help:t.help,unknown:j<0});let key=t.i+':'+t.n,record=evidence66[key]||{first:null,attempts:0};record.first??=ok;record.latest=ok;record.help=t.help;record.attempts++;evidence66[key]=record;let saved=core64.write('math-language66',evidence66);$('feedback66').textContent=(ok?'答對了！':'先別急著看答案，我們可以檢查基礎觀念。')+(saved?'':'（紀錄未儲存）');$('next66').innerHTML=ok?btn('下一步','next66()'):btn('檢查基礎觀念','remedy66()')+btn('看解釋','explain66()','secondary')}
@@ -1407,20 +1447,77 @@ function parts683(input){
 }
 // One player owns the utterance, recording and pause timer. Late callbacks cannot restart a stopped lesson.
 const styles910={'溫柔小老師':[.96,1.03,1.1],'慢速耐心老師':[.855,1,1.35],'重點講解老師':[1,1,1.15],'引導提問老師':[.94,1.04,1.5],'故事教學老師':[.98,1.06,1.2],'鼓勵陪伴老師':[.97,1.08,1.1]};
-function speechPlan910(){
- const p=voice681Prefs,[speed,tone,gap]=styles910[p.style]||[1,1,1];
- const g=+($('lab991')?.dataset.grade||grade);
- const base=+p.rate||(g<=2?+zy961pref.rate||.8:g<=4?.9:1);
- return {rate:Math.max(.5,Math.min(1.5,base*speed)),pitch:Math.max(.7,Math.min(1.3,p.pitch*tone)),volume:Math.max(0,Math.min(1,+p.volume)),gap}
+// Grade preferences contain no lesson content. Previously saved global choices remain the fallback.
+const profiles911=(()=>{
+ try{const p=JSON.parse(schoolStore.getItem('math-voice911'));if(p&&typeof p==='object'&&!Array.isArray(p))return p}catch{}
+ return {}
+})();
+const speeds911=[0,.75,.80,.85,.90,.95,1];
+const modes911={auto:'連續讀',step:'一句一句',ask:'提問先停'};
+const label911=g=>'一二三四五六'[g-1]+'年級';
+const clamp911=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
+function lessonGrade911(){
+ const g=+($('lab991')?.dataset.grade||app.querySelector('[data-speech-grade]')?.dataset.speechGrade||
+   ($('lsearch')?lg:app.querySelector('.guided5')&&guide5?languageUnits[guide5.i]?.[0]:grade));
+ return speeds911[g]?g:validGrade511(grade)
 }
-function rest910(line){
- const p=voice681Prefs;
- const base=Math.max(0,Math.min(1500,+p.pause||0));
+function profile911(g){
+ const old=voice681Prefs,stored=profiles911[g]||{};
+ const prior=+old.rate||(g<=2&&+zy961pref.rate!==.8?+zy961pref.rate:0);
+ const inherit=old.style!==voice681Defaults.style&&Object.hasOwn(styles910,old.style)?old.style:'auto';
+ const source=stored.rate??prior;
+ const rate=source>0?clamp911(+source,.5,1.5):speeds911[g];
+ const style=stored.style??inherit;
+ return {rate,automatic:!(source>0),style:Object.hasOwn(styles910,style)?style:'auto',
+  mode:Object.hasOwn(modes911,stored.mode)?stored.mode:'auto'}
+}
+function write911(g,fields){
+ profiles911[g]={...profiles911[g],...fields};
+ schoolStore.setItem('math-voice911',JSON.stringify(profiles911));
+ syncQuick911();
+ if(+$('settings681')?.dataset.preview===g)paintSettings911()
+}
+function kind911(line){
+ if(/[?？][」』”]?$/.test(line)||/想一想|猜猜看|換你|試試看|先想想|你能|你覺得|你想問/.test(line))return '提問';
+ if(/還差一點|再看一眼|再試一次|再想想|沒關係|別急|再看一次/.test(line))return '提示';
+ if(/答對了|做得好|太棒了|真棒|很棒|好厲害|你做到了/.test(line))return '鼓勵';
+ if(/等於|分之|百分之|乘以|除以|平方|立方|加上|減掉|\d\s*[加減比]\s*\d/.test(line))return '算式';
+ if(/例如|有一天|從前|生活中|小明|小美/.test(line))return '故事';
+ return '解說'
+}
+function speechPlan910(line='',g=lessonGrade911()){
+ const pref=profile911(g),kind=kind911(line);
+ const autoStyle={'提問':'引導提問老師','算式':'重點講解老師','鼓勵':'鼓勵陪伴老師','提示':'慢速耐心老師','故事':'故事教學老師','解說':g<3?'溫柔小老師':g<5?'故事教學老師':'重點講解老師'};
+ const auto=pref.style==='auto',style=auto?autoStyle[kind]:pref.style;
+ const [speed,tone,gap]=styles910[style];
+ const factor=auto?({'提問':.93,'算式':.90,'提示':.91,'鼓勵':1.02,'故事':1,'解說':1}[kind]):speed;
+ const p=voice681Prefs,age=g<3?1.15:g<5?1.06:1;
+ return {g,kind,style,base:pref.rate,rate:clamp911(Math.round(pref.rate*factor*100)/100,.5,1.5),
+   pitch:clamp911(p.pitch*tone*(auto&&kind==='提問'?1.035:1),.7,1.3),volume:clamp911(+p.volume,0,1),gap:gap*age}
+}
+function rest910(line,plan=speechPlan910(line)){
+ const p=voice681Prefs,base=clamp911(+p.pause||0,0,1500);
  if(!base||p.rhythm===false)return base;
- const factor=/[?？][」』”]?$/.test(line)||/想一想|猜猜看|換你|試試看|先想想|數一數/.test(line)?2.2:
- /[，、,;；]$/.test(line)?.52:/等於|分之|百分之|乘以|除以|平方|立方/.test(line)?1.3:1;
- return Math.min(3500,Math.round(base*factor*speechPlan910().gap))
+ const factor=plan.kind==='提問'||/數一數/.test(line)?2.2:
+ /[，、,;；]$/.test(line)?.52:plan.kind==='算式'?1.3:1;
+ return Math.min(3500,Math.round(base*factor*plan.gap))
 }
+function syncQuick911(){
+ const box=$('zy961rate');if(!box)return;
+ const g=lessonGrade911(),a=profile911(g);
+ const value=a.automatic?'0':String(a.rate);
+ const choices=[['0','依年級'],['0.6','慢速'],['0.8','兒童'],['1','正常']];
+ if(!choices.some(([v])=>v===value))choices.push([value,a.rate.toFixed(2)+' 倍']);
+ box.replaceChildren(...choices.map(([v,t])=>new Option(t,v)));
+ box.value=value;
+ box.setAttribute('aria-label',label911(g)+'朗讀速度')
+}
+function followGrade911(){
+ const g=lessonGrade911();syncQuick911();
+ const p=$('settings681');
+ if(p&&+p.dataset.pageGrade!==g){p.dataset.pageGrade=g;p.dataset.preview=g;paintSettings911()}
+}
+
 function voices681(){try{return window.speechSynthesis?.getVoices()||[]}catch{return []}}
 function priority910(v){
  const lang=v.lang.replace(/_/g,'-');
@@ -1447,52 +1544,114 @@ function invalidate910(){
  if(u){u.onend=u.onerror=null;window.speechSynthesis?.cancel()}
 }
 function stop681(){
- voice681Run=null;invalidate910();kidSpeechActive=false;kidSpeechToken++;
+ voice681Run?.resize?.disconnect();voice681Run=null;invalidate910();kidSpeechActive=false;
+ if($('try910'))$('try910').textContent='▶ 試聽';
+ document.documentElement.style.removeProperty('--player910');kidSpeechToken++;
  $('voice681player')?.remove()
+}
+function updateSize911(){
+ const p=$('voice681player');
+ document.documentElement.style.setProperty('--player910',(p?.offsetHeight||0)+'px')
 }
 function panel681(){
  const r=voice681Run;if(!r)return;
  let p=$('voice681player');
  if(!p){
   p=document.createElement('aside');p.id='voice681player';p.className='voice681';p.setAttribute('aria-label','朗讀控制');
-  p.innerHTML='<div aria-live="polite"><small></small><p></p></div><div class="controls910"><button onclick="jump681(-1)">上一句</button><button onclick="pause681()">暫停</button><button onclick="jump681(0)">重聽</button><button onclick="jump681(1)">下一句</button><button onclick="stop681()">停止</button></div>';
-  document.body.append(p)
+  p.innerHTML=`<div class="status911"><small></small><span id="kind911"></span></div><progress aria-label="朗讀進度"></progress>
+   <p aria-live="polite"></p>
+   <div class="controls910">
+    <button onclick="jump681(-1)">上一句</button><button onclick="pause681()">暫停</button>
+    <button onclick="jump681(0)">重聽</button><button onclick="jump681(1)">下一句</button><button onclick="stop681()">停止</button>
+   </div>
+   <div class="pace911">
+    <button id="slow911" onclick="adjust911(-1)">慢一點</button>
+    <button id="normal911" onclick="adjust911(0)" title="恢復這個年級的建議語速"></button>
+    <button id="fast911" onclick="adjust911(1)">快一點</button>
+    <select aria-label="朗讀方式" id="mode911" onchange="mode911change(this.value)"></select>
+   </div>`;
+  document.body.append(p);
+  $('mode911').replaceChildren(...Object.entries(modes911).map(([v,t])=>new Option(t,v)));
+  if(window.ResizeObserver){r.resize=new ResizeObserver(updateSize911);r.resize.observe(p)}
  }
- const b=p.querySelectorAll('button');
- b[0].disabled=r.n===0;b[1].textContent=r.paused?'繼續':'暫停';b[3].disabled=r.n+1===r.parts.length;
- p.querySelector('small').textContent=(r.paused?'已暫停':r.waiting?'停一停':'朗讀')+' '+(r.n+1)+'／'+r.parts.length+'　'+r.voiceName;
- p.querySelector('p').textContent=voice681Prefs.highlight?r.parts[r.n]:'正在朗讀教學內容';
- document.documentElement.style.setProperty('--player910',p.offsetHeight+'px')
+ const b=p.querySelectorAll('.controls910 button'),cfg=profile911(r.g);
+ b[0].disabled=r.n===0;b[1].textContent=r.ended?'從頭':r.paused?'繼續':'暫停';b[3].disabled=r.n+1===r.parts.length;
+ const status=r.ended?'讀完了':r.held?'等你按繼續':r.paused?'已暫停':r.waiting?'停一停':'朗讀';
+ p.querySelector('small').textContent=label911(r.g)+' · '+status+' '+(r.n+1)+'／'+r.parts.length;
+ p.querySelector('small').title=r.voiceName;
+ const plan=r.plan||speechPlan910(r.parts[r.n],r.g);
+ $('kind911').textContent=plan.kind+' · '+plan.rate.toFixed(2)+' 倍';
+ $('kind911').title=plan.style+' · '+r.voiceName;
+ const progress=p.querySelector('progress');progress.max=r.parts.length;progress.value=r.n+1;
+ const caption=p.querySelector('p');
+ const line=voice681Prefs.highlight?r.parts[r.n]:'正在朗讀教學內容';
+ if(line!==caption.textContent){caption.textContent=line;caption.scrollTop=0}
+ $('mode911').value=cfg.mode;
+ $('slow911').disabled=cfg.rate<=.5;$('fast911').disabled=cfg.rate>=1.5;
+ $('normal911').textContent='原速';
+ $('normal911').setAttribute('aria-label','恢復'+label911(r.g)+'建議語速 '+speeds911[r.g].toFixed(2)+' 倍');
+ updateSize911()
 }
-function startVoice681(text){
+function startVoice681(text,g=lessonGrade911(),preview=false){
  if(voice681Run){stop681();return}
  const parts=parts683(text);if(!parts.length)return;
  if(core64.recognition)cancelVoice64();
- voice681Run={parts,n:0,paused:false,waiting:false,voiceName:''};kidSpeechActive=true;play681()
+ voice681Run={parts,preview,g:speeds911[+g]?+g:lessonGrade911(),n:0,paused:false,waiting:false,voiceName:''};
+ kidSpeechActive=true;play681()
 }
 function jump681(delta){
  const r=voice681Run;if(!r)return;
- invalidate910();r.n=Math.max(0,Math.min(r.parts.length-1,r.n+delta));
- r.paused=false;r.waiting=false;play681()
+ r.n=clamp911(r.n+delta,0,r.parts.length-1);
+ r.paused=r.held=r.ended=r.waiting=false;play681()
 }
 function pause681(){
  const r=voice681Run;if(!r)return;
  if(!r.paused){r.paused=true;invalidate910();panel681();return}
- jump681(r.waiting?1:0)
+ jump681(r.ended?-r.n:r.waiting?1:0)
 }
+function adjust911(direction){
+ const r=voice681Run;if(!r)return;
+ const rate=direction?clamp911(Math.round((profile911(r.g).rate+direction*.05)*100)/100,.5,1.5):0;
+ write911(r.g,{rate});
+ r.plan=speechPlan910(r.parts[r.n],r.g);
+ if(r.paused||r.waiting){panel681();return}
+ jump681(0)
+}
+function hold911(r){
+ const m=profile911(r.g).mode;
+ return m==='step'||(m==='ask'&&r.plan.kind==='提問')
+}
+function mode911change(mode){
+ const r=voice681Run;if(!r||!Object.hasOwn(modes911,mode))return;
+ write911(r.g,{mode});
+ if(r.held&&!hold911(r)){
+  if(r.ended)stop681();else jump681(1);
+  return
+ }
+ if(!r.paused&&r.waiting&&hold911(r)){
+  invalidate910();r.paused=r.held=true
+ }
+ panel681()
+}
+
 async function play681(){
  const r=voice681Run;if(!r||r.paused)return;
  if(r.n>=r.parts.length){stop681();return}
  invalidate910();
- const token=token683,n=r.n,line=r.parts[n],mode=prefs683.mode,plan=speechPlan910();
+ const token=token683,n=r.n,line=r.parts[n],mode=prefs683.mode,plan=speechPlan910(line,r.g);
+ r.plan=plan;
  const live=()=>voice681Run===r&&token===token683&&!r.paused&&n===r.n;
  r.waiting=false;r.voiceName=mode==='cloud'?'準備雲端語音':'準備朗讀';panel681();
  function finish(){
   if(!live()||r.waiting)return;
   voice681Utterance=null;
-  if(n+1>=r.parts.length){stop681();return}
+  const last=n+1>=r.parts.length;
+  if(hold911(r)){
+   r.waiting=true;r.held=true;r.paused=true;r.ended=last;panel681();return
+  }
+  if(last){stop681();return}
   r.waiting=true;panel681();
-  voice681Timer=setTimeout(()=>{if(live()&&r.waiting){r.n++;play681()}},rest910(line))
+  voice681Timer=setTimeout(()=>{if(live()&&r.waiting){r.n++;play681()}},rest910(line,plan))
  }
  function fail(msg){
   if(!live())return;
@@ -1525,7 +1684,7 @@ async function play681(){
   }else if(mode==='cloud'){
    const controller=new AbortController();abort683=controller;
    const timeout=setTimeout(()=>controller.abort(),15000);
-   try{blob=await fetch683(line,controller.signal)}finally{clearTimeout(timeout);if(abort683===controller)abort683=null}
+   try{blob=await fetch683(line,controller.signal,plan.style)}finally{clearTimeout(timeout);if(abort683===controller)abort683=null}
   }
  }catch{blob=null}
  if(!live())return;
@@ -1548,30 +1707,115 @@ async function play681(){
 }
 window.speechSynthesis?.addEventListener?.('voiceschanged',refresh910);
 voices681();
-function setupVoice910(p){
- const check=(id,key)=>{
-  const box=$(id);box.checked=voice681Prefs[key]!==false;
-  box.onchange=()=>{stop681();setVoice681(key,box.checked);preview()}
- };
- const example=$('sample910');
- function preview(){
-  $('sampleText910').textContent=parts683(example.value).join('　');
-  $('smart910').disabled=!voice681Prefs.math;
-  $('speed910').textContent='目前朗讀速度約 '+speechPlan910().rate.toFixed(2)+' 倍'
+const samples911=[
+ '',
+ '先數一數桌上的蘋果。3 ＋ 2 ＝ 5。你會怎麼請 AI 畫給你看？',
+ '先看十位，再看個位。27 ＋ 15 ＝ 42。你想請 AI 提示哪一步？',
+ '小美把披薩平分成 4 份。拿走 1 份，是整個的幾分之幾？請 AI 先畫圖。',
+ '小數點要對齊。1.2 ＋ 0.35 ＝ 1.55。你想請 AI 用哪個生活例子說明？',
+ '先把兩個分數通分。1／2 ＋ 1／4 ＝ 3／4。你會怎麼請 AI 用圖來驗證？',
+ '紅球和藍球的比例是 3：5。紅球有 6 顆，藍球有幾顆？先想一想，再請 AI 給提示。'
+];
+const modeHints911={auto:'讀完一句，稍停後接著讀。',step:'每句讀完都會停下來。按「繼續」讀下一句。',ask:'遇到問題先停下來，想好了再按「繼續」。'};
+function paintSettings911(){
+ const p=$('settings681');if(!p)return;
+ const g=+p.dataset.preview,cfg=profile911(g);
+ p.querySelectorAll('.grades911 button').forEach((b,i)=>b.setAttribute('aria-pressed',String(g===i+1)));
+ $('gradeName911').textContent=label911(g);
+ $('rate911').value=cfg.rate;
+ $('rateOut911').textContent=cfg.rate.toFixed(2)+' 倍';
+ $('recommended911').textContent=cfg.automatic?'建議語速':'用建議值';
+ $('voice681style').value=cfg.style;$('readMode911').value=cfg.mode;
+ $('styleHint911').textContent=cfg.style==='auto'?'依內容調整語氣，算式和問題會慢一點。':'固定使用這個風格，音高和語速會依風格微調。';
+ $('modeHint911').textContent=modeHints911[cfg.mode];
+ $('smart910').disabled=!voice681Prefs.math;
+ const sel=$('sample910');const first=sel.selectedIndex===0;
+ sel.options[0].value=samples911[g];sel.options[0].textContent=label911(g)+'例題';
+ if(first)sel.selectedIndex=0;
+ $('sampleText910').textContent=parts683(sel.value).join('　');
+ $('try910').textContent=voice681Run?.preview?'停止試聽':'▶ 試聽';
+ for(const k of ['pitch','volume','pause']){
+  $('range911'+k).value=voice681Prefs[k];
+  $('out681'+k).textContent=k==='pause'?voice681Prefs[k]+' 毫秒':k==='volume'?Math.round(voice681Prefs[k]*100)+'%':Number(voice681Prefs[k]).toFixed(2)
  }
- check('smart910','smart');check('rhythm910','rhythm');
- example.onchange=()=>{stop681();preview()};
- $('try910').onclick=()=>startVoice681(example.value);
- p.addEventListener('input',preview);
- p.addEventListener('change',()=>{refresh910();preview()});
- refresh910();preview()
+}
+function setupVoice910(p){
+ const group=()=>+p.dataset.preview;
+ const change=fields=>{stop681();write911(group(),fields)};
+ p.querySelectorAll('.grades911 button').forEach((b,i)=>b.onclick=()=>{
+  stop681();p.dataset.preview=i+1;paintSettings911()
+ });
+ $('rate911').oninput=e=>change({rate:+e.target.value});
+ $('recommended911').onclick=()=>change({rate:0});
+ $('resetGrade911').onclick=()=>change({rate:0,style:'auto',mode:'auto'});
+ $('voice681style').onchange=e=>change({style:e.target.value});
+ $('readMode911').onchange=e=>change({mode:e.target.value});
+ $('sample910').onchange=()=>{stop681();paintSettings911()};
+ $('try910').onclick=()=>{
+  if(voice681Run){stop681();return}
+  startVoice681($('sample910').value,group(),true);paintSettings911()
+ };
+ for(const [id,key] of [['smart910','smart'],['rhythm910','rhythm'],['math681','math'],['highlight681','highlight']]){
+  const box=$(id);box.checked=voice681Prefs[key]!==false;
+  box.onchange=()=>{stop681();setVoice681(key,box.checked);paintSettings911()}
+ }
+ for(const k of ['pitch','volume','pause'])$('range911'+k).oninput=e=>{
+  stop681();setVoice681(k,+e.target.value);paintSettings911()
+ };
+ $('voice681select').onchange=e=>{stop681();setVoice681('voice',e.target.value);refresh910()};
+ $('resetShared911').onclick=()=>{
+  stop681();
+  for(const k of ['voice','volume','pitch','pause','math','highlight','smart','rhythm'])voice681Prefs[k]=voice681Defaults[k];
+  saveVoice681();setupVoice910(p)
+ };
+ refresh910();paintSettings911()
+}
+function settings681(){
+ stop681();
+ const old=$('settings681');if(old){old.remove();return}
+ const p=document.createElement('aside');p.id='settings681';p.className='voice681settings';p.setAttribute('aria-label','語音設定');
+ p.dataset.pageGrade=p.dataset.preview=lessonGrade911();
+ p.innerHTML=`
+ <div class="bar910"><h2>語音設定</h2><button type="button" onclick="stop681();this.closest('#settings681').remove()">關閉</button></div>
+ <div class="title911"><strong id="gradeName911"></strong><small>各年級分開記住</small></div>
+ <div class="grades911" role="group" aria-label="選年級調整語音，不會更換課程">${speeds911.slice(1).map((_,i)=>'<button aria-label="'+label911(i+1)+'">'+(i+1)+'</button>').join('')}</div>
+ <div class="rateBox911">
+  <div class="title911"><label for="rate911">基本語速　<output id="rateOut911" for="rate911"></output></label><button id="recommended911" title="套用建議語速"></button></div>
+  <input type="range" id="rate911" min="0.50" max="1.50" step="0.05">
+ </div>
+ <label class="pair911">教學語氣<select id="voice681style"><option value="auto">自動調整</option>${Object.keys(styles910).map(v=>'<option>'+v+'</option>').join('')}</select></label>
+ <small id="styleHint911"></small>
+ <label class="pair911">朗讀方式<select id="readMode911">${Object.entries(modes911).map(([id,t])=>'<option value="'+id+'">'+t+'</option>').join('')}</select></label>
+ <small id="modeHint911"></small>
+ <section class="listen910">
+  <div class="sampleRow911"><select aria-label="試聽內容" id="sample910"><option></option>
+   <option value="3 ＋ ？ ＝ 8。8 − 3 ＝ 5。">加減與填空</option>
+   <option value="下午 3:30 出發。紅球和藍球的比例是 3：10。">時間與比例</option>
+   <option value="一條繩子長 15cm。用掉 1／3，還剩多少公分？">單位與分數</option>
+   <option value="0.25 等於 25%。三角形的面積是 12 cm²。">小數與百分率</option>
+   <option value="先想一想。3 加多少等於 8？請用圖說說看。">提問與停頓</option>
+   <option value="答對了！你做得好。再試一次，這次請你用自己的話說說看。">鼓勵與提示</option>
+  </select><button id="try910"></button></div>
+  <p id="sampleText910"></p>
+ </section>
+ <button id="resetGrade911">恢復這個年級的建議設定</button>
+ <hr><label>聲音（各年級共用）<select id="voice681select"></select></label>
+ <small id="source910"></small>
+ <details id="shared911"><summary>共用音量、停頓與朗讀來源</summary>
+ ${[['pitch','音高',.7,1.3,.05],['volume','音量',0,1,.05],['pause','句間停頓',0,1500,50]].map(([k,l,min,max,step])=>'<label>'+l+'　<output id="out681'+k+'"></output><input type="range" id="range911'+k+'" min="'+min+'" max="'+max+'" step="'+step+'"></label>').join('')}
+ <label><input type="checkbox" id="rhythm910"> 提問後多停一下</label>
+ <label><input type="checkbox" id="math681"> 數學語音轉譯</label>
+ <label><input type="checkbox" id="smart910"> 智慧分句與數學讀法</label>
+ <small>若舊錄音無法配對，可關閉此項，沿用原本的朗讀稿。</small>
+ <label><input type="checkbox" id="highlight681"> 顯示目前朗讀句子</label>
+ <button id="resetShared911">恢復共用朗讀設定</button></details>`;
+ document.body.append(p)
 }
 
 function saveVoice681(){try{schoolStore.setItem('math-voice681',JSON.stringify(voice681Prefs))}catch(e){}}
 function setVoice681(k,v){voice681Prefs[k]=v;saveVoice681()}
-function settings681(){stop681();let old=document.querySelector('#settings681');if(old){old.remove();return}let p=document.createElement('div');p.id='settings681';p.className='voice681settings';p.innerHTML='<div class="bar910"><h2>語音設定</h2><button type="button" onclick="stop681();this.closest(\'#settings681\').remove()">關閉</button></div><label>聲音<select id="voice681select"></select></label><small id="source910"></small><section class="listen910"><label>選一句試聽<select id="sample910"><option value="先想一想。3 加多少等於 8？請用圖說說看。">提問與停頓</option><option value="3 ＋ ？ ＝ 8。8 − 3 ＝ 5。">加減與填空</option><option value="下午 3:30 出發。紅球和藍球的比例是 3：10。">時間與比例</option><option value="一條繩子長 15cm。用掉 1／3，還剩多少公分？">單位與分數</option><option value="0.25 等於 25%。三角形的面積是 12 cm²。">小數、百分率與面積</option></select></label><p id="sampleText910" aria-live="polite"></p><button id="try910">試聽／停止</button></section><label><input id="smart910" type="checkbox"> 智慧分句與數學讀法</label><small>若舊錄音無法配對，可關閉此項，沿用原本的朗讀稿。</small><label><input id="rhythm910" type="checkbox"> 提問後多停一下</label><small id="speed910"></small><label>教學風格<select id="voice681style">'+['溫柔小老師','慢速耐心老師','重點講解老師','引導提問老師','故事教學老師','鼓勵陪伴老師'].map(v=>'<option>'+v+'</option>').join('')+'</select></label>'+[['rate','速度（0 依年級或兒童設定）',0,1.5,.05],['pitch','音高',.7,1.3,.05],['volume','音量',0,1,.05],['pause','句間停頓（毫秒）',0,1500,50]].map(([k,l,min,max,step])=>'<label>'+l+' <output id="out681'+k+'">'+voice681Prefs[k]+'</output><input type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+voice681Prefs[k]+'" oninput="setVoice681(\''+k+'\',+this.value);document.getElementById(\'out681'+k+'\').textContent=this.value"></label>').join('')+'<label><input type="checkbox" id="math681">數學語音轉譯</label><label><input type="checkbox" id="highlight681">顯示目前朗讀句子</label><button onclick="voice681Prefs={...voice681Defaults};saveVoice681();settings681();settings681()">恢復預設</button>';document.body.append(p);for(let [id,k] of [['voice681select','voice'],['voice681style','style'],['math681','math'],['highlight681','highlight']]){let e=$(id);if(e.type==='checkbox'){e.checked=voice681Prefs[k];e.onchange=()=>setVoice681(k,e.checked)}else{e.value=voice681Prefs[k];e.onchange=()=>setVoice681(k,e.value)}}}
 const nav681base=kidNav;kidNav=function(){nav681base();$('nav').insertAdjacentHTML('beforeend',btn('⚙ 語音設定','settings681()','secondary'))};
-new MutationObserver(()=>{if(voice681Run)stop681()}).observe(app,{childList:true});window.addEventListener('pagehide',stop681);
+new MutationObserver(()=>{if(voice681Run)stop681();followGrade911()}).observe(app,{childList:true});window.addEventListener('pagehide',stop681);
 
 
 // v6.8.4: unit-specific teacher scripts, safe question reading and graph narration.
@@ -1585,10 +1829,10 @@ const contentBase682=content681;content681=function(){if($('feedback66')&&lesson
 listen66=function(){startVoice681(lessonSpeech682())};listen67=function(){startVoice681(questionSpeech682(run67))};speak64=function(t){startVoice681(t)};
 const speakBase682=speak5;speak5=function(t){if($('feedback65')&&run65)startVoice681(questionSpeech682(run65));else if(app.querySelector('.guided5')&&guide5)startVoice681(content681());else speakBase682(t)};
 function voiceLibrary682(){stop681();app.innerHTML='<section><h2>數學語音教室</h2><p>選擇想聽的數學觀念。這裡是教學模式，不是獨立測驗。</p>'+languageUnits.map((r,i)=>+r[0]===+grade?btn(esc(r[1]),`voiceUnit682(${i})`,'choice'):'').join('')+btn('回AI教室','hub60()','secondary')+'</section>'}
-function voiceUnit682(i){let k=scripts682[i],r=languageUnits[i];app.innerHTML='<section><h2>'+esc(r[1])+'｜語音教學</h2>'+[['認識觀念',k.intro],['生活例子',k.life],['觀察方法',k.observe],['數量關係',k.relation],['數學表示',k.formula],['常見錯誤',k.mistake],['想一想',k.question]].map(([label,text])=>'<div class="summary64"><h3>'+label+'</h3><p>'+esc(text)+'</p>'+btn('🔊 聽這段','startVoice681('+JSON.stringify(text)+')','secondary')+'</div>').join('')+btn('看圖並聽解說',`voiceGraph682(${i})`)+btn('六步看懂數學',`start66(${i})`)+btn('回語音教室','voiceLibrary682()','secondary')+'</section>'}
+function voiceUnit682(i){let k=scripts682[i],r=languageUnits[i];app.innerHTML='<section data-speech-grade="'+languageUnits[i][0]+'"><h2>'+esc(r[1])+'｜語音教學</h2>'+[['認識觀念',k.intro],['生活例子',k.life],['觀察方法',k.observe],['數量關係',k.relation],['數學表示',k.formula],['常見錯誤',k.mistake],['想一想',k.question]].map(([label,text])=>'<div class="summary64"><h3>'+label+'</h3><p>'+esc(text)+'</p>'+btn('🔊 聽這段','startVoice681('+JSON.stringify(text)+')','secondary')+'</div>').join('')+btn('看圖並聽解說',`voiceGraph682(${i})`)+btn('六步看懂數學',`start66(${i})`)+btn('回語音教室','voiceLibrary682()','secondary')+'</section>'}
 const hubBase682=hub60;hub60=function(){hubBase682();app.querySelector('section')?.insertAdjacentHTML('beforeend',btn('🔊 數學語音教室（72單元）','voiceLibrary682()','secondary'))};aiCourses=hub60;
 
-function voiceGraph682(i){let q=structured675(i)[0],g=diagram677(q),text=graphSpeech682(q,false);app.innerHTML='<section><h2>'+esc(languageUnits[i][1])+'｜圖形觀察</h2><p>'+esc(q.q)+'</p>'+g+'<p>'+esc(text)+'</p>'+btn('🔊 聽圖形解說','startVoice681('+JSON.stringify(text)+')')+btn('換一張圖',`voiceGraph682(${i})`,'secondary')+btn('回語音教學',`voiceUnit682(${i})`,'secondary')+'</section>'}
+function voiceGraph682(i){let q=structured675(i)[0],g=diagram677(q),text=graphSpeech682(q,false);app.innerHTML='<section data-speech-grade="'+languageUnits[i][0]+'"><h2>'+esc(languageUnits[i][1])+'｜圖形觀察</h2><p>'+esc(q.q)+'</p>'+g+'<p>'+esc(text)+'</p>'+btn('🔊 聽圖形解說','startVoice681('+JSON.stringify(text)+')')+btn('換一張圖',`voiceGraph682(${i})`,'secondary')+btn('回語音教學',`voiceUnit682(${i})`,'secondary')+'</section>'}
 
 // v6.8.4: optional user-supplied recordings and HTTPS speech proxy; no embedded credentials.
 let media683=null, abort683=null, url683=null, token683=0;
@@ -1598,12 +1842,12 @@ function db683(){return new Promise((resolve,reject)=>{let r=indexedDB.open('mat
 async function store683(key,blob){let db=await db683();return new Promise((resolve,reject)=>{let tx=db.transaction('audio',blob===undefined?'readonly':'readwrite'),s=tx.objectStore('audio'),r=blob===undefined?s.get(key):blob===null?s.delete(key):s.put(blob,key);tx.oncomplete=()=>{db.close();resolve(r.result)};tx.onerror=()=>{db.close();reject(tx.error)};tx.onabort=tx.onerror})}
 function clearMedia683(){token683++;abort683?.abort();abort683=null;if(media683){media683.onended=null;media683.onerror=null;media683.pause();media683.removeAttribute('src');media683=null}if(url683){URL.revokeObjectURL(url683);url683=null}}
 function endpoint683(){let u=new URL(prefs683.endpoint);if(u.protocol!=='https:'||u.username||u.password)throw Error('請設定 HTTPS 語音代理網址');return u.href}
-async function fetch683(text,signal){let res=await fetch(endpoint683(),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,language:'zh-TW',style:voice681Prefs.style}),signal,credentials:'omit',redirect:'error'});if(!res.ok)throw Error('HTTP '+res.status);let blob=await res.blob();if(!/^audio\//i.test(blob.type)||!blob.size||blob.size>20000000)throw Error('音檔格式或大小不符');return blob}
+async function fetch683(text,signal,style=voice681Prefs.style){let res=await fetch(endpoint683(),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text,language:'zh-TW',style}),signal,credentials:'omit',redirect:'error'});if(!res.ok)throw Error('HTTP '+res.status);let blob=await res.blob();if(!/^audio\//i.test(blob.type)||!blob.size||blob.size>20000000)throw Error('音檔格式或大小不符');return blob}
 function catalog683(){return scripts682.flatMap((k,i)=>Object.entries(k).map(([stage,text])=>({unit:i,stage,text,parts:parts683(text)})))}
 function export683(){let blob=new Blob([JSON.stringify(catalog683(),null,2)],{type:'application/json'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='math-voice-scripts.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
 function library683(){stop681();app.innerHTML='<section><h2>高品質語音音檔庫</h2><p>本版未附真人或雲端生成音檔。可匯入自己製作或合法取得的錄音，每句與朗讀稿精確配對，存在本瀏覽器。匯入後可離線使用。</p><label>單元<select id="unit683">'+languageUnits.map((r,i)=>'<option value="'+i+'">'+esc(r[1])+'</option>').join('')+'</select></label><label>教學段落<select id="stage683">'+Object.keys(scripts682[0]).map((k,i)=>'<option value="'+k+'">'+['認識觀念','生活例子','觀察方法','數量關係','數學表示','常見錯誤','想一想'][i]+'</option>').join('')+'</select></label><div id="rows683"></div>'+btn('匯出504段朗讀稿 JSON','export683()','secondary')+btn('返回AI教室','hub60()','secondary')+'</section>';$('unit683').onchange=rows683;$('stage683').onchange=rows683;rows683()}
 async function rows683(){let host=$('rows683');if(!host)return;let parts=parts683(scripts682[+$('unit683').value][$('stage683').value]);host.replaceChildren();for(let text of parts){let row=document.createElement('div');row.className='summary64';let p=document.createElement('p');p.textContent=text;let status=document.createElement('small');status.textContent='檢查音檔中';let input=document.createElement('input');input.type='file';input.accept='audio/mpeg,audio/mp4,audio/wav,audio/ogg,audio/webm,.mp3';let play=document.createElement('button');play.textContent='試聽／停止';play.onclick=()=>startVoice681(text);let del=document.createElement('button');del.textContent='移除此句音檔';del.onclick=async()=>{try{await store683(text,null);status.textContent='未匯入'}catch(e){status.textContent='移除失敗'}};input.onchange=async()=>{let f=input.files[0];if(!f)return;if(f.size>20000000||!f.size){status.textContent='音檔須小於20MB';return}try{await store683(text,f);status.textContent='已匯入：'+f.name}catch(e){status.textContent='儲存失敗，請檢查瀏覽器空間'}};row.append(p,status,input,play,del);host.append(row);try{status.textContent=await store683(text)?'已匯入':'未匯入'}catch(e){status.textContent='本機音檔庫不可用'}}}
-const settingsBase683=settings681;settings681=function(){settingsBase683();let p=$('settings681');if(!p)return;let d=document.createElement('div');d.innerHTML='<h3>多引擎語音</h3><label>朗讀來源<select id="mode683"><option value="auto">智慧選擇：已匯入音檔優先</option><option value="local">本機即時語音</option><option value="mp3">預製音檔優先</option><option value="cloud">雲端代理（選用）</option></select></label><label>HTTPS 語音代理網址<input id="endpoint683" type="url" placeholder="https://…"></label><p>雲端模式會將朗讀文字送往您設定的服務；請勿傳送兒童個資。失敗時改用本機語音。不需在HTML填寫金鑰。</p><button id="test683">比較試聽／停止</button><button id="lib683">管理音檔庫</button>';p.append(d);setupVoice910(p);$('mode683').value=prefs683.mode;$('endpoint683').value=prefs683.endpoint;$('mode683').onchange=e=>{stop681();prefs683.mode=e.target.value;save683()};$('endpoint683').onchange=e=>{prefs683.endpoint=e.target.value.trim();save683()};$('test683').onclick=()=>startVoice681('你好，我是你的數學小老師。請想一想，平均分配是什麼意思？');$('lib683').onclick=()=>{p.remove();library683()}};
+const settingsBase683=settings681;settings681=function(){settingsBase683();let p=$('settings681');if(!p)return;let d=document.createElement('div');d.innerHTML='<h3>多引擎語音</h3><label>朗讀來源<select id="mode683"><option value="auto">智慧選擇：已匯入音檔優先</option><option value="local">本機即時語音</option><option value="mp3">預製音檔優先</option><option value="cloud">雲端代理（選用）</option></select></label><label>HTTPS 語音代理網址<input id="endpoint683" type="url" placeholder="https://…"></label><p>雲端模式會將朗讀文字送往您設定的服務；請勿傳送兒童個資。失敗時改用本機語音。不需在HTML填寫金鑰。</p><button id="test683">比較試聽／停止</button><button id="lib683">管理音檔庫</button>';$('shared911').append(d);setupVoice910(p);$('mode683').value=prefs683.mode;$('endpoint683').value=prefs683.endpoint;$('mode683').onchange=e=>{stop681();prefs683.mode=e.target.value;save683()};$('endpoint683').onchange=e=>{prefs683.endpoint=e.target.value.trim();save683()};$('test683').onclick=()=>startVoice681('你好，我是你的數學小老師。請想一想，平均分配是什麼意思？');$('lib683').onclick=()=>{p.remove();library683()}};
 const hub683=hub60;hub60=function(){hub683();app.querySelector('section')?.insertAdjacentHTML('beforeend','<details><summary>語音音檔與進階設定</summary>'+btn('高品質語音音檔庫','library683()','secondary')+'</details>')};aiCourses=hub60;
 
 // v6.8.4: stable sentence IDs, batch production and portable recording backup.
@@ -1639,7 +1883,7 @@ const lib685=library683;library683=function(){lib685();app.querySelector('sectio
 // Shared speech-only sanitation; display text remains unchanged.
 function clean686(t){return String(t??'').replace(/[0-9#*][\uFE0F\uFE0E]?\u20E3/g,m=>m.replace(/[\uFE0F\uFE0E\u20E3]/g,'')).replace(/[\p{Extended_Pictographic}\p{Regional_Indicator}\p{Emoji_Modifier}\uFE0E\uFE0F\u200D\u20E3\u{E0020}-\u{E007F}]/gu,'').replace(/[✓✔✗✘☑☐☒★☆●○■□◆◇▶▷►▸▾▼▲]/gu,'').replace(/^\s*#{1,6}\s*/gm,'').replace(/\*\*|__|`/g,'').replace(/→/g,'，接著，').replace(/[ \t]+/g,' ').trim()}
 const content686base=content681;content681=function(){return clean686(content686base())};
-const fetch686base=fetch683;fetch683=function(t,signal){return fetch686base(clean686(t),signal)};
+const fetch686base=fetch683;fetch683=function(t,signal,style){return fetch686base(clean686(t),signal,style)};
 // No fallback to legacy uncleaned recording keys: old recordings may contain spoken icons.
 const cases686=[['📷 這題我不會','這題我不會'],['🤖 學會問AI老師','學會問AI老師'],['🗣️ 看懂數學的話','看懂數學的話'],['📚 我想學數學','我想學數學'],['🎮 我想練習','我想練習'],['🤔 找出我不懂的地方','找出我不懂的地方'],['🎨 動手玩數學','動手玩數學'],['🔊 聽一聽','聽一聽'],['⭐ 我的進步','我的進步'],['👨‍👩‍👧‍👦 家長與老師','家長與老師'],['🇹🇼 台灣華語','台灣華語'],['1️⃣ 2 + 3 = 5','1 2 + 3 = 5'],['## 📷 這題我不會','這題我不會'],['3/4 × 2 = 1.5','3/4 × 2 = 1.5'],['25% ≤ 50%','25% ≤ 50%'],['30°、12 cm²','30°、12 cm²']];
 function audit686(){let rows=catalog684();return {cases:cases686.map(([input,expected])=>({input,expected,actual:clean686(input),ok:clean686(input)===expected})),total:rows.length,dirty:rows.filter(r=>clean686(r.text)!==r.text),empty:rows.filter(r=>!r.text.trim())}}
@@ -2875,17 +3119,24 @@ function zy961read(s){let out=[];for(let i=0;i<s.length;){let k=zy961keys.find(k
 function zy961node(c,p){let u=document.createElement('span');u.className='zy961unit';let h=document.createElement('span');h.className='zy961han';h.textContent=c;let ph=document.createElement('span');ph.className='zy961phon';ph.setAttribute('aria-hidden','true');let tone=p.match(/[ˊˇˋ˙]/)?.[0];for(let z of p.replace(/[ˊˇˋ˙]/g,'')){let i=document.createElement('i');i.dataset.zy=z;ph.append(i)}if(tone){let i=document.createElement('i');i.className=tone==='˙'?'light':'tone';i.dataset.zy=tone;ph.append(i)}u.append(h,ph);return u}
 function zy961apply(){zy961pending=false;if(zy961busy)return;zy961busy=true;try{let active=([1,2].includes(Number(grade))||!!app.querySelector('.list996,#lab991:is([data-grade="1"],[data-grade="2"])'))&&zy961pref.enabled;app.classList.toggle('zy961active',active);app.style.setProperty('--zy961size',zy961pref.size+'px');if(!active){app.querySelectorAll('.zy961unit').forEach(u=>u.replaceWith(document.createTextNode(u.querySelector('.zy961han')?.textContent||'')));return}let walker=document.createTreeWalker(app,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode()){let n=walker.currentNode;if(/[\u3400-\u9fff]/.test(n.data)&&!n.parentElement.closest('.zy961unit,svg,script,style,textarea,input,select,option,pre,code,[contenteditable],#zy961settings'))nodes.push(n)}for(let n of nodes){let readings=zy961read(n.data);if(!readings.some(([c,p])=>p))continue;let f=document.createDocumentFragment();for(let [c,p] of readings)f.append(p?zy961node(c,p):document.createTextNode(c));n.replaceWith(f)}}finally{zy961observer.takeRecords();zy961busy=false}}
 function zy961schedule(){if(!zy961pending){zy961pending=true;requestAnimationFrame(zy961apply)}}
-function zy961settings(){let e=document.createElement('div');e.id='zy961settings';e.innerHTML='<label><input type="checkbox" id="zy961on"> 一二年級注音</label><label>字級 <input type="range" min="22" max="40" step="2" id="zy961size"></label><label>朗讀速度 <select id="zy961rate"><option value="0.6">慢速</option><option value="0.8">兒童</option><option value="1">正常</option></select></label>';app.before(e);e.querySelector('#zy961on').checked=zy961pref.enabled;e.querySelector('#zy961size').value=zy961pref.size;e.querySelector('#zy961rate').value=zy961pref.rate;e.onchange=evt=>{if(evt.target.id==='zy961rate'){stop681();setVoice681('rate',0);if($('settings681'))queueMicrotask(()=>{if($('settings681')){settings681();settings681()}})}zy961pref={enabled:e.querySelector('#zy961on').checked,size:+e.querySelector('#zy961size').value,rate:+e.querySelector('#zy961rate').value};core64.write('math-zy961',zy961pref);zy961schedule()}}
+function zy961settings(){let e=document.createElement('div');e.id='zy961settings';e.innerHTML='<label><input type="checkbox" id="zy961on"> 一二年級注音</label><label>字級 <input type="range" min="22" max="40" step="2" id="zy961size"></label><label>朗讀速度 <select id="zy961rate"><option value="0.6">慢速</option><option value="0.8">兒童</option><option value="1">正常</option></select></label>';app.before(e);e.querySelector('#zy961on').checked=zy961pref.enabled;e.querySelector('#zy961size').value=zy961pref.size;e.querySelector('#zy961rate').value=zy961pref.rate;e.onchange=evt=>{
+ if(evt.target.id==='zy961rate'){
+   stop681();write911(lessonGrade911(),{rate:+evt.target.value});return
+ }
+ zy961pref={...zy961pref,enabled:$('zy961on').checked,size:+$('zy961size').value};
+ core64.write('math-zy961',zy961pref);zy961schedule()
+ };syncQuick911()
+}
 zy961settings();const zy961observer=new MutationObserver(zy961schedule);zy961observer.observe(app,{childList:true,subtree:true,characterData:true});document.addEventListener('click',zy961schedule);zy961schedule();
 
 
 const gradeRow9613=document.createElement('div');gradeRow9613.id='gradeRow9613';backButton343.before(gradeRow9613);gradeRow9613.append(backButton343);
 const gradeSelect9613=document.createElement('select');gradeSelect9613.id='gradeSelect9613';gradeSelect9613.setAttribute('aria-label','選擇年級');for(let n=1;n<=6;n++){let o=document.createElement('option');o.value=n;o.textContent=['一','二','三','四','五','六'][n-1]+'年級';gradeSelect9613.append(o)}gradeRow9613.append(gradeSelect9613);
-function sync9613(){gradeSelect9613.value=String(grade)}
+function sync9613(){gradeSelect9613.value=String(grade);followGrade911()}
 const set9613=setGradeKid;setGradeKid=function(g){set9613(Number(g));sync9613();zy961apply()};gradeSelect9613.addEventListener('change',()=>setGradeKid(gradeSelect9613.value));
 const restore9613=backRestore343;backRestore343=function(s){restore9613(s);sync9613();zy961apply()};
 sync9613();zy961apply();
-// v9.10.0: state-based student learning route; legacy tools remain accessible.
+// v9.10.1: state-based student learning route; legacy tools remain accessible.
 const legacy970=hub60, home970base=kidHome, key970='math-session970';
 const strategies980=['請畫圖給我看','請說簡單一點','為什麼這樣算','一次問我一題'];
 // One per-grade activity and one reversible previous activity. No image bytes or file names in storage.
