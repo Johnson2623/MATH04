@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.22.0</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.23.0</title>
 <style>.aiActions9618{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:8px 0}.aiActions9618>button{margin:0;min-width:0;flex:1 1 auto}.aiActions9618>a{min-width:0;flex:1 1 auto;text-align:center;overflow-wrap:anywhere;line-height:1.4}@media(max-width:600px){.aiActions9618{gap:5px}.aiActions9618>button,.aiActions9618>a{font-size:14px;padding:8px 4px}}</style><style>*{box-sizing:border-box}body{margin:0;background:#f0f5fa;color:#18334a;font:18px/1.65 system-ui,sans-serif}header{background:#164e63;color:white;padding:20px}header h1{margin:0;font-size:26px}main{max-width:1100px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}button,select,input,textarea{font:inherit;border-radius:10px;padding:10px;border:1px solid #a7c0cc}button{background:#087e8b;color:white;border:0;cursor:pointer}button.secondary{background:#e1edf4;color:#173b52}button:focus-visible{outline:3px solid orange}button:disabled{opacity:.5}section,.panel{background:white;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px #1232}h2,h3{line-height:1.3}label{display:block;margin:12px 0 4px;font-weight:bold}textarea,input,select{width:100%;background:white;color:#18334a}textarea{min-height:90px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.grid button{min-height:65px}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.note{color:#496579;font-size:15px}.visual{padding:15px;background:#eef8fc;border-radius:12px;overflow:auto}.dots{display:flex;flex-wrap:wrap;gap:6px}.dot{display:inline-block;width:25px;height:25px;background:#38a3a5;border-radius:50%}.bar{height:28px;background:#60a5fa;border-radius:5px;margin:8px 0;color:#102a43;text-align:center}.bad{color:#a33}.good{color:#08745c}progress{width:100%}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;font:inherit} @media(max-width:600px){main{padding:10px}section{padding:14px}header h1{font-size:21px}body{font-size:17px}}body[data-grade=low],body[data-grade=mid]{font-size:inherit}.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#e1edf4;color:#173b52;min-height:54px}.kidgrid button{min-height:100px;font-size:1.2em}button{min-height:48px}section button{margin:4px}body[data-grade=low] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){main{padding:8px}section{padding:14px}.kidgrid button{min-height:90px}} input[type=checkbox],input[type=radio]{width:auto;min-width:20px;min-height:20px;vertical-align:middle;margin-right:8px}button{touch-action:manipulation;overflow-wrap:anywhere}textarea{font-size:inherit} .kidgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kidgrid small{display:block;font-size:.68em;font-weight:normal;margin-top:5px}.step64{color:#164e63;font-weight:bold}.summary64{background:#eef8fc;padding:12px;border-radius:12px}details summary{cursor:pointer;padding:10px 0}body[data-grade=low] .choice{font-size:1.05em} @media(max-width:480px){.kidgrid button{font-size:1em;padding:8px}nav button{font-size:.8em}section{overflow-wrap:anywhere}} .study680{border:1px solid #b5cbd6;border-radius:12px;padding:12px;margin:12px 0}.study680 button{display:block;width:calc(100% - 8px);text-align:left}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #087e8b;outline-offset:2px}
 .voice681,.voice681settings{position:fixed;bottom:12px;right:12px;z-index:9999;background:#fff;color:#163747;border:2px solid #16818a;border-radius:14px;padding:12px;max-width:min(420px,94vw);box-shadow:0 4px 20px #0003}.voice681settings{bottom:120px;max-height:70vh;overflow:auto}.voice681settings label{display:block;margin:8px 0}.voice681settings input[type=checkbox]{width:auto}.voice681 button,.voice681settings button{margin:3px}.voice681 p{margin:6px 0}
 .flow86 .card{border:1px solid #b9d5dd;border-radius:12px;padding:14px;margin:12px 0}.flow86 button{margin:4px;min-height:44px}.flow86 h3{margin:0 0 8px}@media(max-width:600px){.flow86 button{width:100%;margin:4px 0}}
@@ -880,9 +880,78 @@ body:has(#walk912) #mast917{display:block}
 .dlg912 .zoom922.enlarged{border:2px solid #c1d8d9;padding:18px}
 .dlg912 #undoStep922:disabled{opacity:.55}
 
-</style></head><body><header id="mast917"><div class="shell917"><h1><svg xmlns="http://www.w3.org/2000/svg" width="100" height="85" viewBox="0 0 100 85" fill="none" stroke="#183956" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 30Q50 20 55 15" stroke-width="4"/><path d="M50 22Q31 26 30 8Q47 7 50 22Z" fill="#7bd473"/><path d="M51 19Q52 2 71 3Q70 22 51 19Z" fill="#a4e364"/><rect x="7" y="40" width="86" height="26" rx="9" fill="#20b8ac"/><rect x="13" y="24" width="74" height="55" rx="23" fill="#d3eaf4"/><path d="M15 47Q15 25 38 25H62Q85 25 85 47V52Q85 72 63 72H37Q15 72 15 52Z" stroke="none" fill="#fff"/><rect x="22" y="34" width="56" height="34" rx="15" fill="#1c415a"/><path d="M28 46Q30 40 37 40" stroke="#41607b" stroke-width="2.6"/><path d="M33 52Q36 44 40 52M60 52Q64 44 67 52M46 55Q50 61 54 55" stroke="#93ffee" stroke-width="2.7"/><path d="M30 57H35M65 57H70" stroke="#ff9e91" stroke-width="3"/></svg><span>AI 數學小老師</span></h1></div></header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details><footer class="end917">AI 數學小老師　v9.22.0</footer></main><script>
+#lab991 #use923[hidden],#lab991 #tip923[hidden],#lab991.using923 .spread991,#lab991.using923 .practice997{display:none!important}
+#lab991 .switch923{display:flex;gap:5px;align-items:stretch;margin:8px 0 14px;padding:5px;background:#e7f1f3;border-radius:17px}
+#lab991 .switch923 button{margin:0;flex:1;min-width:0;background:none;color:#184c60;border:0;padding:7px 3px;font-size:clamp(16px,2.8vw,20px);min-height:48px}
+#lab991 .switch923 [aria-pressed=true]{background:#006f68;color:white;box-shadow:0 3px 6px #0a544322}
+#lab991.using923 .switch923 button:last-child{display:none}
+#lab991 .switch923 #application923:not([aria-pressed=true]){background:#fff0c2;color:#754500}
+#lab991 .pair923{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(305px,1fr);gap:16px;align-items:start}
+#lab991 .paper923,#lab991 .respond923{padding:clamp(12px,2vw,22px);border:1.5px solid #bededb;border-radius:20px;min-width:0}
+#lab991 .paper923{background:linear-gradient(145deg,#e5f8f3,#f1f6fc)}
+#lab991 .head923,#lab991 .assist923,#lab991 .useTabs923{display:flex;align-items:center;justify-content:space-between;gap:7px;flex-wrap:wrap}
+#lab991 .head923 b{font-size:20px;color:#01655e}
+#lab991 .head923 button,#lab991 .assist923 button{background:white;border:1px solid #9dc4c3;padding:7px 12px;font-size:17px}
+#lab991 .useTabs923{justify-content:flex-start;margin-bottom:10px}
+#lab991 .useTabs923 button{background:#fff;border:1px solid #84b7b4;color:#14585b;padding:7px 12px;flex:auto;font-size:17px}
+#lab991 .useTabs923 [aria-pressed=true]{background:#006f68;color:white}
+#lab991 #story923{margin:10px 0;font-size:clamp(20px,2.3vw,25px);line-height:1.52}
+#lab991 #pic923{background:#fff;border-radius:16px;padding:8px 0;margin:12px 0;overflow:hidden}
+#lab991 #pic923 svg,dialog.zoom923 svg{display:block;margin:0 auto;background:none;padding:0;border:0;box-shadow:none;height:auto;max-width:none;width:100%;font-family:system-ui,sans-serif}
+#lab991 .assist923 button{flex:1}
+#lab991 .assist923 button:last-child{background:#ffedbc;color:#784007;border-color:#e7c170}
+#lab991 #tip923,#lab991 #response923:not(:empty){padding:10px 13px;border-radius:13px;line-height:1.55;background:#fff3d8;color:#783e0d;font-size:18px;margin:9px 0}
+#lab991 #response923.right923:not(:empty){background:#d7f5ec;color:#005b52}
+#lab991 #choices923{display:grid;gap:8px;margin:11px 0}
+#lab991 #choices923 button{display:flex;align-items:center;justify-content:flex-start;gap:12px;background:#fff;color:#193e56;border:1.5px solid #a6c5d2;text-align:left;font-size:20px;padding:8px 12px}
+#lab991 #choices923 button b{display:grid;place-items:center;min-width:34px;height:34px;border-radius:12px;color:#17536a;background:#eaf3fa}
+#lab991 #choices923 .correct923{opacity:1;background:#dbf7ef;border-color:#028076}
+#lab991 #choices923 .miss923{background:#fff3df;border-color:#b36725}
+#lab991 .askUse923{margin-top:14px;padding-top:14px;border-top:1px solid #bcdad6}
+#lab991 .askUse923 label{font-weight:bold;font-size:18px}
+#lab991 .askUse923 textarea{display:block;background:white;font:17px/1.45 system-ui,sans-serif;width:100%;box-sizing:border-box;border:1px solid #7fa9b5;border-radius:13px;padding:10px;margin:8px 0}
+#lab991 .askUse923 button{width:100%}
+#lab991 .askUse923 small{display:block;margin-top:6px}
+dialog.zoom923{border:0;border-radius:18px;padding:14px;width:min(92vw,950px);max-height:94dvh;color:#193e56;font-size:19px;box-sizing:border-box}
+dialog.zoom923::backdrop{background:#102f46aa}
+dialog.zoom923>div:first-child{display:flex;justify-content:space-between;gap:10px;align-items:center}
+dialog.zoom923 button{background:#00776d;padding:9px 16px;color:white;border:0;border-radius:12px;min-height:46px;font-size:18px}
+dialog.zoom923 .wide923{overflow:auto;max-height:70dvh}
+dialog.zoom923 svg{min-width:580px;pointer-events:none}
+dialog.zoom923 p{font-size:16px;margin:6px 0}
+@media(max-width:850px){#lab991 .pair923{grid-template-columns:minmax(0,1fr);gap:10px}#lab991 #choices923{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#lab991 #choices923 button{flex-direction:column;padding:8px 2px;gap:5px;text-align:center;font-size:17px}#lab991 .assist923 button{padding:6px}#lab991 #choices923 button span{overflow-wrap:anywhere;max-width:100%}}
+@media(prefers-reduced-motion:no-preference){#pic923 svg{animation:enter923 .34s ease-out}#tip923{animation:enter923 .25s ease-out}@keyframes enter923{from{opacity:.2;transform:translateY(6px)}to{opacity:1;transform:none}}}
+#lab991 .switch923 button:last-child{display:block!important}
+#lab991 #zoomConcept923{display:block;width:100%;font-size:16px;order:6;background:#ecf4f6;color:#185560;border-radius:12px;margin:8px 0 0}
+#comparePics923{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#comparePics923 svg{display:block;background:none;width:100%;height:auto;max-height:none;padding:0;border:none;box-shadow:none;margin:4px auto;pointer-events:none}
+.frame923{background:#eef8f7;border:1px solid #b6dcd7;border-radius:17px;padding:9px;min-width:0}
+.frame923+.frame923{background:#fff6e2;border-color:#edcf95}
+#lab991 .cmpHead923{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;font-weight:700;font-size:18px}
+#lab991 .cmpHead923 button{background:white;color:#19455e;border:1px solid #97bdc6;padding:6px 12px;font-size:17px;flex-shrink:0}
+#lab991 .result923{text-align:center;font-weight:700;font-size:19px;color:#134f5c}
+#lab991 .adjust923{display:flex;align-items:center;justify-content:center;gap:14px;margin:11px 0;font-size:18px;font-weight:bold}
+#lab991 .adjust923 button{width:55px;font-size:23px}
+#lab991 .cue923{background:#edf5fa;border-radius:14px;padding:12px 16px;font-size:18px}
+#lab991 .cue923 summary{cursor:pointer;font-weight:700;color:#06665b;padding:6px 0}
+#lab991 .cue923 p{margin:8px 0}
+#lab991 .askCmp923{margin:10px 8px 10px 0}
+@media(max-width:740px){#comparePics923{grid-template-columns:minmax(0,1fr)}#lab991 .cmpHead923{margin-bottom:3px}#lab991 .result923{font-size:17px}#lab991 .adjust923{position:sticky;bottom:0;background:#fffffff5;padding:8px 0;border-top:1px solid #cce4dd;z-index:2}}
+
+:is(.frame923,dialog.zoom923) .arm991,:is(.frame923,dialog.zoom923) .hand991{transform-origin:200px 169px;transform:rotate(var(--turn));animation:none}
+:is(.frame923,dialog.zoom923) .rotate992{transform-origin:200px 121px;transform:rotate(90deg);animation:none}
+:is(.frame923,dialog.zoom923) .fold992{transform-origin:200px 0;transform:scaleX(-1);animation:none}
+:is(.frame923,dialog.zoom923) .ray992{transform-origin:200px 190px;transform:rotate(var(--turn));animation:none}
+:is(.frame923,dialog.zoom923) .turn993{transform:rotate(180deg);animation:none}
+:is(.frame923,dialog.zoom923) .fold993{transform-origin:200px 0;transform:scaleX(-1);animation:none}
+:is(.frame923,dialog.zoom923) .diag994{transform-origin:var(--u) var(--v);transform:rotate(var(--a)) scaleY(-1) rotate(calc(-1 * var(--a)));animation:none}
+:is(.frame923,dialog.zoom923) .clock996{transform-origin:var(--cx) var(--cy);transform:rotate(var(--to));animation:none}
+:is(.frame923,dialog.zoom923) .beam996{transform-origin:200px 120px;transform:rotate(var(--tilt));animation:none}
+:is(.frame923,dialog.zoom923) .hand991{transform-origin:121px 116px}
+@media(max-width:850px){#lab991:is([data-grade="3"],[data-grade="4"]) #meaning994{background:#eaf7f3;padding:8px 12px 4px;font-size:17px}}
+</style></head><body><header id="mast917"><div class="shell917"><h1><svg xmlns="http://www.w3.org/2000/svg" width="100" height="85" viewBox="0 0 100 85" fill="none" stroke="#183956" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 30Q50 20 55 15" stroke-width="4"/><path d="M50 22Q31 26 30 8Q47 7 50 22Z" fill="#7bd473"/><path d="M51 19Q52 2 71 3Q70 22 51 19Z" fill="#a4e364"/><rect x="7" y="40" width="86" height="26" rx="9" fill="#20b8ac"/><rect x="13" y="24" width="74" height="55" rx="23" fill="#d3eaf4"/><path d="M15 47Q15 25 38 25H62Q85 25 85 47V52Q85 72 63 72H37Q15 72 15 52Z" stroke="none" fill="#fff"/><rect x="22" y="34" width="56" height="34" rx="15" fill="#1c415a"/><path d="M28 46Q30 40 37 40" stroke="#41607b" stroke-width="2.6"/><path d="M33 52Q36 44 40 52M60 52Q64 44 67 52M46 55Q50 61 54 55" stroke="#93ffee" stroke-width="2.7"/><path d="M30 57H35M65 57H70" stroke="#ff9e91" stroke-width="3"/></svg><span>AI 數學小老師</span></h1></div></header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details><footer class="end917">AI 數學小老師　v9.23.0</footer></main><script>
 'use strict';
-// v9.22.0 • All learning records share one storage policy. Voice files/preferences stay separate.
+// v9.23.0 • All learning records share one storage policy. Voice files/preferences stay separate.
 const schoolStore = (() => {
   const modeKey = 'math-v980-device', memory = new Map();
   let personal = false, failed = false;
@@ -3699,7 +3768,7 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('click',e=>{
  if(!read917.hidden&&!e.target.closest('#mast917,#settings681'))toggleRead917($('nav').querySelector('.prefs917'),false)
 });
-// v9.22.0: state-based student learning route; legacy tools remain accessible.
+// v9.23.0: state-based student learning route; legacy tools remain accessible.
 const legacy970=hub60, home970base=kidHome, key970='math-session970';
 const strategies980=['請畫圖給我看','請說簡單一點','為什麼這樣算','一次問我一題'];
 // One per-grade activity and one reversible previous activity. No image bytes or file names in storage.
@@ -7002,12 +7071,479 @@ let timer=null,session=null;
 function setup(i,m=0,k=0){
  return {m,k,n:entry(i,m)[2],d:4,turned:false,answer:-1,reason:'',query:$('lsearch')?.value||''}
 }
+const uses923=[
+[["fruit 6 0", "野餐籃裡共有幾顆蘋果？", ["6顆", "5顆", "7顆"], "從左到右，每顆只數一次。", "最後數到 6，所以有 6 顆。"], ["spot 6 4", "從左邊出發，星星排第幾？", ["第4", "第3", "第6"], "先找箭頭，第一格也要數。", "從左數過三格，星星在第 4 格。"], ["spot 6 2 R", "從右邊出發，星星排第幾？", ["第5", "第2", "第4"], "改從箭頭那邊開始數。", "右邊有四格，再來才是星星。"]],
+[["pair 4 6", "每人拿一顆球，球夠嗎？", ["多2顆", "少2顆", "剛剛好"], "每個人配一顆球。", "4 人配走 4 顆，還有 2 顆。"], ["pair 4 4", "每人分一顆球，結果呢？", ["剛剛好", "多1顆", "少1顆"], "看看哪一排有多出來的。", "4 個人和 4 顆球剛好配成 4 對。"], ["spread 4", "哪一排的珠子比較多？", ["一樣多", "上面", "下面"], "每顆珠子找一個同伴。", "兩排都是 4 顆，拉開距離也一樣多。"]],
+[["place 42 1", "42 枝筆，十枝一束。有幾束整的？", ["4束", "2束", "6束"], "看十位上的數字。", "4 個十是 40 枝，另有 2 枝。"], ["place 30 0", "30 枝筆，十枝一束。散的有幾枝？", ["0枝", "3枝", "10枝"], "看個位有沒有剩下的筆。", "30 是 3 個十和 0 個一。"], ["grid 5 2 9", "集滿十格換一張貼紙，還要幾格？", ["1格", "2格", "9格"], "上下兩排各有 5 格。", "9 個一再加 1 個一，就成了 1 個十。"]],
+[["part 9 6", "9 顆糖分兩袋。一袋 6 顆，另一袋呢？", ["3顆", "6顆", "15顆"], "兩袋合起來要剛好是 9。", "6 ＋ 3 ＝ 9，所以另一袋是 3 顆。"], ["fruit 4 2", "兩種顏色的蘋果合起來有幾顆？", ["6顆", "2顆", "4顆"], "兩邊都要數。", "紅色 4 顆和綠色 2 顆，合起來 6 顆。"], ["part 7 2", "7 顆彈珠，露出 2 顆。藏了幾顆？", ["5顆", "9顆", "2顆"], "看圖裡有問號的那一段。", "7 − 2 ＝ 5，藏了 5 顆。"]],
+[["fruit 3 4", "紅、綠蘋果一共有幾顆？", ["7顆", "1顆", "4顆"], "從第一盤接著往下數。", "3 ＋ 4 ＝ 7 顆。"], ["fruit 2 3", "先買紅蘋果，又買綠蘋果。現在有幾顆？", ["5顆", "3顆", "1顆"], "「又買」會讓數量增加。", "原有 2 顆，再加 3 顆，共 5 顆。"], ["jump 0 10 4 8", "從 4 往右跳 4 步，到哪裡？", ["8", "7", "9"], "第一跳落在 5。", "依次是 5、6、7、8。起點不算一步。"]],
+[["take 7 2", "送出打叉的氣球，還剩幾顆？", ["5顆", "2顆", "9顆"], "只數沒有打叉的。", "7 − 2 ＝ 5，剩下 5 顆。"], ["bars 7 4", "兩條紙帶相差幾格？", ["3格", "4格", "11格"], "對齊左端，看長出來的那一段。", "7 − 4 ＝ 3 格。"], ["grid 4 2 6", "一盒放滿 8 顆，還缺幾顆？", ["2顆", "6顆", "8顆"], "數數還空著的格子。", "6 ＋ 2 ＝ 8，補上 2 顆剛好。"]],
+[["scale 4 4", "左右一樣重，兩邊的數量能放哪個符號？", ["＝", "＞", "＜"], "每顆球一樣重，看看橫桿。", "兩邊各 4 顆，4 ＝ 4。"], ["pairSum 2 4 5 1", "兩張卡中間可以放等號嗎？", ["可以", "左邊大", "右邊大"], "分別算出兩邊的總數。", "2 ＋ 4 和 5 ＋ 1 都是 6。"], ["part 6 2", "2 ＋ □ ＝ 6，方框要填什麼？", ["4", "6", "8"], "想想 2 還差多少才到 6。", "2 ＋ 4 ＝ 6，兩邊一樣大。"]],
+[["money 2 4", "這些硬幣一共幾元？", ["24元", "6元", "42元"], "先數十元，再數一元。", "20 ＋ 4 ＝ 24 元。"], ["money 1 2", "買 15 元的尺，還要付幾元？", ["3元", "2元", "5元"], "先看看已經付多少。", "已付 12 元，15 − 12 ＝ 3 元。"], ["part 10 6", "付 10 元買 6 元橡皮擦，找回多少？", ["4元", "6元", "16元"], "付的錢分成價錢和找回的錢。", "10 − 6 ＝ 4 元，6 ＋ 4 ＝ 10 元。"]],
+[["bars 4 6", "哪條積木比較短？", ["上面", "下面", "一樣長"], "找出共同的起點。", "上面 4 格，下面 6 格，4 格比較短。"], ["towers 5 3", "哪座塔比較高？", ["左邊", "右邊", "一樣高"], "先看兩座塔的底部。", "從同一條地線起，左邊多了 2 層。"], ["offset 5 5", "下面的紙帶往右移了，哪條長？", ["一樣長", "下面", "上面"], "從各自的左端數到右端。", "兩條都是 5 格。移動位置不會改變長度。"]],
+[["clock 8 0", "早餐時間是幾點？", ["8點整", "12點整", "8點半"], "長針指 12，再看短針。", "短針指 8，長針指 12，是 8 點整。"], ["clock 6 30", "晚餐時間是幾點？", ["6點半", "7點半", "6點整"], "短針剛走過哪個數字？", "長針指 6，短針走過 6 還沒到 7。"], ["dates 18", "今天 18 日，昨天是哪一天？", ["17日", "19日", "16日"], "沿日期往回走一格。", "18 的前一天是 17 日。"], ["dates 23", "今天 23 日，明天是哪一天？", ["24日", "22日", "25日"], "沿日期往後走一格。", "23 的下一天是 24 日。"]],
+[["shapes 3 0 4", "哪張卡上畫的是圓形？", ["乙", "甲", "丙"], "找沒有角、圓圓的圖。", "乙的邊界是一圈圓弧，沒有角。"], ["shapes 4 5 3", "哪個圖形剛好有三條直邊？", ["丙", "甲", "乙"], "沿著邊繞一圈。", "丙有 3 條直邊和 3 個角。"], ["shapes 4 8 3", "哪個有四個直角，四邊又一樣長？", ["甲", "乙", "丙"], "兩個條件都要符合。", "甲是正方形，乙的長邊和短邊不一樣長。"], ["shapes 3 8 5", "想做長方形書籤，選哪張？", ["乙", "甲", "丙"], "找有四個直角的紙片。", "乙的四個角都和書本的角一樣方正。"], ["shapes 0 6 5", "哪個是五邊形？", ["丙", "甲", "乙"], "從一個角出發，數一圈直邊。", "丙有 5 條直邊，乙有 6 條。"], ["shapes 7 0 4", "哪個表示可以滾動的立體球？", ["甲", "乙", "丙"], "留意球面上的光和影子。", "甲代表有厚度的球，乙是平面的圓。"], ["shapes 3 0 3", "按形狀分，哪兩張是一組？", ["甲和丙", "甲和乙", "乙和丙"], "不看顏色，只看外形。", "甲、丙都是三角形，乙是圓形。"]],
+[["place 524 2", "524 張票，百位的 5 表示多少張？", ["500", "50", "5"], "百位每一個單位是 100。", "5 個百就是 500 張票。"], ["place 306 1", "3 個百、0 個十、6 個一，合起來呢？", ["306", "36", "360"], "十位沒有積木也要留位子。", "300 ＋ 0 ＋ 6 ＝ 306，中間的 0 不能省。"], ["grid 10 10 90", "每排十格，再塗幾排就有一百格？", ["1排", "9排", "10排"], "看還有幾排空的。", "9 個十再加 1 個十，就是 1 個百。"]],
+[["pairSum 8 5 10 3", "18 ＋ 5，個位湊十後，還剩幾個一？", ["3個", "5個", "8個"], "把 8 和 5 合起來，圈出十個。", "13 個一換成 1 個十和 3 個一，總共 23。"], ["place 32 1", "32 − 6，拆開 1 個十後，個位有幾個一？", ["12個", "2個", "10個"], "原先已有 2 個一。", "10 ＋ 2 ＝ 12 個一，減掉 6 個一還剩 6 個一。"], ["place 53 1", "把一捆拆成十枝，還有幾捆沒拆？", ["4捆", "5捆", "3捆"], "十位少一，個位多十。", "53 變成 4 個十和 13 個一，總數不變。"]],
+[["part 12 5", "添了 5 張後有 12 張，原來有幾張？", ["7張", "17張", "5張"], "從現在的總數扣回添的部分。", "12 − 5 ＝ 7，檢查 7 ＋ 5 ＝ 12。"], ["bars 5 9", "從 5 格長到 9 格，增加幾格？", ["4格", "14格", "5格"], "看看後來多出的那一段。", "9 − 5 ＝ 4 格，5 ＋ 4 ＝ 9 格。"], ["take 9 2", "有 9 顆球，拿走 2 顆，剩下多少？", ["7顆", "11顆", "2顆"], "先把打叉的兩顆拿掉。", "9 − 2 ＝ 7，放回 2 顆又有 9 顆。"]],
+[["groups 3 4", "每盒 4 顆，3 盒共有幾顆？", ["12顆", "7顆", "9顆"], "有幾個 4？", "4 ＋ 4 ＋ 4 ＝ 4 × 3 ＝ 12 顆。"], ["grid 5 3 15", "每排 5 個座位，3 排共幾個？", ["15個", "8個", "10個"], "從上往下數橫排。", "每排一樣多，5 × 3 ＝ 15 個。"], ["groups 4 2", "每組 2 顆，這裡一共有幾組？", ["4組", "8組", "2組"], "一個框算一組。", "8 顆分成 4 組，每組 2 顆。"], ["bars 3 9", "下面的長度是上面的幾倍？", ["3倍", "6倍", "9倍"], "把上面的 3 格當一份。", "下面能排進 3 份，3 × 3 ＝ 9。"]],
+[["flow 9元 ＋4 −5", "先收 4 元，再花 5 元。最後有幾元？", ["8元", "13元", "18元"], "先算收到錢後有多少。", "9 ＋ 4 ＝ 13，再算 13 − 5 ＝ 8 元。"], ["flow 12元 −5 ＋2", "花掉 5 元又收到 2 元。最後有多少？", ["9元", "7元", "5元"], "按箭頭順序算。", "12 − 5 ＝ 7，再算 7 ＋ 2 ＝ 9 元。"], ["flow 6元 ＋7 −4", "花掉 4 元之前有幾元？", ["13元", "9元", "17元"], "只走到中間的停靠點。", "第一步 6 ＋ 7 ＝ 13 元，還沒花錢。"]],
+[["groups 2 4", "8 顆糖平分成 2 份，每份幾顆？", ["4顆", "2顆", "6顆"], "兩個框裡要一樣多。", "4 ＋ 4 ＝ 8，所以每份 4 顆。"], ["groups 3 2", "三人分 6 顆糖。哪個數是每人分到的顆數？", ["2", "3", "6"], "只數一個人的那一份。", "每框 2 顆，一共有 3 框。"], ["bars 5 3", "上排移幾顆給下排，兩人就一樣多？", ["1顆", "2顆", "3顆"], "移動一顆，一邊少一顆，另一邊多一顆。", "5 − 1 ＝ 4，3 ＋ 1 ＝ 4。"]],
+[["ruler 0 7", "緞帶從 0 到 7，有多長？", ["7公分", "8公分", "6公分"], "數刻度間的空格。", "每格 1 公分，有 7 格。"], ["grid 5 2 10", "每格代表 10 公分，全部接起來多長？", ["1公尺", "10公尺", "10公分"], "先把十段加起來。", "10 個 10 公分是 100 公分，也就是 1 公尺。"], ["ruler 3 9", "湯匙從 3 到 9，有多長？", ["6公分", "9公分", "7公分"], "看起點，數兩端之間的格子。", "9 − 3 ＝ 6 公分，9 是終點刻度。"]],
+[["bars 3 5", "每格表示一杯水。用同一個小杯倒滿兩個壺，哪個容量大？", ["下面", "上面", "一樣大"], "一格是一杯水。", "上壺裝 3 杯，下壺裝 5 杯，下壺裝得多。"], ["scale 4 2", "天平哪一盤比較重？", ["左盤", "右盤", "一樣重"], "看哪邊沉下去。", "左盤較低，表示左盤的重量比較大。"], ["scale 1 3 box", "空盒和小石子比，哪邊重？", ["石子", "空盒", "一樣重"], "別只看大小，找較低的盤。", "石子那盤低，體積小也可能比較重。"]],
+[["clock 4 20", "圖書館的鐘指幾點幾分？", ["4點20分", "4點4分", "5點20分"], "長針從 12 走一大格是 5 分鐘。", "長針走 4 大格是 20 分，短針剛過 4。"], ["flow 3:50 ＋10分 ＋15分", "3 點 50 分出門，25 分鐘後到達。幾點到？", ["4點15分", "4點25分", "4點5分"], "先走到下一個整點。", "10 分鐘到 4 點，再走 15 分鐘。"], ["week 8", "這張月曆上，10 日的下個星期同一天是幾日？", ["17日", "11日", "16日"], "找到 10 日，往下看一格。", "同一欄相隔 7 天，10 ＋ 7 ＝ 17 日。"]],
+[["shapes 5 6 4", "哪張圖卡有六條邊？", ["乙", "甲", "丙"], "從一個角開始沿邊走。", "甲有 5 邊，乙有 6 邊，丙有 4 邊。"], ["shapes 3 4 5", "哪張圖卡有四個角？", ["乙", "甲", "丙"], "每次轉彎的地方就是一個角。", "乙有四處轉彎，所以有四個角。"], ["shapes 3 4 8", "照邊數分，哪兩個放一起？", ["乙和丙", "甲和乙", "甲和丙"], "長度不同也能有相同的邊數。", "乙和丙都有四條邊。"], ["bars 5 3", "每格代表一票。上排比下排多幾票？", ["2票", "8票", "5票"], "先配對，再數多出的格子。", "5 − 3 ＝ 2 票。"]],
+[["place 6052 3", "6052 的 6 代表多少？", ["6000", "600", "60"], "位值由數字所在的位置決定。", "6 在千位，代表 6 個千。"], ["groups 2 5", "每顆代表一千，全部能換成幾個萬？", ["1個", "2個", "10個"], "每滿十個千，就進到萬位。", "5 千加 5 千是 10 千，也就是 1 萬。"]],
+[["groups 3 4 2", "14 顆，每袋裝 4 顆。餘下幾顆？", ["2顆", "3顆", "4顆"], "分裝是每份一樣多，看能裝滿幾袋。", "4 × 3 ＋ 2 ＝ 14，餘數要比 4 小。"], ["groups 4 3 2", "14 顆平分給 4 人，每人最多幾整顆？", ["3顆", "2顆", "4顆"], "平分時先決定份數，再看每份有多少。", "每人 3 顆，剩 2 顆不夠每人再多 1 顆。"]],
+[["grid 5 4 20", "20 個座位排成 4 排，怎麼檢查每排有 5 個？", ["5×4", "5＋4", "20×4"], "除法找每份，乘法把每份合回去。", "20 ÷ 4 ＝ 5，用 5 × 4 ＝ 20 驗算。"]],
+[["near 100 200 192", "192 元最接近哪個整百數？", ["200", "100", "300"], "估算時，找最接近又好算的數。", "到 200 只差 8，到 100 差 92。"]],
+[["frac 8 3", "巧克力平分成八份，塗色占整條多少？", ["3/8", "8/3", "3/5"], "分母看全部等份，分子看取了幾份。", "全部 8 等份，塗了其中 3 份。"]],
+[["frac 10 7", "紙帶長 1 公尺。塗色部分長幾公尺？", ["0.7", "0.07", "7"], "小數點右邊第一位是十分位。", "一格 0.1 公尺，七格就是 0.7 公尺。"]],
+[["groups 3 2", "每包米 500 公克，每袋裝兩包。三袋共幾公斤？", ["3公斤", "6公斤", "30公斤"], "重量滿 1000 公克換成 1 公斤。", "每袋 500 × 2 ＝ 1000 公克，三袋共 3 公斤。"], ["jug 750", "果汁加到 1 公升，還需多少毫升？", ["250", "750", "25"], "容量滿 1000 毫升就是 1 公升。", "水面在 750 毫升，1000 − 750 ＝ 250。"]],
+[["mm 14", "這段線長幾毫米？", ["14", "10", "4"], "尺上 1 公分可分成 10 個小格，每小格 1 毫米。", "1 公分又 4 毫米，合起來 14 毫米。"], ["flow 0秒 ＋60秒 ＋20秒", "跑步用了 80 秒，是多久？", ["1分20秒", "1分18秒", "2分"], "秒是時間單位。每滿 60 秒換 1 分鐘。", "80 秒分成 60 秒和 20 秒。"]],
+[["angle 90", "把紙角貼上去剛好重合。兩條邊形成什麼角？", ["直角", "銳角", "鈍角"], "直角是轉四分之一圈的大小。", "方角記號代表 90°，邊長不影響角度。"]],
+[["garden 5 2 edge", "每格邊長 1 公尺。圍一圈需要多長的籬笆？", ["14公尺", "10公尺", "7公尺"], "周長要沿邊界繞完整的一圈。", "5 ＋ 2 ＋ 5 ＋ 2 ＝ 14 公尺。"], ["garden 5 2", "每格是 1 平方公尺。鋪滿草皮要多少平方公尺？", ["10", "14", "7"], "面積看裡面鋪滿幾個單位方格。", "每排 5 格，共 2 排，所以是 10 平方公尺。"]],
+[["table 3 6 4", "每人投一票，哪一組票數最多？", ["乙", "丙", "甲"], "統計時把同類的數量記在一起，再比較。", "乙得 6 票，比甲的 3 票和丙的 4 票都多。"]],
+[["big 2 3045", "圖書館有 2 萬 3045 本書。共有幾本？", ["23045", "20345", "2345"], "從右邊每四位分一級，萬位的 1 代表一萬。", "2 × 10000 ＋ 3045 ＝ 23045。"], ["big 4 0000 0000", "這筆預算有幾個一億？", ["4", "40", "40000"], "億位在個位左邊第八格，一億是一萬個萬。", "4 後有八個零，就是 4 億。"]],
+[["expr 3 ＋ 2 × 5 1", "買一份 3 元和五份 2 元的東西，共多少元？", ["13元", "25元", "10元"], "沒有括號時，乘除比加減先算。", "先算 2 × 5 ＝ 10，再加 3。"], ["expr 3 ＋ 2 × 5 0", "每組有 3 顆紅珠和 2 顆黃珠。5 組共幾顆？", ["25", "13", "10"], "括號把要先處理的部分圈在一起。", "先算一組 3 ＋ 2 ＝ 5，再乘 5。"], ["expr 18 ÷ 3 × 2 2", "沿著同級運算的順序，結果是多少？", ["12", "3", "6"], "只有乘除或只有加減時，從左往右算。", "18 ÷ 3 ＝ 6，6 × 2 ＝ 12。"]],
+[["garden 7 3 split", "把 7 欄分成 5 欄和 2 欄，哪個算式算出總格數？", ["5×3＋2×3", "5×3＋2", "5＋2×3"], "分配律讓每一部分都乘上同一個數。", "兩塊分別有 15 格和 6 格，共 21 格。"], ["grid 4 3 12", "把 4 × 3 的方格紙轉 90°，現在有幾格？", ["12", "7", "24"], "乘法交換兩數的位置，積不變。", "轉 90° 後變成 3 × 4，仍有 12 格。"], ["groups 3 4", "每盒 2 排，每排 2 顆。3 盒共有多少顆？", ["12", "7", "8"], "結合律能改變連乘時先算的兩個數。", "（2 × 2）× 3 和 2 ×（2 × 3）都等於 12。"]],
+[["near 460 470 464", "464 人，四捨五入到十位約幾人？", ["460", "470", "400"], "取到十位，先看個位。", "464 在中點 465 的左邊，較接近 460。"], ["near 700 800 750", "750 本書，四捨五入到百位約幾本？", ["800", "700", "750"], "取到百位，先看十位。", "十位剛好是 5，依四捨五入進到 800。"]],
+[["frac 3 2 6 4", "同樣長的紙帶，上面 2/3 和下面哪個分數一樣長？", ["4/6", "2/6", "3/6"], "同一個整體，分法不同也能表示相同的量。", "每份切成兩小份，分子分母同乘 2。"], ["frac 4 4 4 3", "兩條紙帶合計塗了 7/4 條，用帶分數怎麼寫？", ["1又3/4", "1又1/4", "2又3/4"], "假分數的分子不小於分母，先找滿一整條的部分。", "4/4 是 1，另有 3/4。"]],
+[["frac 7 2 0 0 3", "先塗 2/7，再塗 3/7。共有多少塗色？", ["5/7", "5/14", "1/7"], "同分母表示每一小份一樣大，把份數相加。", "2 份加 3 份得 5 份，每份仍是 1/7。"], ["frac 8 3 0 0 2", "原有 5/8，剪掉橘色的 2/8。剩下多少？", ["3/8", "3/6", "7/8"], "同分母相減，只減去取走的份數。", "5 − 2 ＝ 3，留下的每格仍是 1/8。"]],
+[["grid 10 10 26", "整張是 1，塗了 26 格。用小數怎麼寫？", ["0.26", "2.6", "0.026"], "小數點右邊第二位是百分位。", "兩整排是 0.2，另 6 格是 0.06。"]],
+[["angle 60", "從右邊的 0° 起量，這是什麼角？", ["銳角", "鈍角", "直角"], "從起始邊對準的 0° 讀起。", "轉了 60°，比直角小。"], ["angle 120 L", "從左方的 0° 起量，這個角有多大？", ["120°", "60°", "90°"], "先找起始邊，再順著張開方向讀刻度。", "張開超過 90°，走了四個 30°。"]],
+[["lines parallel", "筆直鐵軌的兩條線有什麼關係？", ["平行", "垂直", "重合"], "同一平面上，不相交的兩條直線互相平行。", "兩軌方向一致，間距保持相同。"], ["lines cross", "道路像圖中這樣垂直交叉，交角是多少？", ["90°", "45°", "180°"], "兩條直線相交成直角，就互相垂直。", "小方框表示直角，也就是 90°。"], ["triangle iso", "屋頂左斜邊長 5 公尺。右斜邊呢？", ["5公尺", "6公尺", "3公尺"], "等腰三角形有兩條等長的邊。", "兩條斜邊有相同的短線記號，長度相等。"], ["shapes 4 5 6", "哪個圖形有 5 個頂點？", ["乙", "甲", "丙"], "多邊形由直線段圍成，相鄰兩邊交在頂點。", "乙是五邊形，共有 5 個頂點。"]],
+[["garden 6 4", "地板長 6 公尺、寬 4 公尺。面積幾平方公尺？", ["24", "20", "10"], "長方形的面積是長乘寬。", "每排 6 格，4 排合計 24 格。"], ["garden 6 4 edge", "地板每格邊長 1 公尺。沿牆腳貼一圈膠帶要幾公尺？", ["20", "24", "10"], "周長看四邊的總長，面積看裡面。", "（6 ＋ 4）× 2 ＝ 20 公尺。"]],
+[["cube 3 2 3", "一個小方塊是 1 立方公分。整塊體積是多少立方公分？", ["18", "6", "9"], "體積要包括看不見的方塊。", "每層 3 × 2 ＝ 6 個，共有 3 層。"], ["cube 4 2 2 gap", "把積木拆成兩層，每層有幾個小方塊？", ["8", "16", "6"], "每一層看橫排和直排。", "4 × 2 ＝ 8 個。兩層合起來才是 16 個。"]],
+[["flow 0公尺 ＋1公里 ＋500公尺", "走完兩段路，共走幾公尺？", ["1500", "501", "1050"], "公里和公尺要先換成相同單位。", "1 公里是 1000 公尺，再加 500 公尺。"], ["flow 8:40 ＋20分 ＋15分", "8 時 40 分出發，35 分鐘後幾時到？", ["9:15", "8:55", "9:35"], "先算到下一個整點，再走剩下的時間。", "先到 9 時，再過 15 分鐘。"], ["flow 0秒 ＋120秒 ＋15秒", "影片有 135 秒，是幾分幾秒？", ["2分15秒", "1分35秒", "2分35秒"], "每 60 秒換一分鐘。", "120 秒是 2 分鐘，還有 15 秒。"]],
+[["chart 4 7 5", "乙比甲多幾票？", ["3票", "7票", "2票"], "長條圖從相同的基準線比較高度。", "乙 7 票，甲 4 票，相差 3 票。"], ["chart 20 24 22 line", "三天氣溫從甲到乙再到丙，怎麼變化？", ["先升後降", "一直上升", "先降後升"], "折線連起各時間點，顯示變化方向。", "從 20 升到 24，再降到 22。"]],
+[["groups 4 5", "20 顆珠子，每袋裝 5 顆，剛好裝完。哪個是 20 的因數？", ["5", "6", "3"], "找能整除 20 的數。", "20 ÷ 5 ＝ 4，剛好裝滿四袋。"], ["jump 0 12 0 12 3", "每次跳 3 格，從 0 跳 4 次會落在哪個倍數？", ["12", "11", "14"], "每次都加同一個數。", "3 × 4 ＝ 12，12 是 3 的倍數。"], ["bars 8 12", "8 枝紅筆和 12 枝藍筆分別裝袋。每袋裝幾枝都剛好？", ["4", "3", "6"], "同一個數必須能整除兩種數量。", "8 ÷ 4 ＝ 2，12 ÷ 4 ＝ 3，兩種都沒有剩。"], ["tracks 3 5 15", "兩盞燈每 3 秒、5 秒亮一次。一起亮後，幾秒後首次再一起亮？", ["15", "8", "10"], "找兩排都有記號的正數。", "15 既是 3 的倍數，也是 5 的倍數。"], ["grid 6 3 18", "18 個座位，哪一對數可以剛好排成長方形？", ["3和6", "2和8", "4和5"], "成對因數的乘積是原數。", "3 排、每排 6 個，3 × 6 ＝ 18。"]],
+[["frac 8 6 4 3", "把相鄰兩格合成一格，6/8 變成多少？", ["3/4", "3/8", "6/4"], "每兩格合併，份數和取的格數都要改。", "分子分母同除以 2，塗色長度不變。"], ["frac 4 3 12 9", "把每一格再切成三等份，3/4 變多少？", ["9/12", "3/12", "9/4"], "分子和分母要乘同一個正整數。", "3 × 3 ＝ 9，4 × 3 ＝ 12。"], ["frac 4 3 6 4", "比較 3/4 和 4/6，哪個可以當共同分母？", ["12", "10", "6"], "要找 4 和 6 的公倍數。", "3/4 ＝ 9/12，4/6 ＝ 8/12，上面較長。"], ["frac 10 4 5 2", "4/10 化成最簡分數是哪一個？", ["2/5", "4/10", "8/20"], "分子、分母除了 1，不能再有其他公因數。", "4 和 10 同除以 2，得到 2/5。"]],
+[["frac 2 1 4 1", "兩杯分別裝了 1/2 和 1/4 公升。合起來幾公升？", ["3/4", "2/6", "2/4"], "把兩條都看成四等份。", "1/2 ＝ 2/4，再加 1/4 是 3/4。"], ["frac 3 2 6 1", "2/3 公尺剪去 1/6 公尺，還剩多少公尺？", ["1/2", "1/3", "5/6"], "上面一格相當於下面兩格。", "4/6 − 1/6 ＝ 3/6 ＝ 1/2。"], ["frac 4 4 4 1", "1 又 1/4 條緞帶，剪去 3/4 條，剩多少條？", ["1/2", "3/4", "1又1/2"], "把完整的一條換成 4 個 1/4。", "5/4 − 3/4 ＝ 2/4 ＝ 1/2。"]],
+[["groups 4 3", "12 顆糖的 3/4 是幾顆？", ["9", "4", "8"], "先分成四等份，再取其中三份。", "12 ÷ 4 × 3 ＝ 9。"], ["overlap 4 3 3 2", "一張紙的 3/4 再取其中 2/3。交疊區占整張多少？", ["1/2", "5/7", "3/4"], "數兩個方向都塗到的格子。", "交疊 3 × 2 ＝ 6 格，整張 12 格，占 1/2。"], ["frac 5 3", "一段繩長 10 公尺，取它的 3/5，長度怎麼變？", ["變短", "變長", "不變"], "乘上一個介於 0 和 1 之間的數。", "10 × 3/5 ＝ 6，只取一部分。"]],
+[["frac 3 1 3 1", "2 張餅平分給 3 人，每人分幾張？", ["2/3", "3/2", "1/3"], "每張餅都分三份，每人各拿一份。", "兩個 1/3 合起來是 2/3 張。"], ["frac 4 4 4 3", "把 7 個四分之一拼起來，7 除以 4 的商是多少？", ["1又3/4", "1又1/4", "3/4"], "4 份換一個完整的 1。", "7 ÷ 4 ＝ 7/4 ＝ 1 又 3/4。"], ["frac 5 1", "一張餅平分給 5 人，哪個數是分母？", ["5", "1", "4"], "每個人分得一樣多。", "平均分成 5 份，每人是 1/5 張。"]],
+[["frac 10 3 0 0 3", "每杯 0.3 公升，兩杯共多少公升？", ["0.6", "0.06", "6"], "每格 0.1 公升，兩段各三格。", "3 個十分之一乘 2，得到 6 個十分之一。"], ["frac 10 4 0 0 4", "0.8 公升平分兩杯，每杯多少公升？", ["0.4", "0.04", "1.6"], "把 8 個十分之一分成兩組。", "8 ÷ 2 ＝ 4，每杯 4 個十分之一。"], ["overlap 10 5 10 3", "0.5 和 0.3 相乘，交疊區表示多少？", ["0.15", "1.5", "0.8"], "整張是 1，先數交疊格數。", "5 × 3 ＝ 15 格，每格 0.01。"]],
+[["grid 5 4 6", "20 個座位坐了 6 人，坐了全部的幾分之幾？", ["3/10", "3/7", "6/14"], "拿已坐的數量和全部比較。", "6 ÷ 20 ＝ 6/20 ＝ 3/10。"], ["grid 10 10 45", "百格圖的塗色部分占多少？", ["45%", "55%", "4.5%"], "百分率是把整體看成 100 份。", "4 整排加 5 格，共 45 格。"], ["frac 10 7", "原價 100 元，打七折。要付多少元？", ["70", "30", "7"], "把原價分成十份，看要付幾份。", "每份 10 元，付 7 份是 70 元。"], ["bars 8 10", "目標 8 本，讀完 10 本，達成率多少？", ["125%", "80%", "25%"], "把目標當成 100%。", "10 ÷ 8 ＝ 1.25，超過目標 25%。"]],
+[["triangle tri", "旗子底 8、高 3，面積是多少？", ["12", "24", "11"], "兩個相同的三角形能拼成平行四邊形。", "8 × 3 ÷ 2 ＝ 12 平方單位。"], ["triangle para", "底 8、高 3。平行四邊形面積呢？", ["24", "12", "11"], "找垂直高度，別把斜邊當高。", "底乘高，8 × 3 ＝ 24 平方單位。"], ["triangle trap", "梯形上底 4、下底 8、高 3。面積呢？", ["18", "36", "12"], "兩個一樣的梯形可以拼成平行四邊形。", "（4 ＋ 8）× 3 ÷ 2 ＝ 18 平方單位。"], ["triangle twin", "兩面三角旗底和高各自相同，面積怎麼比？", ["一樣大", "左邊大", "右邊大"], "注意兩條平行虛線之間的高度。", "底和高都不變，頂點左右移動不影響面積。"]],
+[["cube 3 3 2", "紙盒外長 3、寬 3、高 2 公分。體積幾立方公分？", ["18", "9", "8"], "體積是物體占的空間，量外面。", "3 × 3 × 2 ＝ 18 立方公分。"], ["cube 4 2 3", "盒內能放這麼多邊長 1 公分的方塊。容積幾立方公分？", ["24", "12", "9"], "容積是裡面能裝東西的空間。", "內長 4、內寬 2、內高 3，相乘得 24。"], ["jug 500", "容器裝到 500 毫升，水占幾立方公分？", ["500", "50", "5"], "1 毫升的水占 1 立方公分。", "500 毫升對應 500 立方公分。"], ["jug 750 500", "石頭完全浸入，水面從 500 升到 750 毫升。石頭幾立方公分？", ["250", "750", "1250"], "排開的水就是增加的讀數。", "750 − 500 ＝ 250 毫升，石頭體積是 250 立方公分。"]],
+[["garden 10 10", "每格 1 平方公尺，整塊地是幾公畝？", ["1", "10", "100"], "公畝可想成邊長 10 公尺的正方形。", "10 × 10 ＝ 100 平方公尺，等於 1 公畝。"], ["garden 10 10", "每格 1 公畝，整片田是幾公頃？", ["1", "10", "100"], "一公頃是邊長 100 公尺的正方形面積。", "100 公畝就是 1 公頃。"], ["garden 10 10", "每格 1 公頃，整張地圖表示幾平方公里？", ["1", "100", "1000"], "每格邊長 100 公尺。", "每邊有十格，長 1 公里，面積 1 平方公里。"], ["grow 1 3", "正方形邊長變 3 倍，面積是原來幾倍？", ["9", "3", "6"], "兩個方向都放大。", "每排變 3 倍，排數也變 3 倍。"]],
+[["mirror 3 3", "沿紅線對摺，兩個點能重合嗎？", ["可以", "不行", "無法判斷"], "兩點要在同一條垂線上，離軸也要等遠。", "兩邊各距對稱軸 3 格，對摺剛好重合。"], ["mirror 4 0", "左點離軸 4 格，右邊的對應點離軸幾格？", ["4格", "8格", "2格"], "從對稱軸向另一邊數。", "對應點到對稱軸的距離相等。"], ["mirror 4 2", "右點往哪邊移，才和左點對稱？", ["往右2格", "往左2格", "往上2格"], "左右各數到虛線。", "右邊只離軸 2 格，要再往右 2 格。"], ["garden 6 3", "這塊長方形紙板有幾條對稱軸？", ["2條", "4條", "1條"], "想想左右、上下和沿對角線對摺。", "只能沿水平或垂直中線對摺重合。"]],
+[["flow 25分 ＋25分 ＋25分", "練琴三次，每次 25 分鐘，共多久？", ["1時15分", "1時25分", "45分"], "先算總分鐘，再換成時和分。", "25 × 3 ＝ 75 分鐘，滿 60 分進一時。"], ["frac 3 1", "把 1 小時 30 分鐘平分成三段。每段多久？", ["30分", "40分", "50分"], "先統一成分鐘。", "90 ÷ 3 ＝ 30 分鐘。"], ["flow 1時45分 ＋15分 ＋20分", "兩次練習分別用 1 時 45 分和 35 分，共多久？", ["2時20分", "2時10分", "2時35分"], "拆出剛好湊滿一小時的部分。", "先加 15 分鐘到 2 小時，再加 20 分鐘。"]],
+[["grid 5 1 5", "5 個點排成整齊的長方形，除了 1 × 5 和 5 × 1，還有幾種排法？", ["0種", "1種", "2種"], "質數只有 1 和自己兩個正因數。", "5 不能被 2、3、4 整除，所以 5 是質數。"], ["grid 4 3 12", "12 可以排成 3 排、每排 4 個。12 屬於哪一種？", ["合數", "質數", "都不是"], "能排出長、寬都大於 1 的整數方陣嗎？", "除了 1 和 12，還有 3 和 4 等因數。"], ["tree 18 2 9 3 3", "把 18 分解到底，質因數有哪些？", ["2和3", "2和9", "3和6"], "看樹枝末端不能再拆的數。", "18 ＝ 2 × 3 × 3，9 還能分解。"]],
+[["bars 8 12", "兩段繩長 8 和 12 公尺，剪成等長且不剩。每段最長幾公尺？", ["4", "2", "8"], "找能同時量完兩段繩的最大整數長度。", "8 和 12 的公因數是 1、2、4，最大是 4。"], ["tracks 4 6 12", "兩班車每 4 分、6 分發車，同時發車後，最早幾分鐘又會一起發車？", ["12", "24", "10"], "找兩排第一次再次重疊的記號。", "4 × 3 ＝ 6 × 2 ＝ 12 分鐘。"], ["bars 6 9", "6 支筆和 9 本書，平均分完且每組內容相同。最多幾組？", ["3組", "6組", "9組"], "組數能同時整除兩個數量。", "最大公因數是 3，每組 2 支筆和 3 本書。"]],
+[["frac 4 3", "3/4 公升，每杯裝 1/4 公升。能裝幾杯？", ["3杯", "4杯", "1杯"], "數塗色部分包含幾個一小格。", "3/4 ÷ 1/4 ＝ 3。"], ["frac 5 5", "一整條裡，哪個數乘 1/5 等於 1？", ["5", "1/5", "1"], "兩個數相乘得 1，就互為倒數。", "5 × 1/5 ＝ 1，5 是 1/5 的倒數。"], ["frac 3 3 3 3", "兩條繩每 1/3 條剪一段，段數和 2 相比呢？", ["較大", "較小", "相等"], "一整條可以剪成好幾段。", "2 ÷ 1/3 ＝ 6。正數除以小於 1 的正數，商變大。"]],
+[["frac 10 6", "0.6 公升分成每杯 0.2 公升，和哪個整數除法的商相同？", ["6÷2", "6÷20", "60÷2"], "被除數和除數要同乘一個非零數。", "同乘 10 得 6 ÷ 2，都是 3 杯。"], ["near 0.3 0.4 0.333333", "1 公升平分三份，每份四捨五入到小數第一位是幾公升？", ["0.3", "0.4", "0.33"], "看小數第二位再決定是否進位。", "1 ÷ 3 ＝ 0.333…，百分位是 3，十分位不進位。"], ["frac 10 2 0 0 2", "兩杯各 0.2 公升合成 0.4 公升。驗算 0.4 ÷ 2 用哪一式？", ["0.2×2", "0.4×2", "0.2÷2"], "用商乘除數看能否回到被除數。", "0.2 × 2 ＝ 0.4。"]],
+[["frac 5 2 10 4", "上面塗 2/5，下面用小數怎麼表示相同的量？", ["0.4", "0.2", "0.25"], "找相同長度對應幾個十分之一。", "2/5 ＝ 4/10 ＝ 0.4。"], ["expr 0.2 ＋ 1/5 × 3 1", "先乘再加，結果是多少？", ["0.8", "1.2", "0.6"], "先把 1/5 看成 0.2，找乘法部分。", "0.2 ＋ 0.2 × 3 ＝ 0.2 ＋ 0.6 ＝ 0.8。"], ["expr 0.2 ＋ 1/5 × 3 0", "這次加上括號，結果是多少？", ["1.2", "0.8", "0.6"], "括號裡的兩個數合成一組。", "（0.2 ＋ 0.2）× 3 ＝ 1.2。"]],
+[["bars 3 5", "上排是果汁，下排是水。果汁和水的比是多少？", ["3：5", "5：3", "3：8"], "先說的量寫在比的前面。", "果汁 3 份，水 5 份，順序不能換。"], ["bars 4 5", "上排長度和下排長度的比值是多少？", ["0.8", "1.25", "0.4"], "比值是前項除以後項。", "4 ÷ 5 ＝ 0.8。"], ["bars 6 10", "兩排每兩格一組。6：10 的最簡整數比是多少？", ["3：5", "5：3", "3：10"], "前後兩項同除以公因數。", "6 和 10 同除以 2，數量關係不變。"]],
+[["chart 6 12 18 proportional", "1、2、3 枝筆分別是 6、12、18 元。照這個單價，4 枝呢？", ["24元", "21元", "30元"], "每多一枝，增加同樣的錢。", "總價除以枝數都得 6，4 枝是 6 × 4 元。"], ["chart 5 10 15 graph", "橫軸是枝數，縱軸是總價。這條正比直線通過哪一點？", ["（0,0）", "（0,5）", "（1,0）"], "當枝數是 0，總價是多少？", "每枝 5 元，總價 ＝ 枝數 × 5，所以通過原點。"], ["chart 15 20 25 fee", "車費含起跳費 10 元，每公里再加 5 元。路程從 1 公里變 2 公里，車費怎麼變？", ["多5元", "變2倍", "少5元"], "比較 1 公里和 2 公里的車費。", "15 元變成 20 元，並未變成 30 元，車費和路程不成正比。"]],
+[["frac 10 8", "250 元的書打八折，應付多少元？", ["200", "50", "225"], "原價分成十等份，付其中八份。", "250 × 0.8 ＝ 200 元。"], ["bars 10 12", "原價 150 元，加兩成後售價是多少元？", ["180", "30", "120"], "原來十份，再加兩份。", "150 × 1.2 ＝ 180 元。"], ["bars 10 8", "上排是原價，下排是打八折後的 160 元。原價多少元？", ["200", "128", "180"], "折後的八份已知，先算一份。", "160 ÷ 8 × 10 ＝ 200 元。"]],
+[["jump 0 12 0 12 4", "3 小時等速走 12 公里，每小時走幾公里？", ["4", "9", "36"], "把路程平均分給每小時。", "速率 ＝ 路程 ÷ 時間，12 ÷ 3 ＝ 4 公里／時。"], ["flow 72000公尺 ÷60 ÷60", "時速 72 公里，秒速是多少公尺？", ["20", "1.2", "200"], "先把公里換公尺，再把一小時分成 3600 秒。", "72000 ÷ 60 ÷ 60 ＝ 20 公尺／秒。"], ["bars 8 5", "小安每秒跑 8 公尺，小文每秒跑 5 公尺。小安從後面同向追，每秒縮短多少公尺？", ["3", "13", "5"], "兩人同時前進，差距靠速度差縮短。", "每秒多跑 8 − 5 ＝ 3 公尺。"]],
+[["pie 360 radius", "圓形花壇半徑 5 公尺，直徑多少公尺？", ["10", "5", "25"], "穿過圓心的直徑由兩段半徑組成。", "5 × 2 ＝ 10 公尺。"], ["pie 360 rim", "輪子直徑 10 公分，滾一圈約幾公分？取 π 約 3.14。", ["31.4", "62.8", "78.5"], "一圈的路程等於圓周長。", "直徑 × π，約 10 × 3.14 ＝ 31.4。"], ["pie 360 area", "半徑 5 公分的圓，面積約幾平方公分？取 π 約 3.14。", ["78.5", "31.4", "25"], "看整個圓面，要用半徑的平方。", "5 × 5 × 3.14 ＝ 78.5。"]],
+[["pie 60 angle", "一個圓平分成 6 個扇形，每個圓心角幾度？", ["60°", "30°", "90°"], "一整圈是 360°。", "360° ÷ 6 ＝ 60°。"], ["pie 90 arc", "整個圓周長 40 公分。四分之一圓的弧有多長？", ["10公分", "20公分", "40公分"], "弧長只看彎曲的那一段。", "圓周長乘 90/360，得到 10 公分。"], ["pie 120 area", "整個圓面積 90 平方公分。120° 扇形占多少平方公分？", ["30", "45", "60"], "看圓心角占一圈的幾分之幾。", "120/360 ＝ 1/3，90 ÷ 3 ＝ 30。"], ["pie 90 border", "扇形的弧長約 6.28 公分，半徑 4 公分。周長約幾公分？", ["14.28", "6.28", "10.28"], "圍一圈要走過弧和兩條直邊。", "6.28 ＋ 4 ＋ 4 ＝ 14.28 公分。"]],
+[["bars 3 3 map", "比例尺 1：100，圖上 3 公分，實際長幾公尺？", ["3", "300", "30"], "圖上 1 公分代表實際 100 公分。", "3 × 100 ＝ 300 公分，再換成 3 公尺。"], ["grow 1 2", "照片長、寬都放大為原來 2 倍，面積變幾倍？", ["4", "2", "8"], "橫向和直向一起看。", "2 × 2 ＝ 4，大圖排得下四張小圖。"], ["grow 3 1", "正方形邊長縮為原來 1/3，面積變成多少？", ["1/9", "1/3", "1/6"], "小正方形占大正方形的幾格？", "1/3 × 1/3 ＝ 1/9。"]],
+[["cube 3 2 4", "底面積 6 平方公分，高 4 公分。體積幾立方公分？", ["24", "10", "12"], "想成一層底面往上堆。", "底面積乘高，6 × 4 ＝ 24。"], ["cylinder 3 4", "圓柱半徑 3、高 4，體積是多少？", ["36π", "12π", "24π"], "先算圓形底面積，再乘高。", "3 × 3 × π × 4 ＝ 36π 立方單位。"], ["net 3 2 1", "長 3、寬 2、高 1 公分的盒子，表面積多少平方公分？", ["22", "6", "11"], "攤開後有三對一樣大的面。", "（3 × 2 ＋ 3 × 1 ＋ 2 × 1）× 2 ＝ 22。"]],
+[["bars 7 5", "甲乙共 12 顆，甲多 2 顆。乙有幾顆？", ["5", "7", "6"], "先從總數拿掉多出來的那一段。", "（12 − 2）÷ 2 ＝ 5 顆。"], ["bars 3 1", "兩人共有 28 元，甲是乙的 3 倍。乙有幾元？", ["7", "21", "14"], "兩人的錢一共分成幾份？", "28 ÷（3 ＋ 1）＝ 7 元。"], ["bars 4 1", "甲是乙的 4 倍，多 15 元。乙有幾元？", ["5", "3", "20"], "多出的部分是 4 份減掉 1 份。", "15 ÷（4 − 1）＝ 5 元。"]],
+[["pie 90 area", "班上 32 人，選游泳的占四分之一圓。有幾人？", ["8", "16", "24"], "把全班看成一整個圓。", "32 × 1/4 ＝ 8 人。"], ["fruit 2 4", "每顆被抽到的機會一樣，閉眼抽一顆。哪種顏色較容易抽到？", ["綠色", "紅色", "一樣"], "看每種顏色各有幾顆。", "綠色 4 顆、紅色 2 顆，綠色機會較大，但也可能抽到紅色。"], ["fruit 5 0", "袋裡只有這些紅蘋果。抽到綠蘋果的可能性呢？", ["不可能", "一定", "可能但不一定"], "先看袋裡有沒有綠蘋果。", "一顆綠色都沒有，抽到綠色的機率是 0。"]]
+];
+const middle923=[
+ ['同一個數字放在不同位，代表的量也不同。','每滿十個低一位的單位，就換成一個高一位的單位。'],
+ ['知道每袋裝幾顆，找能裝滿幾袋。裝不滿一袋的部分是餘數。','知道分給幾人，找每人能拿到幾顆。剩下的顆數要比人數少。'],
+ ['每排顆數乘排數得總數。總數除以排數，就找回每排顆數。'],
+ ['用接近又好算的數，先判斷答案大約是多少。'],
+ ['先把一個整體平均分。分母說明分成幾份，分子說明取幾份。'],
+ ['小數點右邊第一位是十分位。把 1 平分成十份，每份就是 0.1。'],
+ ['重量常用公克和公斤表示。1 公斤等於 1000 公克。','容量表示容器能裝多少。1 公升等於 1000 毫升。'],
+ ['尺上每公分分成十小格，每小格長 1 毫米。','秒針走一小格是 1 秒，走完一圈是 60 秒。'],
+ ['從一條邊轉四分之一圈到另一條邊，形成 90° 的直角。'],
+ ['手指沿著外框繞一圈，走過的總長就是周長。','面積表示平面有多大。用相同的方格鋪滿，不留縫也不重疊。'],
+ ['把資料分類，再記下各類的數量。讀表時先看類別和單位。'],
+ ['從個位起每四位分一級。萬位上的 1 代表一萬。','萬級再往左是億級。要讀大數，先找每一級的位置。'],
+ ['沒有括號時，先算乘除，再算加減。','括號把需要先算的部分放在一起。','只有乘除或只有加減時，從左到右依序算。'],
+ ['把一大塊拆開，每一塊分別乘，再把結果加起來。','兩個數相乘，交換位置，積不變。','三個數相乘，先乘哪兩個都不影響結果。'],
+ ['四捨五入到十位，要看個位是否到 5。','四捨五入到百位，要看十位是否到 5。'],
+ ['同一個整體分得更細，取的份數跟著變，表示的量可以不變。','分子小於分母是真分數。分子不小於分母是假分數。'],
+ ['每一份一樣大，把取到的份數加起來，分母不變。','每一份一樣大，從原有份數扣掉拿走的份數，分母不變。'],
+ ['小數點右邊第二位是百分位。一個百分之一寫作 0.01。'],
+ ['量角器中心對準頂點，從右邊的 0° 讀到另一條邊。','量角器中心對準頂點，從左邊的 0° 讀到另一條邊。'],
+ ['在同一平面上，兩條直線一直延伸也不相交，就是平行。','兩條直線相交成直角，就互相垂直。','有兩邊一樣長的三角形叫等腰三角形。','沿直線段繞一圈，數一數圍成圖形的邊和頂點。'],
+ ['長方形鋪滿單位方格，每排格數乘排數，就是面積。','沿邊走一圈求周長，長和寬各要算兩次。'],
+ ['體積是物體占的空間。每層有幾個單位方塊，就乘上層數。','把立體一層一層拆開數，別漏掉被擋住的方塊。'],
+ ['1 公里等於 1000 公尺。相加前，先讓長度單位相同。','經過時間是起點到終點之間走過的時間。','每滿 60 秒，換成 1 分鐘。不到一分鐘的部分保留秒數。'],
+ ['從同一條基準線比較長條的高度，就能看出哪個量大。','依照時間順序把各點連起來，線往上代表增加，往下代表減少。']
+];
+function comparePair923(){
+ const s=get(),i=guide5.i,[label,,base,min,hi,step,name,unit]=entry(i,s.m),max=i===25?s.d:hi;
+ const key=[s.m,s.d,s.turned,s.n].join('-');
+ if(s.compareKey923!==key){
+  s.compareKey923=key;
+  const delta=step*Math.max(1,Math.round((max-min)/(4*step)));
+  s.other923=s.n+delta<=max?s.n+delta:Math.max(min,s.n-delta)
+ }
+ const values=[s.n,s.other923];
+ const frames=values.map(n=>{
+  const [pic,q,notes,formula]=snapshot923({...s,n,k:2,marks:[],ball6:null,again:false});
+  return {pic,q,n,formula,note:notes[2]}
+ });
+ return {label,min,max,step,name,unit,frames}
+}
+function compareText923(){
+ const {label,name,unit,frames}=comparePair923();
+ return label+'。'+name+'。'+frames.map(({n,formula,note},j)=>'甲乙'[j]+'圖，'+n+unit+'。'+note+(note.includes(formula)?'':'。'+formula)).join('。')+'。兩張圖哪裡變了？哪裡一樣？'
+}
+function compareView923(){
+ const {label,name,unit,min,max,frames}=comparePair923(),n=frames[1].n;
+ const s=get(),host=$('use923');
+ const tabs=table[slot996(guide5.i)];
+ host.innerHTML=(tabs.length>1?'<div class="useTabs923">'+tabs.map((row,j)=>action(row[0],'toggle('+j+')','aria-pressed="'+(j===s.m)+'"')).join('')+'</div>':'')+
+ '<div class="cmpHead923"><h3>'+esc(label)+' · '+esc(name)+'</h3>'+action('聽比較','listen()','class="lite991"')+'</div>'+
+ '<div id="comparePics923">'+frames.map(({pic,n,formula,note},j)=>{
+  const id='cmp'+j;
+  return '<div class="frame923"><div class="cmpHead923"><b>'+'甲乙'[j]+'圖　'+n+' '+esc(unit)+'</b>'+action('放大','enlarge923('+j+')','class="lite991"')+'</div>'+
+   '<svg viewBox="0 0 400 236" role="img" aria-label="'+esc(note)+'">'+pic.replaceAll('globe997',id+'globe997').replaceAll('unroll995',id+'unroll995')+'</svg>'+
+   '<div class="result923">'+esc(formula)+'</div></div>'
+ }).join('')+'</div>'+
+ '<div class="adjust923">'+action('−','nudge923(-1)','aria-label="減少乙圖的數量" id="down923" '+(n<=min?'disabled':''))+
+ '<span aria-live="polite">只改乙圖　'+n+esc(unit)+'</span>'+action('＋','nudge923(1)','aria-label="增加乙圖的數量" id="up923" '+(n>=max?'disabled':''))+'</div>'+
+ '<div class="cue923">'+(n===frames[0].n?'兩個數現在相同。再按一次加或減，觀察哪裡變了。':'兩張圖哪裡變了？哪裡一樣？')+
+ '<details><summary>看看兩張圖的解說</summary>'+frames.map(({note},j)=>'<p>'+'甲乙'[j]+'圖　'+esc(note)+'</p>').join('')+'</details></div>'+
+ action('用這兩張圖練提問','askUse923()','class="askCmp923"')+'<small>只帶入圖解的文字說明。</small>';
+ zy961schedule()
+}
+function nudge923(direction){
+ stop681();
+ const {min,max,step}=comparePair923();
+ const s=get();s.other923=Math.max(min,Math.min(max,s.other923+step*direction));
+ compareView923();
+ const next=$(direction<0?'down923':'up923');
+ (next.disabled?$(direction<0?'up923':'down923'):next).focus({preventScroll:true})
+}
+
+// Standalone application drawings. Keep geometry in a shared 360 × 170 coordinate space.
+function draw923(spec,h){
+ const [type,...v]=spec.split(' '),[a,b,c,d,e]=v.map(Number),[u,w,z,o,t]=v;
+ const dark='#193e56',sea='#00756e',orange='#ac481d',ice='#ade9d9',sun='#ffd174',pink='#fbd2bd',hint=h?orange:sea;
+ const text=(x,y,s,col=dark,size=18)=>T(x,y,s,col,size);
+ const label=(x,y,s)=>text(x,y,s,dark,16);
+ const box=(x,y,W,H,fill=ice,stroke=sea,r=6)=>R(x,y,W,H,fill,r,stroke,1.6);
+ const dash=(x,y,X,Y)=>L(x,y,X,Y,ink,1.6,'stroke-dasharray="4 4"');
+ const arrow=(x,y,X,Y,col=sea)=>L(x,y,X,Y,col,3)+P('M'+(X-7)+' '+(Y-6)+'l7 6 -7 6',col,3);
+ const dots=(n,x,y,dx=30,r=10,color=sea)=>all(n,j=>dot(x+j*dx,y,r,color));
+ const cells=(x,y,n,m,W,H,fn)=>all(m,j=>all(n,k=>box(x+k*W,y+j*H,W-1,H-1,fn(k,j),ink,Math.min(3,W/6))));
+ const points=(n,f)=>Array.from({length:n},(_,j)=>f(j).join(',')).join(' ');
+ const polygon=(p,fill=ice,stroke=sea,sw=2)=>P('M'+p.map(pts).join('L')+'Z',stroke,sw,fill);
+ const mark=(x,y,r=16)=>h?C(x,y,r,'none',orange,3):'';
+ const call=(x,y,s)=>box(x-38,y-19,76,36,'#fff8db','#d79d2d',10)+text(x,y+6,s,orange);
+ const levels=(n,x,y,step,fn)=>all(n,j=>fn(x+j*step,y,j));
+ let g='';
+ switch(type){
+ case 'fruit':{
+  const n=a+b,dx=43;
+  g=levels(n,180-(n-1)*dx/2,78,dx,(x,y,j)=>P('M'+x+' 69q-4 -19 7 -23',ink,3)+P('M'+x+' 56q-16 0 -14 -12q13 -2 14 12',sea,1,ice)+
+   P('M'+x+' 62c-25 -10 -21 28 -7 34q7 -3 14 0c14 -6 18 -44 -7 -34Z',j<a?'#a93430':sea,2,j<a?'#ff8870':'#75d599')+C(x-8,y-8,3,paper)+(h?text(x,127,j+1):''));break}
+ case 'spot':{
+  const right=z==='R';
+  g=all(a,j=>box(21+j*54,61,47,48,j===b-1?sun:paper,ink,10)+(j===b-1?polygon(Array.from({length:10},(_,k)=>polar(44+j*54,85,k%2?8:17,-90+36*k)),orange,orange):dot(44+j*54,85,8,sea))+(h?text(44+j*54,139,right?a-j:j+1):''));
+  g+=right?P('M330 35H240l9 -7M240 35l9 7',sea,4)+text(195,41,'從右數'):arrow(28,35,118,35)+text(165,41,'從左數');break}
+ case 'pair':case 'spread':case 'pairSum':case 'take':{
+  if(type==='take'){g=dots(a,180-17*(a-1),80,34,13)+all(b,j=>{const x=180+17*(a-1)-j*34;return L(x-13,63,x+13,97,orange,4)+L(x+13,63,x-13,97,orange,4)})+(h?text(180,140,'先看沒打叉的部分',orange):'');break}
+  if(type==='pairSum'){
+   for(const [n,m,y] of [[a,b,54],[c,d,118]]){
+    const x=178-(n+m-1)*11;
+    g+=dots(n,x,y,22,9)+dots(m,x+22*n,y,22,9,orange)+(h?box(x-13,y-15,22*n+4,32,'none',blue):'')
+   }break
+  }
+  const spread=type==='spread',n=spread?a:b,x=180-22*(Math.max(a,n)-1);
+  g=all(Math.min(a,n),j=>h?dash(x+44*j,55,spread?60+80*j:x+44*j,115):'')+dots(n,spread?60:x,119,spread?80:44,13,blue);
+  g+=all(a,j=>spread?dot(x+44*j,51,13):C(x+44*j,38,11,sun,ink,2)+box(x+44*j-15,52,30,19,ice,ink,8));break}
+ case 'place':case 'big':{
+  const vals=type==='place'?[...u]:v,n=vals.length,dx=n===4?88:94;
+  g=levels(n,180-(n-1)*dx/2,89,dx,(x,y,j)=>{
+   const key=n-j-1,active=type==='place'?key===b:!j;
+   return box(x-43,18,86,134,active?'#fff1cd':'#f0faf9',active?orange:sea,12)+text(x,48,type==='place'?['個位','十位','百位','千位'][key]:['個級','萬級','億級'][key])+
+   text(x,99,vals[j],active?orange:dark,type==='place'?38:25)+(h?label(x,138,type==='place'?'× '+10**key:['一','萬','億'][key]):'')
+  });break}
+ case 'part':{
+  const x=30+300*b/a;
+  g=label(180,32,'全部 '+a)+P('M30 54V43H330V54',ink,2)+box(30,63,x-30,52,ice,ink)+box(x,63,330-x,52,sun,ink)+text((30+x)/2,96,b)+text((x+330)/2,96,'？',orange,25);
+  if(h)g+=all(a-1,j=>L(30+300*(j+1)/a,104,30+300*(j+1)/a,115,ink,1.5));break}
+ case 'grid':case 'garden':case 'overlap':{
+  const n=a,m=type==='overlap'?c:b,S=Math.min(48,286/n,124/m),X=180-n*S/2,Y=83-m*S/2;
+  g=cells(X,Y,n,m,S,S,(x,y)=>type==='overlap'?x<b?(y<d?sun:ice):y<d?pink:paper:type==='grid'?y*n+x<c?ice:paper:z==='split'&&x>=5?sun:ice);
+  if(type==='garden'&&z==='edge')g+=P('M'+X+' '+Y+'h'+n*S+'v'+m*S+'h-'+n*S+'Z',orange,4);
+  if(type==='overlap')g+=label(180,163,'橘黃格是重疊的部分');
+  if(h&&z!=='edge')g+=box(X-2,Y-2,(type==='overlap'?b:n)*S+4,(type==='overlap'?d:1)*S+4,'none',orange,4);
+  break}
+ case 'bars':case 'offset':case 'towers':{
+  if(type==='towers'){g=L(50,147,310,147,dark,3)+cells(83,147-24*a,1,a,51,24,()=>ice)+cells(225,147-24*b,1,b,51,24,()=>sun)+(h?dash(83,147-24*b,280,147-24*b):'');break}
+  const dx=type==='offset'?46:0,S=(272-dx)/Math.max(a,b);
+  g=text(25,59,z==='map'?'圖':'甲')+text(25,124,z==='map'?'實':'乙')+cells(50,30,a,1,S,43,()=>ice)+cells(50+dx,95,b,1,S,43,()=>sun);
+  if(h)g+=dash(50+S*Math.min(a,b),20,50+S*Math.min(a,b),146);
+  if(z==='map')g+=label(180,162,'上排每格 1 公分，下排每格 1 公尺');
+  break}
+ case 'groups':{
+  const rem=c||0,W=Math.min(130,(320-(rem?52:0))/a),r=Math.min(11,(W-12)/(2.6*Math.ceil(b/2))),x0=(360-a*W-(rem?52:0))/2;
+  g=all(a,j=>{
+   const x=x0+W*j;
+   return box(x+3,31,W-6,102,j===0&&h?'#fff4cf':'#f1fbfa',j===0&&h?orange:sea,12)+all(b,k=>dot(x+W/2+(k%Math.ceil(b/2)-(Math.ceil(b/2)-1)/2)*r*2.45,k<Math.ceil(b/2)?63:98,r))
+  })+(rem?all(rem,j=>dot(314,63+35*j,11,orange)):'');break}
+ case 'scale':{
+  const tilt=a===b?0:a>b?18:-18;
+  g=polygon([[180,95],[154,148],[206,148]],sky,ink)+L(55,98+tilt,305,98-tilt,dark,6)+C(180,98,7,sun,ink,2);
+  for(const [j,x,y,n] of [[0,85,94+tilt,a],[1,275,94-tilt,b]]){
+   g+=box(x-58,y-7,116,10,sun,ink)+(z==='box'&&!j?box(x-47,y-64,94,56,pink,orange)+text(x,y-29,'空盒'):dots(n,x-(n-1)*13,y-22,26,12,z==='box'?ink:teal))+(h?dash(x-58,94,x+58,94):'')
+  }break}
+ case 'money':g=all(a+b,j=>{const x=180+51*(j-(a+b-1)/2);return C(x,78,23,j<a?sun:sky,ink,2)+C(x,78,19,'none',paper,2)+text(x,85,j<a?10:1)})+label(180,138,'單位：元');break;
+ case 'jump':case 'near':case 'ruler':case 'mm':case 'tracks':{
+  const mm=type==='mm',ruler=type==='ruler'||mm,tracks=type==='tracks',near=type==='near',N=mm?20:ruler?10:tracks?c:10,M=type==='jump'?b:N,X=j=>25+310*j/M;
+  if(tracks){
+   for(const [y,j] of [[45,a],[107,b]])g+=L(25,y,335,y,ink,2)+all(M+1,i=>C(X(i),y,i%j?2:7,i%j?ink:y===45?sea:orange))+text(180,y-18,'每 '+j+' 一次');
+   g+=all(M+1,j=>j%3===0?label(X(j),146,j):'')+(h?dash(335,33,335,120):'');break
+  }
+  g=box(10,82,340,58,ruler?'#fff1cf':'#f0faf9',faint)+L(25,88,335,88,dark,2);
+  for(let j=0;j<=M;j++){
+   const show=near?j%5===0:mm?j%10===0:true;
+   g+=L(X(j),88,X(j),show?107:99,ink,1.6);
+   if(show)g+=text(X(j),129,near?+(a+(b-a)*j/10).toFixed(3):mm?j/10:j,dark,near?16:15)
+  }
+  if(near){
+   const x=X(10*(c-a)/(b-a));
+   g+=L(x,56,x,88,orange,3)+C(x,88,5,orange)+call(Math.min(317,Math.max(43,x)),37,u==='0.3'?'1/3':c)+(h?dash(180,50,180,110):'')
+  }else if(ruler){
+   const x=X(mm?0:a),end=X(mm?a:b);
+   g+=box(x,42,end-x,27,ice,sea,3)+dash(x,69,x,90)+dash(end,69,end,90)+label(180,161,'尺上的數字是公分');
+   if(h)g+=mark(x,88,10)
+  }else{
+   for(let j=c;j<d;j+=e||1)g+=P('M'+X(j)+' 83Q'+((X(j)+X(j+(e||1)))/2)+' 23 '+X(j+(e||1))+' 83',sea,3)+dot(X(j+(e||1)),83,4,orange);
+   g+=text(X(c)+5,33,'起',orange)
+  }break}
+ case 'clock':{
+  g=C(180,85,78,paper,sea,3)+all(60,j=>L(...polar(180,85,73,j*6),...polar(180,85,j%5?70:66,j*6),ink,1.5))+
+  all(12,j=>text(...((p)=>[p[0],p[1]+6])(polar(180,85,54,j*30-90)),j||12,dark,16))+
+  L(180,85,...polar(180,85,33,a*30+b/2-90),dark,6)+L(180,85,...polar(180,85,63,b*6-90),orange,3)+C(180,85,5,sea)+label(49,60,'短針')+text(49,85,'時')+label(309,60,'長針',orange)+text(309,85,'分',orange);break}
+ case 'dates':case 'week':{
+  if(type==='dates')g=levels(5,52,89,64,(x,y,j)=>box(x-27,56,54,67,j===2?sun:paper,ink)+text(x,99,a+j-2,dark,22))+text(180,40,'今天',orange);
+  else g=levels(7,36,40,48,(x,y,j)=>text(x,34,'日一二三四五六'[j])+all(2,k=>box(x-22,49+50*k,44,43,j===2&&(h||!k)?sun:ice,ink)+text(x,77+50*k,a+j+7*k)));break}
+ case 'shapes':g=levels(3,68,69,112,(x,y,j)=>{
+  const sides=+v[j],fill=[ice,sun,pink][j];
+  let p=sides===7?'<ellipse cx="'+x+'" cy="105" rx="42" ry="7" fill="#163a5626"/>'+C(x,y,36,sea)+C(x-8,y-8,26,'#3fb3ad')+C(x-15,y-16,10,paper):!sides?C(x,y,37,fill,ink,2):sides===8?box(x-43,y-26,86,52,fill,ink,0):polygon(Array.from({length:sides},(_,k)=>polar(x,y,43,k*360/sides-(sides===4?45:90))),fill,ink);
+  return p+text(x,145,'甲乙丙'[j])
+ });break;
+ case 'flow':g=levels(3,56,98,124,(x,y,j)=>box(x-50,50,100,68,j===1?sun:ice,ink,14)+text(x,91,v[j],dark,v[j].length>5?15:18)+(j<2?arrow(x+53,84,x+70,84):'')+label(x,33,['開始','接著','最後'][j]));break;
+ case 'frac':{
+  function row(n,k,y,p=0){return cells(24,y,n,1,312/n,48,(x)=>x<k?ice:x<k+p?sun:paper)+(h?box(23,y-2,312*k/n+2,51,'none',orange,5):'')}
+  g=row(a,b,c?25:60,e||0)+(c?row(c,d,96):'');break}
+ case 'jug':{
+  g=P('M100 15V148H236V15',ink,4)+R(103,148-a*.12,130,a*.12-2,'#96d6fa',0);
+  for(let j=0;j<=4;j++)g+=L(206,148-j*30,236,148-j*30,ink,2)+label(276,154-j*30,j*250);
+  g+=text(54,43,'毫升');if(b)g+=dash(78,148-b*.12,235,148-b*.12)+label(49,154-b*.12,'原來');break}
+ case 'angle':{
+  const X=z==='L'?-1:1,Y=j=>polar(180,134,96,X<0?180+j:j*-1);
+  g=P('M84 134A96 96 0 0 1 276 134',ink,2)+all(7,j=>L(...Y(j*30),...polar(180,134,84,X<0?180+j*30:-j*30),ink,2)+label(...((p)=>[p[0],p[1]+6])(polar(180,134,116,X<0?180+j*30:-j*30)),j*30+'°'))+
+  L(180,134,...Y(0),sea,5)+L(180,134,...Y(a),orange,5)+C(180,134,5,ink)+(a===90?P('M180 116h18v18',ink,2):'');break}
+ case 'table':{
+  g=all(4,j=>box(16+82*j,33,82,48,j?ice:sky,ink,1)+box(16+82*j,81,82,49,j===2&&h?sun:paper,ink,1)+text(57+j*82,64,j?'甲乙丙'[j-1]:'組別')+text(57+j*82,112,j?v[j-1]:'票數'));break}
+ case 'chart':{
+  const line=['line','graph'].includes(o),ox=50,base=132,x=j=>ox+86*j,y=n=>base-102*n/Math.max(a,b,c);
+  g=P('M50 15V132H335',dark,2)+label(34,139,0);
+  if(line)g+=P('M'+(o==='graph'?'50 132L':'')+[a,b,c].map((n,j)=>x(j+1)+' '+y(n)).join('L'),blue,3);
+  for(let j=1;j<=3;j++){
+   const n=+v[j-1],X=x(j),Y=y(n);
+   g+=(line?dot(X,Y,6):box(X-21,Y,42,base-Y,j===2?sun:ice,ink,3))+label(X,Y-8,n)+label(X,155,!o||o==='line'?'甲乙丙'[j-1]:j)
+  }
+  if(h&&o==='graph')g+=mark(ox,base,9);else if(h)g+=dash(ox,y(b),x(2),y(b));break}
+ case 'expr':{
+  const X=j=>54+63*j,start=X(o&&+v[5]===1?2:0);
+  g=box(start-27,39,180,78,'#fff2cc','#d49727',14)+all(5,j=>text(X(j),87,v[j],dark,23))+text(start+63,144,'先算這裡',orange);
+  if(+v[5]===0)g+=text(28,87,'(',orange,24)+text(207,87,')',orange,24);
+  break}
+ case 'lines':g=u==='parallel'?P('M52 100L277 25M80 145L305 70',sea,7)+dash(139,71,155,120):L(60,84,300,84,sea,7)+L(175,15,175,152,blue,7)+P('M175 61h23v23',orange,3);break;
+ case 'triangle':{
+  if(u==='iso')g=polygon([[108,129],[180,33],[252,129]])+L(133,74,153,89,ink,3)+L(226,74,206,89,ink,3)+text(101,71,5)+text(255,71,'？')+text(180,154,6);
+  else if(u==='twin')g=dash(16,32,344,32)+dash(16,134,344,134)+polygon([[22,134],[54,32],[158,134]])+polygon([[201,134],[310,32],[337,134]],sun);
+  else{
+   const x=u==='para'?60:68,X=x+224,p=x+56,q=u==='trap'?p+112:p+224;
+   g=polygon([[x,128],[p,44],...(u==='tri'?[]:[[q,44]]),[X,128]])+dash(p,44,p,128)+P('M'+p+' 113h15v15',ink,2)+text(p+36,95,'高 3')+text(x+112,153,'底 8')+(u==='trap'?text(p+56,29,'上底 4'):'');
+   if(h&&u==='tri')g+=P('M'+p+' 44h224l-56 84',orange,2,'none','stroke-dasharray="5 4"')
+  }break}
+ case 'cube':{
+  const S=24,H=22,gap=o==='gap'?17:0;
+  const pos=(x,y,z)=>[180-(a*S+b*11)/2+x*S+y*11,146-y*8-z*H];
+  for(let k=0;k<c;k++)for(let j=b-1;j>=0;j--)for(let i=0;i<a;i++){
+   const pt=(x,y,z)=>{const p=pos(i+x,j+y,k+z);p[1]-=gap*k;return p};
+   const cube=(arr,col)=>polygon(arr.map(([x,y,z])=>pt(x,y,z)),col,ink,1.3);
+   g+=cube([[0,0,1],[1,0,1],[1,1,1],[0,1,1]],'#b9eade')+cube([[1,0,1],[1,1,1],[1,1,0],[1,0,0]],'#86b6cf')+cube([[0,0,0],[1,0,0],[1,0,1],[0,0,1]],k%2?sky:sun)
+  }
+  g+=text(49,81,c+' 層')+label(297,82,'每層')+text(297,107,a+' × '+b);break}
+ case 'grow':{
+  const S=38;
+  g=cells(85-a*S/2,83-a*S/2,a,a,S,S,()=>ice)+arrow(156,83,203,83)+cells(273-b*S/2,83-b*S/2,b,b,S,S,()=>sun);break}
+ case 'mirror':{
+  g=cells(30,25,10,4,30,30,()=>paper)+L(179.5,10,179.5,158,orange,3)+dot(180-30*a,85,9,blue)+(b?dot(180+30*b,85,9,blue):text(274,94,'？',orange,24));
+  if(h)g+=dash(30,85,330,85);break}
+ case 'tree':{
+  g=P('M150 40L72 83M150 40L226 83M226 83L173 139M226 83L281 139',ink,3)+call(150,30,u)+call(72,83,w)+call(226,83,z)+call(173,139,o)+call(281,139,t);break}
+ case 'pie':{
+  const x=178,y=84,r=65,end=polar(x,y,r,a-90),arc='M178 19A65 65 0 0 1 '+pts(end);
+  g=C(x,y,r,a===360&&w==='area'?ice:paper,sea,w==='rim'?6:2.5);
+  if(a<360){
+   g+=P(arc+'L178 84Z',w==='border'?orange:sea,w==='border'?4:2,ice);
+   if(w==='angle')g+=all(6,j=>L(x,y,...polar(x,y,r,j*60-90),ink,1.5));
+   if(w==='arc'||w==='border')g+=P(arc,orange,6);
+   if(w==='border')g+=text(279,67,'半徑 4');
+   if(w==='area'&&a===120)g+=text(281,62,'120°');
+   if(a===90&&w!=='border')g+=P('M178 68h16v16',ink,2);
+  }else{
+   if(w==='rim'||w==='radius')g+=L(x-r,y,x+r,y,ink,3);
+   if(w==='radius'||w==='area')g+=L(x,y,x+r,y,orange,4)+text(215,73,'5',orange);
+   if(w==='rim')g+=label(x,70,'直徑 10')
+  }
+  g+=C(x,y,4,ink);break}
+ case 'cylinder':g=P('M103 39V132A77 23 0 0 0 257 132V39',ink,2,sky)+'<ellipse cx="180" cy="39" rx="77" ry="23" fill="'+ice+'" stroke="'+ink+'" stroke-width="2"/>'+L(180,39,257,39,orange,3)+label(209,33,'3')+dash(281,39,281,132)+text(308,92,'高 4');break;
+ case 'net':{
+  const face=(x,y,W,H,col,s)=>box(x,y,W,H,col,ink,0)+text(x+W/2,y+H/2+6,s,dark,16);
+  g=face(83,14,84,56,ice,'3 × 2')+face(83,98,84,56,ice,'3 × 2')+face(83,70,84,28,sun,'3 × 1')+face(167,70,56,28,sky,'2 × 1')+face(223,70,84,28,sun,'3 × 1')+face(27,70,56,28,sky,'2 × 1');break}
+ default:throw Error('Missing diagram '+type)
+ }
+ return g
+}
+
+// Diagram descriptions are also the textual handoff for a child's own AI question.
+function altUse923(spec){
+ const [type,x,y,z,w,f,t]=spec.split(' '),a=+x,b=+y;
+ switch(type){
+ case 'fruit':return '圖中有 '+x+' 顆紅蘋果'+(b?'和 '+y+' 顆綠蘋果':'')+'。';
+ case 'spot':return '一排共有 '+a+' 格，星星左邊有 '+(b-1)+' 格，從'+(z?'右':'左')+'邊數。';
+ case 'pair':return '上排 '+a+' 個人，下排 '+b+' 顆球。';
+ case 'spread':return '兩排各有 '+a+' 顆珠子，下面排得比較開。';
+ case 'pairSum':return '上面是 '+x+' ＋ '+y+'，下面是 '+z+' ＋ '+w+'。';
+ case 'take':return '一排有 '+x+' 顆，其中 '+y+' 顆打叉。';
+ case 'place':return '位值表從左到右是 '+x.split('').join('、')+'。';
+ case 'big':return '從個位起每四位一級，由左到右是 '+[x,y,z].filter(Boolean).join('、')+'。';
+ case 'part':return '整條是 '+a+'，已知部分是 '+b+'，另一部分標問號。';
+ case 'grid':case 'garden':return '每排 '+x+' 格，有 '+y+' 排。'+(type==='grid'?'塗了 '+z+' 格。':z==='edge'?'外框用紅線標出。':'');
+ case 'overlap':return '橫向 '+x+' 欄取 '+y+' 欄，直向 '+z+' 排取 '+w+' 排。';
+ case 'offset':case 'bars':return '上排甲有 '+x+' 格，下排乙有 '+y+' 格。'+(type==='offset'?'左端沒有對齊。':'');
+ case 'towers':return '左塔有 '+x+' 層，右塔有 '+y+' 層。';
+ case 'groups':return x+' 個框，每框 '+y+' 顆。'+(z?'框外還有 '+z+' 顆。':'');
+ case 'scale':return (z?'左邊空盒，右邊石子。':'左邊 '+x+' 顆，右邊 '+y+' 顆。')+(a===b?'天平平衡。':a>b?'左盤低。':'右盤低。');
+ case 'money':return x+' 枚十元和 '+y+' 枚一元。';
+ case 'jump':return '從 '+z+' 往右跳，每步 '+(f||1)+' 格，共 '+((+w-Number(z))/(+f||1))+' 步。';
+ case 'near':return '數線兩端是 '+x+' 和 '+y+'，標記在 '+(z==='0.333333'?'三分之一':z)+'。';
+ case 'ruler':return '尺上兩端對著 '+x+' 和 '+y+' 公分。';
+ case 'mm':return '從零開始，一公分再加四小格。每公分有十小格。';
+ case 'tracks':return '上排每 '+x+' 格做記號，下排每 '+y+' 格做記號。';
+ case 'clock':return '短針'+(b?'在 '+x+' 和 '+(a%12+1)+' 之間':'指著 '+x)+'，長針指著 '+(b/5||12)+'。';
+ case 'dates':return '今天是 '+x+' 日，左右各列兩天。';
+ case 'week':return '月曆第一排是 8 到 14 日，第二排是 15 到 21 日。';
+ case 'shapes':return [x,y,z].map((j,k)=>'甲乙丙'[k]+'是'+['圓形','','','三角形','正方形','五邊形','六邊形','球','長方形'][j]).join('，')+'。';
+ case 'flow':return [x,y,z].join('，再')+'。';
+ case 'frac':return '一條平分 '+x+' 格，塗 '+y+' 格。'+(+z?'另一條平分 '+z+' 格，塗 '+w+' 格。':f?'另有 '+f+' 格橘色。':'');
+ case 'jug':return '量杯刻度每格 250 毫升，'+(b?'放入石頭前是 '+y+' 毫升，':'')+'現在讀到 '+x+' 毫升。';
+ case 'angle':return '從'+(y?'左':'右')+'邊開始，張開 '+(a/30)+' 個 30 度。';
+ case 'table':case 'chart':return '從左到右，三個數值是 '+[x,y,z].join('、')+'。';
+ case 'expr':return (t==='0'?'（'+x+y+z+'）':x+y+z)+w+f+'。';
+ case 'lines':return x==='cross'?'交點旁有小方角。':'兩條線一直保持相同距離。';
+ case 'triangle':return x==='iso'?'兩斜邊都有相同記號，底邊長 6。':x==='twin'?'兩個三角形在同一對平行線之間。':'底邊 8，高 3。';
+ case 'cube':return '底面每排 '+x+' 個，一層 '+y+' 排，共 '+z+' 層。';
+ case 'grow':return '左圖每邊 '+x+' 格，右圖每邊 '+y+' 格。';
+ case 'mirror':return '左點離軸 '+x+' 格，'+(b?'右點離軸 '+y+' 格。':'右邊是問號。');
+ case 'tree':return '18 拆成 2 和 9，9 拆成 3 和 3。';
+ case 'pie':return a===360?(y==='rim'?'直徑 10，外圈加粗。':'半徑是 5。'):'扇形占整個圓的 '+(360/a)+' 分之一。';
+ case 'cylinder':return '圓柱底面半徑 3，高 4。';
+ case 'net':return '三對面，邊長分別是 3 和 2、3 和 1、2 和 1。'
+ }
+}
+function useState923(){
+ const s=get();s.uses923??={};
+ return s.uses923[s.m]??={choice:-1,hint:false,idea:''}
+}
+function useRow923(){return uses923[guide5.i][get().m]}
+function readUse923(){
+ if(get().use923==='compare')return compareText923();
+ const s=useState923(),[spec,q,choices,hint,why]=useRow923();
+ return [entry(guide5.i,get().m)[0],q,altUse923(spec),s.choice===0?why:choices.join('，或是 '),s.choice!==0&&s.hint?hint:''].filter(Boolean).join('。').replace(/。+/g,'。').replace(/(\d+)[／/](\d+)/g,'$2 分之 $1')
+}
+function openView923(use){
+ stop();stop681();get().use923=use;paintUse923();
+ $('lab991').scrollIntoView({block:'start'})
+}
+function paintUse923(){
+ const s=get(),i=guide5.i,m=s.m,show=!!s.use923;
+ const root=$('lab991'),host=$('use923');
+ root.classList.toggle('using923',show);
+ $('concept923').setAttribute('aria-pressed',String(!show));
+ $('application923').setAttribute('aria-pressed',String(s.use923===true));
+ $('side923').setAttribute('aria-pressed',String(s.use923==='compare'));
+ host.hidden=!show;
+ if(i>=21&&i<45)$('meaning994').innerHTML='<b>'+esc(entry(i,m)[0])+'</b>　'+esc(middle923[i-21][m]);
+ if(!show)return;
+ if(s.use923==='compare')return compareView923();
+ const state=useState923(),[spec,q,options,hint,why]=useRow923(),label=entry(i,m)[0];
+ const tabs=table[slot996(i)];
+ const btn=(name,js,attrs='')=>action(name,js,attrs);
+ const order=[0,1,2].map(j=>(j+i*2+m+1)%3);
+ const ok=state.choice===0,bad=state.choice>0;
+ const nav=tabs.length>1?'<div class="useTabs923">'+tabs.map((row,j)=>btn(row[0],'toggle('+j+')','aria-pressed="'+(j===m)+'"')).join('')+'</div>':'';
+ host.innerHTML=nav+'<div class="pair923"><div class="paper923"><div class="head923"><b>'+esc(label)+'</b>'+btn('聽題目','listen()','class="lite991"')+'</div>'+
+ '<h3 id="story923">'+esc(q)+'</h3><div id="pic923"><svg viewBox="0 0 360 170" role="img" aria-label="'+esc(altUse923(spec))+'">'+draw923(spec,state.hint||ok)+'</svg></div>'+
+ '<div class="assist923">'+btn('放大看圖','enlarge923()','class="lite991"')+btn(state.hint?'收起提示':'給我提示','try923(-2)','class="lite991" aria-pressed="'+state.hint+'"')+'</div>'+
+ '<div id="tip923"'+(!state.hint?' hidden':'')+'>'+esc(hint)+'</div></div>'+
+ '<div class="respond923"><h3>看圖選一個</h3><div id="choices923">'+order.map((id,j)=>'<button type="button" data-answer923="'+j+'" onclick="atlas991.try923('+id+')" aria-pressed="'+(state.choice===id)+'" class="'+(state.choice===id?(ok?'correct923':'miss923'):'')+'"'+(ok?' disabled':'')+'><b>'+'ABC'[j]+'</b><span>'+esc(options[id])+'</span></button>').join('')+'</div>'+
+ '<div id="response923" role="status" class="'+(ok?'right923':'')+'">'+(ok?'答對了！'+esc(why):bad?'再試一次。'+(state.hint?'看看圖旁的提示。':'可以按「給我提示」。'):'')+'</div>'+
+ (ok?btn('再試一次','try923(-1)','class="lite991"'):'')+
+ '<div class="askUse923"><label for="myUse923">想請 AI 怎麼教你？</label><textarea rows="2" id="myUse923" oninput="atlas991.useIdea923(this.value)" placeholder="例如：我不知道要看哪裡，請在圖上指出來。">'+esc(state.idea)+'</textarea>'+
+ btn('用這個例子練提問','askUse923()')+'<small>帶入題目和圖的文字說明，不會自動送出。</small></div></div></div>';
+ zy961schedule()
+}
+function try923(v){
+ stop681();
+ const s=useState923();
+ if(v===-2)s.hint=!s.hint;
+ else{s.choice=v;s.hint=v>0}
+ paintUse923();
+ const target=v===-2?document.querySelector('#use923 .assist923 button:last-child'):v===-1?$('story923'):$('response923');
+ target.tabIndex=target.tagName==='BUTTON'?0:-1;
+ target.focus({preventScroll:true});target.scrollIntoView({block:'nearest'})
+}
+function enlarge923(which){
+ stop();stop681();
+ const src=which!=null?document.querySelectorAll('#comparePics923 svg')[which]:document.querySelector(get().use923?'#pic923 svg':'#scene991 svg');
+ const dialog=document.createElement('dialog');dialog.className='zoom923';
+ dialog.innerHTML='<div><strong>'+esc(entry(guide5.i,get().m)[0])+'</strong><button type="button">關閉</button></div><div class="wide923"></div><p>小螢幕可左右滑動看細節。</p>';
+ const clone=src.cloneNode(true);
+ clone.querySelectorAll('[id]').forEach(el=>{const id=el.id;el.id='zoom-'+id;clone.querySelectorAll('[fill]').forEach(x=>{if(x.getAttribute('fill')==='url(#'+id+')')x.setAttribute('fill','url(#zoom-'+id+')')})});
+ clone.querySelectorAll('[onclick]').forEach(n=>n.removeAttribute('onclick'));
+ dialog.querySelector('.wide923').append(clone);
+ dialog.querySelector('button').onclick=()=>dialog.close();
+ dialog.onclose=()=>dialog.remove();document.body.append(dialog);dialog.showModal()
+}
+function askUse923(){
+ stop();stop681();
+ const i=guide5.i,m=get().m,s=useState923(),[spec,q,choices]=useRow923();
+ const comparing=get().use923==='compare';
+ const problem=comparing?compareText923():'「'+entry(i,m)[0]+'」看圖練習。'+q+' '+altUse923(spec);
+ const support=(!comparing&&s.choice>=0?'我選了「'+choices[s.choice]+'」。':'')+(comparing?'請依照這兩次觀察畫出兩張圖，先讓我比較改變的地方。':'請依照文字重畫一張圖，先讓我指出關鍵的地方。')+'每次只問一個問題，先別公布答案。';
+ const old=flow970.read(),thought=comparing?'我想知道圖上改變的地方和數量有什麼關係。':s.idea.trim();
+ if(old&&old.i===i&&old.problem===problem&&old.support===support&&old.thought===thought)flow970.state=old;
+ else{
+  if(!new981(i))return;
+  const next=flow970.state;Object.assign(next,{problem,thought,support});
+  const coach=coach990(next);
+  if(coach.mode===2)coach.own=thought;
+  else coach.stuck=thought;
+  mark981(next,'詞語圖解')
+ }
+ backPending343=backCapture343();flow970.save();start990()
+}
+
 function get(){return guide5.v991??=setup(guide5.i)}
-function scene(){
- const s=get(),i=guide5.i;
+function scene(){return snapshot923(get())}
+function snapshot923(s){
+ const i=guide5.i;
  return scenes[slot996(i)](s.n,s.k,i===25?s.d:i===29?s.turned:i>=32||junior2(i)?s.m:!!s.m)
 }
 function description(){
+ if(get().use923)return readUse923();
  const s=get(),[pic,q,notes,formula,,steps]=scene();
  const read=String(s.k===2?formula:steps?.[s.k]??stageLine(guide5.i,s,formula)).replace(/(\d+)／(\d+)/g,'$2 分之 $1').replace(/≈/g,'大約等於').replace(/°/g,'度').replace(/＜/g,'小於').replace(/＞/g,'大於');
  const v=entry(guide5.i,s.m);
@@ -7101,6 +7637,7 @@ function quiz([q,yes,no,why]){
  $('result991').textContent=s.answer<0?'':(s.answer===order?'答對了！':'再看一眼。')+why;
 }
 function paint(drag=false){
+ paintUse923();
  $('scene991').classList.toggle('drag991',drag);
  const s=get(),i=guide5.i,[pic,q,notes,formula,test,steps]=scene(),[label,,start,min,hi,step,name,unit]=entry(i,s.m);
  const max=i===25?s.d:hi;
@@ -7150,14 +7687,17 @@ function layout(){
  const opts=i===25?[[4,'切 4 份'],[6,'切 6 份'],[8,'切 8 份']]:i===29?[[1,'左右翻轉']]:table[slot996(i)].length<2?[]:table[slot996(i)].map((e,m)=>[m,e[0]]);
  return `<section class="guided5" id="lab991" data-grade="${r[0]}">
   <div class="top991"><div><small>${gradeName4(i)} · 看懂 2／8</small><h2>${esc(r[1])}</h2></div>${action('找詞語','list()','class="lite991"')}</div>
+  <div class="switch923" role="group" aria-label="選擇看圖方式">${action('看概念','openView923(false)','id="concept923"')}${action('看用法','openView923(true)','id="application923"')}${action('比一比',"openView923('compare')",'id="side923"')}</div>
+  <div hidden id="use923"></div>
   <div class="spread991">
    <div class="visual991">
     <div class="cap991">${junior2(i)?'':'<strong>'+labels[slot996(i)]+'</strong>'}<div id="types991">${opts.map(([m,t])=>action(t,'toggle('+m+')','data-option="'+m+'"')).join('')}</div></div>
-    ${i>=45||junior2(i)?'<div id="meaning994"></div>':''}
+    <div id="meaning994"></div>
     <p id="story991"></p>
     <div id="scene991"></div><div id="formula991"></div>${i>=45||junior2(i)?'<div id="touch993" role="status"></div>':''}
     <div class="desc991"><div id="stages991" role="group" aria-label="選擇圖解步驟">${['1','2','3'].map((t,j)=>action(t,'move('+j+')')).join('')}</div>
     <p id="detail991" aria-live="polite"></p></div>
+    ${action('放大看圖','enlarge923()','id="zoomConcept923"')}
     <div class="tools991">${action('▶ 播放','play()','id="play991"')}${action(junior2(i)?'聽圖':'聽解說','listen()','class="lite991"')}${action('重設','reset()','class="lite991"')}</div>
    </div>
    <div class="activity991">
@@ -7239,7 +7779,7 @@ function matches(i,q){
 }
 function open(i,direct,pick,original,term912){
  const q=term912??($('lsearch')?.value||''),word=term912??words921[original]?.[1]??(junior2(i)?words2(i):picks4[i-32])?.[pick]??(junior2(i)||i>=45?q.normalize('NFKC').replace(/\s/g,''):q.trim()).toLowerCase();
- const m=word?Math.max(0,matches(i,word)):0;
+ const m=i>=21&&i<32&&Number.isInteger(pick)?pick:word?Math.max(0,matches(i,word)):0;
  const v=setup(i,m,0);v.query=q;
  if(['分組','百位','刻度','十分位'].includes(word))v.k=1;
  const target=concepts[slot996(i)][m].indexOf(word);
@@ -7297,8 +7837,8 @@ function find(q){
   const m=matches(i,query);
   if(query&&m<0&&!(junior2(i)||i>=32?[r[1],r[3]]:r.slice(1)).join(' ').toLowerCase().includes(query))return '';
 
-  if(junior2(i)||i>=32){
-   const shortcuts=(junior2(i)?words2(i):picks4[i-32]).map((name,j)=>action(name,'open('+i+',true,'+j+')',junior2(i)||i>=45?'class="'+(special94(i,j)?'challenge994 ':'')+(query&&j===m?'match994':'')+'"':'')).join('');
+  if(illustrated(i)){
+   const shortcuts=(junior2(i)?words2(i):i<32?table[slot996(i)].map(e=>e[0]):picks4[i-32]).map((name,j)=>action(name,'open('+i+',true,'+j+')',junior2(i)||i>=45?'class="'+(special94(i,j)?'challenge994 ':'')+(query&&j===m?'match994':'')+'"':'')).join('');
    return `<div class="item991 card992" id="unit992-${i}"><button class="title991" onclick="atlas991.open(${i},false)">${junior2(i)?juniorIcon2(i):''}<b>${esc(r[1])}</b></button>${action('▶ 看懂','open('+i+',true)')}<div class="picks992" role="group" aria-label="${esc(r[1])}的圖解">${shortcuts}</div>${first997(i)?oldWords997(i,query):''}</div>`
   }
   return `<div class="item991"><button class="title991" onclick="atlas991.open(${i},false)"><b>${r[0]}年級｜${esc(r[1])}</b><small>${esc(r[3])}</small></button>${action('▶ 看懂','open('+i+',true)')}</div>`
@@ -7311,7 +7851,7 @@ new MutationObserver(()=>{if(session&&!session.isConnected)stop()}).observe(app,
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&timer)freeze()});
 const terms912=()=>languageUnits.flatMap((r,i)=>table[slot996(i)].flatMap(([title,keys],m)=>
  [...new Set([title,...keys.split(' '),...concepts[slot996(i)][m]])].filter(t=>t&&t.length<14).map(t=>({t,i,g:+r[0],title}))));
-return {terms912,practice997:legacy997,question2,choose2,read2,ref5,swap5,illustrated,layout,paint,active,description,change,adjust,move,stop,reset,toggle,check,play,listen,note:v=>{get().reason=v;if($('hint996'))get().useSample=false;if($('hint996'))$('hint996').setAttribute('aria-pressed',String(v===$('hint996').textContent))},ask,open,list,find,scene}
+return {nudge923,openView923,enlarge923,askUse923,try923,useIdea923:v=>{useState923().idea=v},terms912,practice997:legacy997,question2,choose2,read2,ref5,swap5,illustrated,layout,paint,active,description,change,adjust,move,stop,reset,toggle,check,play,listen,note:v=>{get().reason=v;if($('hint996'))get().useSample=false;if($('hint996'))$('hint996').setAttribute('aria-pressed',String(v===$('hint996').textContent))},ask,open,list,find,scene}
 })();
 
 // Each step shares the same activity as the dictionary, AI studio and practice bank.
