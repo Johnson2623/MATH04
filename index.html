@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.16.4</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.16.5</title>
 <style>.aiActions9618{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:8px 0}.aiActions9618>button{margin:0;min-width:0;flex:1 1 auto}.aiActions9618>a{min-width:0;flex:1 1 auto;text-align:center;overflow-wrap:anywhere;line-height:1.4}@media(max-width:600px){.aiActions9618{gap:5px}.aiActions9618>button,.aiActions9618>a{font-size:14px;padding:8px 4px}}</style><style>*{box-sizing:border-box}body{margin:0;background:#f0f5fa;color:#18334a;font:18px/1.65 system-ui,sans-serif}header{background:#164e63;color:white;padding:20px}header h1{margin:0;font-size:26px}main{max-width:1100px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}button,select,input,textarea{font:inherit;border-radius:10px;padding:10px;border:1px solid #a7c0cc}button{background:#087e8b;color:white;border:0;cursor:pointer}button.secondary{background:#e1edf4;color:#173b52}button:focus-visible{outline:3px solid orange}button:disabled{opacity:.5}section,.panel{background:white;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px #1232}h2,h3{line-height:1.3}label{display:block;margin:12px 0 4px;font-weight:bold}textarea,input,select{width:100%;background:white;color:#18334a}textarea{min-height:90px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.grid button{min-height:65px}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.note{color:#496579;font-size:15px}.visual{padding:15px;background:#eef8fc;border-radius:12px;overflow:auto}.dots{display:flex;flex-wrap:wrap;gap:6px}.dot{display:inline-block;width:25px;height:25px;background:#38a3a5;border-radius:50%}.bar{height:28px;background:#60a5fa;border-radius:5px;margin:8px 0;color:#102a43;text-align:center}.bad{color:#a33}.good{color:#08745c}progress{width:100%}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;font:inherit} @media(max-width:600px){main{padding:10px}section{padding:14px}header h1{font-size:21px}body{font-size:17px}}body[data-grade=low],body[data-grade=mid]{font-size:inherit}.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#e1edf4;color:#173b52;min-height:54px}.kidgrid button{min-height:100px;font-size:1.2em}button{min-height:48px}section button{margin:4px}body[data-grade=low] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){main{padding:8px}section{padding:14px}.kidgrid button{min-height:90px}} input[type=checkbox],input[type=radio]{width:auto;min-width:20px;min-height:20px;vertical-align:middle;margin-right:8px}button{touch-action:manipulation;overflow-wrap:anywhere}textarea{font-size:inherit} .kidgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kidgrid small{display:block;font-size:.68em;font-weight:normal;margin-top:5px}.step64{color:#164e63;font-weight:bold}.summary64{background:#eef8fc;padding:12px;border-radius:12px}details summary{cursor:pointer;padding:10px 0}body[data-grade=low] .choice{font-size:1.05em} @media(max-width:480px){.kidgrid button{font-size:1em;padding:8px}nav button{font-size:.8em}section{overflow-wrap:anywhere}} .study680{border:1px solid #b5cbd6;border-radius:12px;padding:12px;margin:12px 0}.study680 button{display:block;width:calc(100% - 8px);text-align:left}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #087e8b;outline-offset:2px}
 .voice681,.voice681settings{position:fixed;bottom:12px;right:12px;z-index:9999;background:#fff;color:#163747;border:2px solid #16818a;border-radius:14px;padding:12px;max-width:min(420px,94vw);box-shadow:0 4px 20px #0003}.voice681settings{bottom:120px;max-height:70vh;overflow:auto}.voice681settings label{display:block;margin:8px 0}.voice681settings input[type=checkbox]{width:auto}.voice681 button,.voice681settings button{margin:3px}.voice681 p{margin:6px 0}
 .flow86 .card{border:1px solid #b9d5dd;border-radius:12px;padding:14px;margin:12px 0}.flow86 button{margin:4px;min-height:44px}.flow86 h3{margin:0 0 8px}@media(max-width:600px){.flow86 button{width:100%;margin:4px 0}}
@@ -566,9 +566,20 @@ body:has(#walk912) #nav {margin:0 0 5px}
 #walk912 #out916{background:#f6fafc;font-size:17px;line-height:1.6}
 #walk912 button[data-act="copy916"]:disabled{background:#dce6e9;color:#465d66;border-color:#c5d3d8;cursor:default;opacity:1}
 #walk912 a.open916{color:#00645d;border-color:#68a69f}
-</style></head><body><header><h1>🌱 AI 數學小老師 v9.16.4</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
+#walk912 .handoff913{margin:12px 0;background:#eff8f6;border:1px solid #bcddd6}
+#walk912 .handoff913 h3,#walk912 .step9165{display:flex;align-items:center;gap:9px;color:#115756;font-size:19px;line-height:1.45}
+#walk912 .step9165{margin:18px 0 8px}
+#walk912 .num9165{flex:none;display:grid;place-items:center;border-radius:50%;background:#006f66;color:#fff;font:700 17px/1 system-ui;width:30px;height:30px}
+#walk912 .handoff913 .primary{margin:8px 0}
+#walk912 .handoff913 textarea,#walk912 .rescue9165 textarea{font-size:17px;line-height:1.5}
+#walk912 .rescue9165{background:#fff8e9;border:1px solid #eed9ac;border-radius:14px;padding:10px 14px;margin:12px 0}
+#walk912 .rescue9165 b{color:#724412}
+#walk912 .rescue9165 button{margin-bottom:2px}
+#walk912 .rescue9165 summary,#walk912 .handoff913 summary{padding:8px 0}
+#walk912 .rescue9165 details{margin:6px 0 0;padding:0}
+</style></head><body><header><h1>🌱 AI 數學小老師 v9.16.5</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
 'use strict';
-// v9.16.4 • All learning records share one storage policy. Voice files/preferences stay separate.
+// v9.16.5 • All learning records share one storage policy. Voice files/preferences stay separate.
 const schoolStore = (() => {
   const modeKey = 'math-v980-device', memory = new Map();
   let personal = false, failed = false;
@@ -3265,7 +3276,7 @@ function sync9613(){gradeSelect9613.value=String(grade);followGrade911()}
 const set9613=setGradeKid;setGradeKid=function(g){set9613(Number(g));sync9613();zy961apply()};gradeSelect9613.addEventListener('change',()=>setGradeKid(gradeSelect9613.value));
 const restore9613=backRestore343;backRestore343=function(s){restore9613(s);sync9613();zy961apply()};
 sync9613();zy961apply();
-// v9.16.4: state-based student learning route; legacy tools remain accessible.
+// v9.16.5: state-based student learning route; legacy tools remain accessible.
 const legacy970=hub60, home970base=kidHome, key970='math-session970';
 const strategies980=['請畫圖給我看','請說簡單一點','為什麼這樣算','一次問我一題'];
 // One per-grade activity and one reversible previous activity. No image bytes or file names in storage.
@@ -6932,7 +6943,7 @@ function refresh(s,delay){
    r.copy=!!(navigator.clipboard?.write&&window.ClipboardItem&&(!ClipboardItem.supports||ClipboardItem.supports('image/png')));
    $('transfer913').querySelector('[data-card="share"]').hidden=!r.share;
    $('transfer913').querySelector('[data-card="copy"]').hidden=!r.copy;
-   $('support913').textContent=r.share?'分享時，請大人選擇接收圖片的 App。':'若無法直接分享，請下載 PNG，再請大人附圖。';
+   $('support913').textContent='先把圖片放進對話框，先別送出。貼好圖片，再複製下面的指令。';
    img.src=r.url;img.hidden=false;img.alt='提問卡預覽。'+text;
    zoom.disabled=false;$('zoomLabel913').textContent='放大檢查';
    $('check913').disabled=false;
@@ -6952,7 +6963,16 @@ function zoomCard(r){
  close.onclick=()=>d.close();d.onclose=()=>d.remove();document.body.append(d);d.showModal()
 }
 async function perform(action){
- if(action==='intro'){await copySafe64('intro913','introMsg913',$('intro913').value);return}
+ if(action==='intro'||action==='rescue9165'){
+  const retry=action==='rescue9165';
+  const box=$(retry?'rescueText9165':'intro913'),status=$(retry?'rescueMsg9165':'introMsg913');
+  const value=box.value;
+  const ok=await copySafe64(box.id,status.id,value);
+  if(!status.isConnected)return;
+  if(value!==box.value)status.textContent='已換 AI，請重新複製。';
+  else if(ok)status.textContent=retry?'已複製。請貼回原來的對話，不用再傳圖片。':'已複製。請貼到有題目圖片的對話，檢查後再送出。';
+  return
+ }
  const r=active;if(!r||!r.blob||!live(r))return;
  if(action==='zoom'){zoomCard(r);return}
  if(!$('check913').checked)return;
@@ -6963,10 +6983,10 @@ async function perform(action){
    message('已要求下載 '+r.name+'。若沒看到檔案，請放大圖片後長按儲存。')
   }else if(action==='copy'){
    await navigator.clipboard.write([new ClipboardItem({'image/png':r.blob})]);
-   if(live(r))message('已複製圖片。請大人貼進 AI 對話，再貼上互動指令後送出。')
+   if(live(r))message('已複製圖片。先貼到 AI 對話，再回這裡複製圖解指令。')
   }else if(action==='share'){
    await navigator.share({files:[r.file]});
-   if(live(r))message('請在接收圖片的 App 確認卡片，並由大人送出。')
+   if(live(r))message('請確認 AI 對話中有圖片，再回來複製圖解指令。')
   }
  }catch(e){
   if(live(r))message(e.name==='AbortError'?'已取消，卡片仍在這裡。':'這台裝置無法完成操作，請下載 PNG 或放大圖片後長按儲存。')
@@ -7552,16 +7572,30 @@ const send916=(()=>{
    fallback()+button('改問法','go','design','link')
  }
  function fallback(){return button('不能上傳圖片？改用文字','send916','text','switch916')}
- function guide(s,a){
+ function style9165(s,a){
   const rec=visual914.recommend(s,a);
-  const style=['','生活物品符號或圓點','彩色方格並加上文字標示','線段或刻度','簡單表格','每回合只呈現一步的'+rec][a.view914]||rec;
-  return '需要圖解時，在聊天中用文字、符號或表格表示「'+style+'」，只畫當前這一步。核對數量、方向、刻度與單位，未知處標「？」。'
+  return ['','生活物品符號或圓點','彩色方格並加上文字標示','線段或刻度','簡單表格','每回合只呈現一步的'+rec][a.view914]||rec;
  }
- function rules(s,a,card){
-  return [target(a)[2],card?'附件是我的題目與學習要求。請先讀題，不重畫卡片。看不清楚就問我。':'這次只有文字，不生成圖片或檔案。條件不夠就先問我缺少的資料，不要假設有附件。',
+ function guide(s,a){
+  return '需要圖解時，在聊天中用文字、符號或表格表示「'+style9165(s,a)+'」，只畫當前這一步。核對數量、方向、刻度與單位，未知處標「？」。'
+ }
+ function diagramPrompt(s,a,retry=false){
+  const first=retry?'請回到我先前上傳的原題，停止製作回應卡。從原題重新用簡圖教我。':'請看我上傳的題目圖片，用圖形一步一步帶我解題。';
+  const hint=['','把已知量和要求的量分開標示。','用方框或箭頭指出這一步要看的數字和符號。','核對起點、終點、每小格和單位。起點不一定是 0。','只標出題目給的邊、角和記號，不靠外觀猜數值。','先確認圖例、刻度和單位，再對照資料。','把數字和圖中的位置一一對應。'][a.kind913]||'';
+  return [first+'我是國小'+s.g+'年級學生，請用繁體中文和我對話。',
+   target(a)[0]==='Gemini'?'請留在 Gemini 的一般文字對話中，勿啟動圖片生成。':'請直接在聊天訊息中回答，不要產生圖片檔或文件。',
+   '圖片只提供題目和我的學習需求。不要模仿圖片的排版，不要製作回應卡、海報或學習單。'+(s.turns.length?'先處理我最後的追問。':''),
+   '若圖片看不清、題目有好幾題或資料不足，只問我一個確認問題，先停下來，不要猜。',
+   '題意清楚時，第一則回覆先畫一幅小圖，再問我一個短問題。只用對話內的文字、方塊、線條、箭頭或表格畫「'+style9165(s,a)+'」。需要對齊時用等寬文字。若不適合，改用符合題意的簡圖。',
+   hint+'只畫目前這一步，標示已知數量和單位，未知的地方用「？」。不要在刻度、圖例或算式中透露答案。',
+   '問完立即停下來等我回答，不代替我回答。答對再畫下一步，答錯只給一個小提示。最後讓我先算，再用圖幫我檢查。'
+  ].join('\n')
+ }
+ function rules(s,a){
+  return [target(a)[2],'這次只有文字，不生成圖片或檔案。條件不夠就先問我缺少的資料，不要假設有附件。',
    '用國小'+s.g+'年級能懂的繁體中文。'+(s.g<=2?'用短句，讓我指一指、數一數。':s.g<=4?'讓我用生活例子說明數量關係。':'讓我自己說明思路和理由。'),
    '第一則回覆只問一個簡短問題，問完立即停下來等我回答。之後每次只問一題，不代替我回答。答對就肯定並引導下一步，答錯只給一個小提示。不要先說答案，也別在圖或刻度上透露答案。',
-   !card&&a.plain916?'我只想用文字交談，請不要畫圖或製作表格。':guide(s,a)
+   a.plain916?'我只想用文字交談，請不要畫圖或製作表格。':guide(s,a)
   ].join('\n')
  }
  function description(s,a){return s.photoKey&&a.photo916===s.photoKey?(a.desc916||'').trim():''}
@@ -7574,7 +7608,7 @@ const send916=(()=>{
    .replaceAll('一次只問一題，等我試過再繼續。先別公布答案。','')
    .replace(/\n{3,}/g,'\n\n').trim();
   if(a.plain916)draft=draft.replaceAll('請畫圖，讓我自己想。','請只用文字引導我自己想。');
-  return [draft,more?'我從圖中讀到的題目或條件：'+more:'',s.turns.length?'請先處理最後一個追問。':'',rules(s,a,false)].filter(Boolean).join('\n\n')
+  return [draft,more?'我從圖中讀到的題目或條件：'+more:'',s.turns.length?'請先處理最後一個追問。':'',rules(s,a)].filter(Boolean).join('\n\n')
  }
  function ready(s,a){
   if(!s.draft.trim())return false;
@@ -7618,13 +7652,26 @@ const send916=(()=>{
    else if(ok)st.textContent='已複製文字，尚未送出。請貼到 '+target(a)[0]+'。'
   })
  }
- function forCard(s,a){
-  return '<div class="handoff913"><h3>請大人幫忙送出</h3>'+selectAI(a)+
-   note('先複製互動指令。在同一則訊息附上卡片，再貼上指令，檢查後送出。')+
-   '<div class="request914"><button data-card="intro">複製互動指令</button><details><summary>看看要貼的話</summary><textarea readonly id="intro913" aria-label="互動指令" rows="6">'+esc(rules(s,a,true))+'</textarea></details><div role="status" id="introMsg913"></div></div>'+
-   '<div id="link916">'+openAI(a)+'</div>'+lab915.request(s,a)+'</div>'
+ function rescue(s,a){
+  return '<div class="rescue9165"><b>AI 又做卡片了？</b>'+
+   note('把這句話貼回原來的對話，請它改用簡圖教你。')+
+   '<button data-card="rescue9165">複製「改用簡圖教我」</button>'+
+   '<div role="status" id="rescueMsg9165"></div>'+
+   '<details><summary>看看補問內容</summary><textarea readonly id="rescueText9165" aria-label="改用簡圖教我" rows="5">'+esc(diagramPrompt(s,a,true))+'</textarea></details></div>'
  }
- return {choose,guide,textReview,refresh,copy,forCard,fallback,rules,textPrompt,ready,advice,openAI}
+ function forCard(s,a){
+  return '<div class="handoff913"><h3><span class="num9165">2</span>貼上圖解指令</h3>'+
+   note('看到題目圖片後，複製下面的指令，貼到同一個對話框再送出。')+
+   '<button class="primary" data-card="intro">複製「用圖形教我解題」</button>'+
+   '<div role="status" id="introMsg913"></div>'+
+   '<details><summary>看看圖解指令</summary><textarea readonly id="intro913" aria-label="圖解教學指令" rows="7">'+esc(diagramPrompt(s,a))+'</textarea></details>'+
+   note('如果圖片已經送出了，就在同一段對話貼上指令。')+'</div>'+rescue(s,a)
+ }
+ function attach(s,a){
+  return '<h3 class="step9165"><span class="num9165">1</span>先附上題目圖片</h3>'+selectAI(a)+card913.tools(s)+
+   '<div id="link916">'+openAI(a)+'</div>'+note('請使用一般對話，先不要選「生成圖片」。')
+ }
+ return {choose,guide,textReview,refresh,copy,forCard,attach,rescue,diagramPrompt,fallback,openAI}
 })();
 function design(s,a){
  const more=help.map((t,i)=>option(t,'help',i,a.plan===t));
@@ -7683,15 +7730,16 @@ function imageReview916(s,a){
  send916.fallback()+card913.panel(s)+
  '<details id="edit912"><summary>修改卡片文字</summary>'+field('draft','改完會自動更新卡片','',false,6,false)+'</details>'+
  row(button('🔊 聽提問','read','draft')+button('改問法','go','design')+button(s.photoKey?'改照片':'加照片','go','input'))+
- card913.tools(s)+
+ send916.attach(s,a)+send916.forCard(s,a)+
  '<details id="separate913"><summary>分開傳送文字與原題</summary>'+
  (s.photoKey&&pics981.has(s.photoKey)?topic(s,true)+downloadPhoto(s)+note('只複製文字時，請另外附上處理好的題目照片。'):'')+
  button('複製完整文字','copy')+'<div id="copyStatus912" role="status"></div></details>'+
- send916.forCard(s,a)
+ lab915.request(s,a)
 }
 
 function reply(s,a){
  return heading('AI 的回答幫到你了嗎？','回想 AI 怎麼說，選一個最像你的感覺。')+
+ (a.route916==='card'||(!a.route916&&s.draft)?send916.rescue(s,a):'')+
  button('互動圖解 · 貼上資料或自己畫','lab','','primary')+button('AI 沒有畫圖給我看','reply',5,'word')+visual914.checks(s,a)+
  '<div class="choices">'+['我完全看不懂','有一句不懂','講得太快','直接給了答案','我覺得 AI 可能說錯了'].map((t,i)=>button(t,'reply',i)).join('')+'</div>'+
  primary('我懂了，自己試試看','go','try')+(s.draft?button('回去看提問','go','review','link'):'')+history(s)
@@ -8036,7 +8084,8 @@ app.addEventListener('change',e=>{
     send916.refresh(s,a);
     const zone=$('link916');zone.innerHTML=send916.openAI(a)
    }else{
-    $('intro913').value=send916.rules(s,a,true);$('introMsg913').textContent='';
+    $('intro913').value=send916.diagramPrompt(s,a);$('introMsg913').textContent='';
+    $('rescueText9165').value=send916.diagramPrompt(s,a,true);$('rescueMsg9165').textContent='';
     $('link916').innerHTML=send916.openAI(a)
    }
   }
