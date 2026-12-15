@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.21.0</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.22.0</title>
 <style>.aiActions9618{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:8px 0}.aiActions9618>button{margin:0;min-width:0;flex:1 1 auto}.aiActions9618>a{min-width:0;flex:1 1 auto;text-align:center;overflow-wrap:anywhere;line-height:1.4}@media(max-width:600px){.aiActions9618{gap:5px}.aiActions9618>button,.aiActions9618>a{font-size:14px;padding:8px 4px}}</style><style>*{box-sizing:border-box}body{margin:0;background:#f0f5fa;color:#18334a;font:18px/1.65 system-ui,sans-serif}header{background:#164e63;color:white;padding:20px}header h1{margin:0;font-size:26px}main{max-width:1100px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}button,select,input,textarea{font:inherit;border-radius:10px;padding:10px;border:1px solid #a7c0cc}button{background:#087e8b;color:white;border:0;cursor:pointer}button.secondary{background:#e1edf4;color:#173b52}button:focus-visible{outline:3px solid orange}button:disabled{opacity:.5}section,.panel{background:white;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px #1232}h2,h3{line-height:1.3}label{display:block;margin:12px 0 4px;font-weight:bold}textarea,input,select{width:100%;background:white;color:#18334a}textarea{min-height:90px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.grid button{min-height:65px}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.note{color:#496579;font-size:15px}.visual{padding:15px;background:#eef8fc;border-radius:12px;overflow:auto}.dots{display:flex;flex-wrap:wrap;gap:6px}.dot{display:inline-block;width:25px;height:25px;background:#38a3a5;border-radius:50%}.bar{height:28px;background:#60a5fa;border-radius:5px;margin:8px 0;color:#102a43;text-align:center}.bad{color:#a33}.good{color:#08745c}progress{width:100%}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;font:inherit} @media(max-width:600px){main{padding:10px}section{padding:14px}header h1{font-size:21px}body{font-size:17px}}body[data-grade=low],body[data-grade=mid]{font-size:inherit}.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#e1edf4;color:#173b52;min-height:54px}.kidgrid button{min-height:100px;font-size:1.2em}button{min-height:48px}section button{margin:4px}body[data-grade=low] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){main{padding:8px}section{padding:14px}.kidgrid button{min-height:90px}} input[type=checkbox],input[type=radio]{width:auto;min-width:20px;min-height:20px;vertical-align:middle;margin-right:8px}button{touch-action:manipulation;overflow-wrap:anywhere}textarea{font-size:inherit} .kidgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kidgrid small{display:block;font-size:.68em;font-weight:normal;margin-top:5px}.step64{color:#164e63;font-weight:bold}.summary64{background:#eef8fc;padding:12px;border-radius:12px}details summary{cursor:pointer;padding:10px 0}body[data-grade=low] .choice{font-size:1.05em} @media(max-width:480px){.kidgrid button{font-size:1em;padding:8px}nav button{font-size:.8em}section{overflow-wrap:anywhere}} .study680{border:1px solid #b5cbd6;border-radius:12px;padding:12px;margin:12px 0}.study680 button{display:block;width:calc(100% - 8px);text-align:left}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #087e8b;outline-offset:2px}
 .voice681,.voice681settings{position:fixed;bottom:12px;right:12px;z-index:9999;background:#fff;color:#163747;border:2px solid #16818a;border-radius:14px;padding:12px;max-width:min(420px,94vw);box-shadow:0 4px 20px #0003}.voice681settings{bottom:120px;max-height:70vh;overflow:auto}.voice681settings label{display:block;margin:8px 0}.voice681settings input[type=checkbox]{width:auto}.voice681 button,.voice681settings button{margin:3px}.voice681 p{margin:6px 0}
 .flow86 .card{border:1px solid #b9d5dd;border-radius:12px;padding:14px;margin:12px 0}.flow86 button{margin:4px;min-height:44px}.flow86 h3{margin:0 0 8px}@media(max-width:600px){.flow86 button{width:100%;margin:4px 0}}
@@ -563,6 +563,7 @@ body:has(#walk912) #nav {margin:0 0 5px}
 #walk912 button.switch916{color:#184d74;background:#eff7ff;border-color:#b6d3e7;font-size:17px}
 #walk912 .safe916{display:flex;align-items:center;gap:10px;line-height:1.5;font-size:17px;padding:10px 4px}
 #walk912 #safe916{width:23px;height:23px;flex:none;accent-color:#00776d;margin:0}
+#walk912 #manual916:not(:empty){background:#fff2db;color:#773704;border-radius:12px;padding:10px;font-weight:700}
 #walk912 #out916{background:#f6fafc;font-size:17px;line-height:1.6}
 #walk912 button[data-act="copy916"]:disabled{background:#dce6e9;color:#465d66;border-color:#c5d3d8;cursor:default;opacity:1}
 #walk912 a.open916{color:#00645d;border-color:#68a69f}
@@ -856,9 +857,32 @@ body:has(#walk912) #mast917{display:block}
 #walk912 #gemViewer921{margin:8px 0 0;background:#fff}
 #walk912 #gemViewer921 summary{line-height:1.5;cursor:pointer}
 #walk912 #svgPic921 img{display:block;width:100%;background:white}
-</style></head><body><header id="mast917"><div class="shell917"><h1><svg xmlns="http://www.w3.org/2000/svg" width="100" height="85" viewBox="0 0 100 85" fill="none" stroke="#183956" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 30Q50 20 55 15" stroke-width="4"/><path d="M50 22Q31 26 30 8Q47 7 50 22Z" fill="#7bd473"/><path d="M51 19Q52 2 71 3Q70 22 51 19Z" fill="#a4e364"/><rect x="7" y="40" width="86" height="26" rx="9" fill="#20b8ac"/><rect x="13" y="24" width="74" height="55" rx="23" fill="#d3eaf4"/><path d="M15 47Q15 25 38 25H62Q85 25 85 47V52Q85 72 63 72H37Q15 72 15 52Z" stroke="none" fill="#fff"/><rect x="22" y="34" width="56" height="34" rx="15" fill="#1c415a"/><path d="M28 46Q30 40 37 40" stroke="#41607b" stroke-width="2.6"/><path d="M33 52Q36 44 40 52M60 52Q64 44 67 52M46 55Q50 61 54 55" stroke="#93ffee" stroke-width="2.7"/><path d="M30 57H35M65 57H70" stroke="#ff9e91" stroke-width="3"/></svg><span>AI 數學小老師</span></h1></div></header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details><footer class="end917">AI 數學小老師　v9.21.0</footer></main><script>
+#question922{margin:10px 0 2px}
+#question922 [hidden]{display:none!important}
+#question922 .tools922{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+#app #question922 button{padding:9px 6px;font-size:18px;line-height:1.4}
+#app #question922 button:disabled{background:#d8e5e3;color:#44605e;cursor:default;box-shadow:none}
+#app #question922 :is(#snap922,#pick922,#save922,#remove922){color:#114f56;background:white;border:1.5px solid #8fbfbb}
+#question922 label{display:block;font-weight:700;font-size:18px;margin:10px 0 5px;color:#163c52}
+#question922 textarea{display:block;box-sizing:border-box;background:white;border:1.5px solid #8bb9b3;border-radius:13px;color:#15394b;font:18px/1.55 system-ui,sans-serif;padding:10px;width:100%;resize:vertical}
+#img922{display:block;max-height:32vh;max-width:100%;margin:8px auto;background:white;border-radius:9px}
+#status922:not(:empty){font-size:17px;color:#174f5b;line-height:1.5;margin:6px 0}
+#app #question922 #start922{font-size:20px}
+#app #question922 :is(#edit922,#start922):enabled,.dlg912 #write922,.dlg912 #put922{background:#00776d;color:white;border-color:#00776d}
+.dlg912 #replace922{background:#e4f6ef;border-radius:14px;padding:11px;margin:8px 0}
+#replace922 label{font-weight:bold}
+#replace922 #change922{margin:5px 0}
+#replace922 small{display:block;font-size:16px}
+.dlg912 .zoom922{overflow:auto;max-height:45vh;overscroll-behavior:contain;padding:10px;margin:0 -10px}
+.dlg912 .zoom922 .stage912{margin:0 auto}
+.dlg912 .zoom922.enlarged .stage912{max-width:none;width:max-content}
+.dlg912 .zoom922.enlarged #canvas912{max-width:none;max-height:none;width:var(--wide922)}
+.dlg912 .zoom922.enlarged{border:2px solid #c1d8d9;padding:18px}
+.dlg912 #undoStep922:disabled{opacity:.55}
+
+</style></head><body><header id="mast917"><div class="shell917"><h1><svg xmlns="http://www.w3.org/2000/svg" width="100" height="85" viewBox="0 0 100 85" fill="none" stroke="#183956" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 30Q50 20 55 15" stroke-width="4"/><path d="M50 22Q31 26 30 8Q47 7 50 22Z" fill="#7bd473"/><path d="M51 19Q52 2 71 3Q70 22 51 19Z" fill="#a4e364"/><rect x="7" y="40" width="86" height="26" rx="9" fill="#20b8ac"/><rect x="13" y="24" width="74" height="55" rx="23" fill="#d3eaf4"/><path d="M15 47Q15 25 38 25H62Q85 25 85 47V52Q85 72 63 72H37Q15 72 15 52Z" stroke="none" fill="#fff"/><rect x="22" y="34" width="56" height="34" rx="15" fill="#1c415a"/><path d="M28 46Q30 40 37 40" stroke="#41607b" stroke-width="2.6"/><path d="M33 52Q36 44 40 52M60 52Q64 44 67 52M46 55Q50 61 54 55" stroke="#93ffee" stroke-width="2.7"/><path d="M30 57H35M65 57H70" stroke="#ff9e91" stroke-width="3"/></svg><span>AI 數學小老師</span></h1></div></header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details><footer class="end917">AI 數學小老師　v9.22.0</footer></main><script>
 'use strict';
-// v9.21.0 • All learning records share one storage policy. Voice files/preferences stay separate.
+// v9.22.0 • All learning records share one storage policy. Voice files/preferences stay separate.
 const schoolStore = (() => {
   const modeKey = 'math-v980-device', memory = new Map();
   let personal = false, failed = false;
@@ -3675,7 +3699,7 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('click',e=>{
  if(!read917.hidden&&!e.target.closest('#mast917,#settings681'))toggleRead917($('nav').querySelector('.prefs917'),false)
 });
-// v9.21.0: state-based student learning route; legacy tools remain accessible.
+// v9.22.0: state-based student learning route; legacy tools remain accessible.
 const legacy970=hub60, home970base=kidHome, key970='math-session970';
 const strategies980=['請畫圖給我看','請說簡單一點','為什麼這樣算','一次問我一題'];
 // One per-grade activity and one reversible previous activity. No image bytes or file names in storage.
@@ -3714,7 +3738,7 @@ function coach990(s){
  if(!words990(saved))saved.review=false;
  return saved
 }
-function start990(sample=false){
+function start990(sample=false,prepared=false){
  flow970.capture();
  if($('photo981')?.dataset.loading){guide980('照片正在讀取，請稍候。');return}
  if(sample){
@@ -3722,7 +3746,7 @@ function start990(sample=false){
    const [i,problem]=flow970.read()?.problem===examples990[idx][1]?transfer990[idx]:examples990[idx];
    if(!new981(i))return;
    flow970.state.problem=problem
- }else if(!$('flow970'))flow970.state=flow970.read()||newSession980(+grade);
+ }else if(!prepared&&!$('flow970'))flow970.state=flow970.read()||newSession980(+grade);
  const s=flow970.state;
  if(!hasTopic980(s)&&!s.draft){
    s.phase='find';flow970.render();guide980('先放入一道題目，也可以用例題練習。');
@@ -3906,11 +3930,113 @@ function next990(s){
  [['fast','太快給答案'],['stuck','還有不懂'],['try','我會試了']].map(([k,t])=>btn(t,'reflect990("'+k+'")',v===k?'':'secondary')).join('')+'</div>'+
  (msg?'<p class="cue990">'+msg+'</p>':'')+'</div>'
 }
+// Build a candidate question locally. Only commit the new session when the student starts.
+function hubQuestion922(s){
+ return '<div id="question922">'+
+  '<div class="tools922"><button type="button" id="snap922">📷 拍照</button><button type="button" id="pick922">🖼️ 選照片</button></div>'+
+  '<input hidden type="file" id="camera922" accept="image/*" capture="environment"><input hidden type="file" id="file922" accept="image/*">'+
+  '<div id="preview922" hidden><img id="img922" alt="準備練提問的題目圖片"><button type="button" id="edit922">裁切、改字或數字</button>'+
+  '<div class="tools922"><button type="button" id="save922" class="secondary">下載題目圖片</button><button type="button" id="remove922" class="secondary">移除圖片</button></div></div>'+
+  '<div id="status922" role="status"></div>'+
+  '<label for="problem922">我的題目或改題文字（選填）</label>'+
+  '<textarea rows="2" id="problem922" placeholder="例如：把 8 顆改成 12 顆，改問還剩幾顆？">'+esc(s?.problem||'')+'</textarea>'+
+  '<small id="hint922"></small><button type="button" id="start922">用這一題練提問</button></div>'
+}
+function mountQuestion922(s){
+ const root=$('question922'),img=$('img922'),status=$('status922'),field=$('problem922'),start=$('start922');
+ const original=pics981.get(s?.photoKey)||'',initial=field.value.trim();
+ let url=original,blob=null,loading=false,serial=0;
+ const existing=meaningful981(s)&&(hasTopic980(s)||s.draft);
+ const missing=!!s?.photoKey&&!original;
+ function update(){
+  const text=field.value.trim(),unchanged=!blob&&url===original&&text===initial;
+  $('preview922').hidden=!url;
+  start.disabled=loading||!(url||text||unchanged&&existing&&!missing);
+  for(const id of ['edit922','save922','remove922'])$(id).disabled=loading;
+  $('hint922').textContent=url?'圖片只留在本分頁。先遮住姓名。若文字和圖片不同，AI 會收到以文字為準的提醒。':
+   unchanged&&existing&&!missing?'可以沿用這一題，或選一張新照片。':'拍照或選照片後，可以裁切、修改數字和問句。也可以只打字。'
+ }
+ function release(){if(url&&url!==original)URL.revokeObjectURL(url)}
+ const observer=new MutationObserver(()=>{if(!root.isConnected){observer.disconnect();release()}});
+ observer.observe(app,{childList:true});
+ function display(file,src,message){
+  release();url=src;blob=file;img.src=url;loading=false;status.textContent=message;update()
+ }
+ function read(input){
+  const file=input.files?.[0];if(!file)return;
+  input.value='';
+  const ticket=++serial;
+  if(!validPhoto922(file)){loading=false;status.textContent='請選 15 MB 以內的照片，例如 JPG 或 PNG。';update();return}
+  loading=true;status.textContent='正在讀取圖片…';update();
+  const test=new Image(),src=URL.createObjectURL(file);
+  test.onload=()=>{
+   if(!root.isConnected||serial!==ticket){URL.revokeObjectURL(src);return}
+   if(initial&&field.value.trim()===initial)field.value='';
+   display(file,src,'想改題目嗎？按「裁切、改字或數字」，框住要換的地方。')
+  };
+  test.onerror=()=>{
+   URL.revokeObjectURL(src);if(!root.isConnected||serial!==ticket)return;
+   loading=false;status.textContent='讀不到照片，請換一張 JPG 或 PNG。';update()
+  };
+  test.src=src
+ }
+ for(const [b,f] of [['snap922','camera922'],['pick922','file922']]){
+  $(b).onclick=()=>$(f).click();$(f).onchange=e=>read(e.target)
+ }
+ $('remove922').onclick=()=>{
+  release();url='';blob=null;img.removeAttribute('src');status.textContent='已移除圖片。';update()
+ };
+ $('save922').onclick=()=>saveQuestion922(img,status);
+ $('edit922').onclick=()=>{
+  if(!img.naturalWidth){status.textContent='請等圖片顯示後再試一次。';return}
+  trail912.photoEditor(null,{img,apply:(file,save,replaced)=>{
+   const checkText=replaced&&!!field.value.trim();
+   display(file,URL.createObjectURL(file),checkText?'圖片已修改。請核對下方的改題文字，有舊數字也要一起改。':'已套用。請檢查圖上的數字、單位和問題。');
+   if(save)savePng920(file)
+  }})
+ };
+ field.oninput=update;
+ start.onclick=()=>{
+  if(start.disabled||loading)return;
+  const text=field.value.trim();
+  if(!blob&&url===original&&text===initial&&!missing){start990();return}
+  if(!url&&!text)return;
+  if(!new981())return;
+  const next=flow970.state;
+  next.problem=text;
+  if(text)mark981(next,'文字');
+  if(url){
+   if(blob){
+    next.photoKey=id981();pics981.set(next.photoKey,URL.createObjectURL(blob))
+   }else next.photoKey=s.photoKey;
+   next.photoPractice922=true;mark981(next,'照片')
+  }
+  start990(false,true)
+ };
+ if(url)img.src=url;
+ if(missing)status.textContent='上次的圖片已不在這個分頁。請重新選照片，或寫出完整題目。';
+ update()
+}
+function validPhoto922(file){
+ return /^image\/(jpeg|png|webp|gif|avif|heic|heif|bmp)$/i.test(file.type)&&file.size<=15000000
+}
+function saveQuestion922(img,status){
+ if(!img?.naturalWidth){status.textContent='等圖片讀好再試一次。';return}
+ const cv=document.createElement('canvas'),scale=Math.min(1,2400/Math.max(img.naturalWidth,img.naturalHeight));
+ cv.width=Math.max(1,Math.round(scale*img.naturalWidth));cv.height=Math.max(1,Math.round(scale*img.naturalHeight));
+ cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+ cv.toBlob(file=>{
+  if(!img.isConnected)return;
+  if(!file){status.textContent='無法下載，請換一張較小的圖片。';return}
+  savePng920(file);status.textContent='請在「下載」裡找 math-question.png。'
+ },'image/png')
+}
+
 function hubIntro990(s){
  const n=level990(+grade);
  return '<div class="intro990"><h3>自己設計 AI 問題</h3><p>'+['先比一比，再選句子。','這次試著自己接兩句。','試著不看提示，自己問！'][n]+'</p>'+
- (meaningful981(s)&&(hasTopic980(s)||s.draft)?btn('用這一題練提問','start990()'):'')+
- btn('用例題練提問','start990(true)',meaningful981(s)?'secondary':'')+
+ hubQuestion922(s)+
+ btn('用例題練提問','start990(true)','secondary')+
  '<small>下次開新題會從「'+modes990[n]+'」開始。隨時能換。</small></div>'
 }
 
@@ -4059,6 +4185,14 @@ function renderPhoto981(s){if(s.phase==='path'){trail912.showPhoto(s);return}
     p.textContent='照片只供預覽，沒有辨識或上傳。請由成人遮住個資後另外附圖。'
   }else p.textContent='這題曾附照片。照片沒有存檔，請重新選取，或把題目打出來。';
   box.append(p);
+  if((s.phase==='design'||s.phase==='ask')&&s.photoPractice922){
+    if(url){
+     p.textContent='先下載這張題圖。問 AI 時請附上圖片，再貼上提問。';
+     const save=document.createElement('button');save.textContent='下載題目圖片';save.id='download922';
+     save.onclick=()=>saveQuestion922(box.querySelector('img'),p);box.append(save)
+    }
+    box.insertAdjacentHTML('beforeend',btn('回去改題或換照片','hub970()','secondary'));return
+  }
   if(s.phase==='find')box.insertAdjacentHTML('beforeend',btn('移除照片','removePhoto981()','secondary'));
   else box.insertAdjacentHTML('beforeend',btn('回原題看照片或補選','enter981("find")','secondary'))
 }
@@ -4066,7 +4200,7 @@ function photo981(input){
   const file=input.files?.[0];if(!file)return;
   input.value='';
   const s=flow970.state,host=$('photo981');
-  if(!/^image\/(jpeg|png|webp|gif|avif|heic|heif|bmp)$/i.test(file.type)||file.size>15000000){
+  if(!validPhoto922(file)){
     guide980('請選 15 MB 以內的照片，例如 JPG 或 PNG。');return
   }
   const key=id981(),url=URL.createObjectURL(file),image=new Image();
@@ -4164,6 +4298,7 @@ function context980(s,student=!!s.coach?.last){
     s.i>=0?'單元：'+languageUnits[s.i][1]:student?'':'請先幫我確認這題要學什麼。',
     !student&&s.i>=0?'數量關係：'+rel66[s.i]:'',
     s.problem.trim()?'原題：'+s.problem:'',
+    s.photoPractice922&&s.photoKey&&s.problem.trim()?'請以我寫的條件、數字和問句為準，其餘資料看附圖。若改題後的條件不足或互相矛盾，先請我確認。':'',
     s.photoKey?'我會另外附上題目照片。請先讀出題意、數字和單位讓我確認。沒看到圖或看不清楚時請詢問，不要猜。':'',
     s.attempt.trim()?'我試過：'+s.attempt:'',
     s.answerText.trim()?'我的答案：'+s.answerText:'',
@@ -4334,7 +4469,8 @@ function hub970(){
     btn('AI 教過了，我還是不懂','enter981("reply")','secondary')+
     (meaningful981(s)?btn('開新題','flow970.start()','secondary'):'')+
     (old981()?btn('切換上一題','switch981()','secondary'):'')+
-    '<details><summary>全部原有學習工具與專業設定</summary>'+btn('開啟原有AI教室','legacy970()')+'</details></section>'
+    '<details><summary>全部原有學習工具與專業設定</summary>'+btn('開啟原有AI教室','legacy970()')+'</details></section>';
+  mountQuestion922(s)
 }
 function home981(){
   home970base();
@@ -7949,6 +8085,19 @@ const send916=(()=>{
  ];
  // A Gemini turn asks for exactly one rendering method. Never change the editable student draft.
  function gem(a){return target(a)===targets[1]&&!a.words920}
+ // Use these defaults on entry or teacher selection, never on draft edits or follow-ups.
+ function pairDefaults(a,enter=false){
+  if(a.route916==='pair'&&target(a)===targets[1]){
+   if(a.beforeGemPair9211&&!enter)return;
+   a.beforeGemPair9211??={plain:!!a.words920,mode:a.gemMode921||'auto'};
+   a.words920=false;
+   a.gemMode921='image'
+  }else if(a.beforeGemPair9211){
+   a.words920=a.beforeGemPair9211.plain;
+   a.gemMode921=a.beforeGemPair9211.mode;
+   delete a.beforeGemPair9211
+  }
+ }
  function gemPlan(s,a){
   const k=+a.kind913,v=+a.view914;
   const problem=s.draft?.match(/^原題：([^\n]*)/m)?.[1]??s.problem;
@@ -8143,34 +8292,65 @@ const send916=(()=>{
   return heading('我的文字提問','只複製文字，不用上傳圖片。')+selectAI(a)+notePhoto+example+
    (!photo&&needsPicture(s,a)?note('需要看原圖時，先補上圖中的條件。')+button('回去補題目','go','input','link'):'')+
    replyPicker920('how916',a.words920)+send916.gemPanel(s,a)+
-   '<label for="out916">要貼給 AI 的話</label><textarea id="out916" readonly rows="7">'+esc(textPrompt(s,a))+'</textarea>'+
+   '<label for="out916">要貼給 AI 的話</label><textarea id="out916" readonly rows="7" aria-describedby="manual916"></textarea>'+
+   '<div id="manual916" role="alert"></div>'+
    '<details><summary>修改提問內容</summary>'+field('draft','我的草稿','請寫下題目和想問的話',false,6,false)+'</details>'+
    row(button('聽提問','read','out916')+button('改問法','go','design'))+
    '<label class="safe916"><input id="safe916" type="checkbox">我和大人確認題目完整，沒有姓名或個資</label>'+
    '<div id="help916" role="status"></div>'+primary('複製提問文字','copy916')+
    '<div id="copied916" role="status"></div>'+
-   note(upload920)+'<div id="link916">'+openAI(a)+'</div>'+
+   note('複製成功後，到 AI 對話框貼上，確認題目正確再送出。')+'<div id="link916">'+openAI(a)+'</div>'+
    (pics981.has(s.photoKey)?button('和題目圖片一起傳','send916','pair','switch916'):'')+button('改做圖文卡','send916','card','switch916')+
    '<details id="separate913"'+(s.turns.length?' open':'')+'><summary>追問與互動圖解</summary>'+lab915.request(s,a)+'</details>'
  }
- function refresh(s,a){
-  if(!$('out916'))return;
-  const out=$('out916'),next=textPrompt(s,a);
-  if(out.value!==next){out.value=next;$('safe916').checked=false;$('copied916').textContent=''}
-  const valid=ready(s,a);
-  const msg=valid?'':!s.draft.trim()?'請補上提問內容。':'先打字或按「說」，把照片裡的題目告訴 AI。';
-  if($('help916').textContent!==msg)$('help916').textContent=msg;
-  $('body912').querySelector('[data-act="copy916"]').disabled=!valid||!$('safe916').checked
+ function lockText916(){
+  const btn=$('body912').querySelector('[data-act="copy916"]');
+  btn.disabled=btn.hasAttribute('aria-busy')||!$('safe916').checked||!$('out916').value.trim()||!!$('help916').textContent
  }
- function copy(s,a){
-  refresh(s,a);
-  if(!ready(s,a)||!$('safe916').checked)return;
-  const value=$('out916').value,st=$('copied916');
-  copySafe64('out916','copied916',value).then(ok=>{
-   if(!st.isConnected)return;
-   if($('out916').value!==value)st.textContent='內容已變更，請重新複製。';
-   else if(ok)st.textContent='已複製文字，尚未送出。請貼到 '+target(a)[0]+'。'
-  })
+ function refresh(s,a){
+  const out=$('out916');if(!out)return;
+  const next=textPrompt(s,a).replace(/\r\n?/g,'\n');
+  if(out.value!==next){
+   const reviewed=$('safe916').checked||!!$('copied916').textContent;
+   out.value=next;out.scrollTop=0;out.setSelectionRange(0,0);
+   $('safe916').checked=false;
+   $('manual916').textContent='';
+   $('copied916').textContent=reviewed?'提問已更新。請重新勾選確認，再複製一次。':''
+  }
+  const msg=ready(s,a)?'':!s.draft.trim()?'請補上提問內容。':'先打字或按「說」，把照片裡的題目告訴 AI。';
+  if($('help916').textContent!==msg)$('help916').textContent=msg;
+  lockText916()
+ }
+ async function copy(btn){
+  const out=$('out916'),st=$('copied916'),manual=$('manual916'),safe=$('safe916');
+  if(!out||btn.disabled||!safe.checked||!out.value.trim())return;
+  const value=out.value,teacher=$('ai916').selectedOptions[0].textContent;
+  const current=()=>out.isConnected&&out.value===value&&safe.checked;
+  btn.setAttribute('aria-busy','true');btn.disabled=true;
+  st.textContent='正在複製…';manual.textContent='';
+  let ok=false;
+  try{
+   await navigator.clipboard.writeText(value);
+   ok=true
+  }catch{
+   // Old browsers can still copy a selection from the visible read-only field.
+   if(current()){
+    try{
+     out.focus({preventScroll:true});out.select();out.setSelectionRange(0,value.length);
+     if(out.selectionStart===0&&out.selectionEnd===value.length)ok=document.execCommand('copy')
+    }catch{}
+   }
+  }
+  if(!btn.isConnected)return;
+  btn.removeAttribute('aria-busy');lockText916();
+  if(!current()){st.textContent='請重新確認並複製目前的提問。';return}
+  if(ok){
+   st.textContent='已複製「要貼給 AI 的話」的完整內容。請貼到 '+teacher+'。'
+  }else{
+   manual.textContent='自動複製失敗。請長按上方文字，選「全選」再按「複製」。電腦可按 Ctrl+C 或 ⌘+C。';
+   st.textContent='尚未複製，剪貼簿可能還是舊內容。';
+   out.focus();out.select();out.scrollIntoView({block:'center'})
+  }
  }
  function rescue(s,a){
   if(a.words920)return '<div class="rescue9165"><b>想再聽一次文字說明？</b><button data-card="rescue9165">複製文字補問</button><div role="status" id="rescueMsg9165"></div><details><summary>看看補問內容</summary><textarea readonly id="rescueText9165" aria-label="文字補問" rows="5">'+esc(diagramPrompt(s,a,true))+'</textarea></details></div>';
@@ -8353,7 +8533,7 @@ const send916=(()=>{
   }
   if(img.complete)prepare();else{img.onload=prepare;img.onerror=failed}
  }
- return {gemPanel,gemSync,gem,selectAI,choose,guide,reviewed,textReview,refresh,copy,forCard,attach,rescue,diagramPrompt,fallback,openAI,pairReview,mountPair,turnText9181}
+ return {pairDefaults,gemPanel,gemSync,gem,selectAI,choose,guide,reviewed,textReview,refresh,copy,forCard,attach,rescue,diagramPrompt,fallback,openAI,pairReview,mountPair,turnText9181}
 })();
 function design(s,a){
  const more=help.map((t,i)=>option(t,'help',i,a.plan===t));
@@ -8400,6 +8580,7 @@ function compose(s,a){
  go('choose916',false)
 }
 function review(s,a){
+ send916.pairDefaults(a);
  return (a.route916==='text'?send916.textReview(s,a):a.route916==='pair'?send916.pairReview(s,a):imageReview916(s,a))+
  primary('看完 AI 回答了 →','go','reply')+button('已有繪圖資料？打開互動圖解','lab','','word')+
  (a.previous?fold('查看上次草稿',box(a.previous)):'')+
@@ -8536,12 +8717,16 @@ function showPhoto(s){
  '<div id="saveMessage920" role="status"></div>'+note('只留這一題，遮住姓名。等一下可以把題圖和提問一起傳。'):
  note('照片未存檔，請重新選取，或移除後改用文字。')+button('移除舊照片','remove'))
 }
-function photoEditor(s){
- const src=$('photo981').querySelector('img');if(!src?.naturalWidth)return warn('等圖片讀好再試一次。');
- const d=pop('整理題目照片',note('從左上拖到右下，或反過來拖。也可以點兩個對角。')+
+function photoEditor(s,hub=null){
+ const src=hub?hub.img:$('photo981').querySelector('img');if(!src?.naturalWidth)return warn('等圖片讀好再試一次。');
+ const d=pop(hub?'裁切或修改題目':'整理題目照片',note(hub?'拖出一個框，或點兩個對角。想把 8 改成 12，就框住 8，按「改字或數字」。':'從左上拖到右下，或反過來拖。也可以點兩個對角。')+
+ (hub?'<div id="zoom922" class="zoom922">':'')+
  '<div class="stage912"><canvas id="canvas912" aria-label="題目照片，可從任一角拖到對角框選"></canvas><span hidden></span><i class="anchor912" hidden aria-hidden="true"></i></div>'+
+ (hub?'</div>':'')+
  '<div id="photoMsg912" role="status"></div>'+row('<button id="crop912">裁切</button><button id="mask912">遮住姓名</button><button id="rotate912">旋轉</button>')+
- '<button type="button" id="download920" hidden>下載裁切後的題目</button>'+
+ (hub?row('<button id="write922">改字或數字</button><button id="zoomButton922">放大</button><button id="undoStep922">復原一步</button>')+
+ '<div hidden id="replace922"><label for="change922">換成什麼？</label><textarea id="change922" rows="2" maxlength="160" placeholder="輸入新數字、條件或問句"></textarea><small id="fit922" role="status"></small>'+row('<button id="put922">換上去</button><button id="noChange922">取消改字</button>')+'</div>':'')+
+ '<button type="button" id="download920" hidden>'+(hub?'下載修改後的題目':'下載裁切後的題目')+'</button>'+
  row('<button id="undo912">重設</button><button id="keep912">套用照片</button>'));
  const cv=$('canvas912'),ctx=cv.getContext('2d'),outline=cv.nextElementSibling;
  const stage=cv.parentElement,anchor=outline.nextElementSibling,msg=$('photoMsg912');
@@ -8550,11 +8735,15 @@ function photoEditor(s){
   first=last=press=null;anchor.hidden=outline.hidden=true;msg.textContent=message
  }
  function reset(){
-  if(busy920)return; $('download920').hidden=true;
-  const factor=Math.min(1,2400/Math.max(src.naturalWidth,src.naturalHeight));
-  cv.width=Math.round(src.naturalWidth*factor);cv.height=Math.round(src.naturalHeight*factor);ctx.drawImage(src,0,0,cv.width,cv.height);clear()
+  if(busy920)return;
+  history.length=0;repaint();toggleChange(false);
+  if(hub){$('zoom922').classList.remove('enlarged');$('zoomButton922').textContent='放大'}
+  clear(hub?'先框住要裁切或修改的地方。':'請框選題目或姓名');d.scrollTop=0
  }
- reset();
+ function drawOriginal(){
+  const factor=Math.min(1,2400/Math.max(src.naturalWidth,src.naturalHeight));
+  cv.width=Math.max(1,Math.round(src.naturalWidth*factor));cv.height=Math.max(1,Math.round(src.naturalHeight*factor));ctx.drawImage(src,0,0,cv.width,cv.height)
+ }
  function point(e){
   const r=cv.getBoundingClientRect();
   return [Math.max(0,Math.min(cv.width,Math.round((e.clientX-r.left)*cv.width/r.width))),Math.max(0,Math.min(cv.height,Math.round((e.clientY-r.top)*cv.height/r.height)))]
@@ -8573,7 +8762,7 @@ function photoEditor(s){
   anchor.hidden=false;msg.textContent='再點一下對角'
  }
  stage.onpointerdown=e=>{
-  if(busy920||press||!e.isPrimary||e.button!==0)return;
+  if(changing||busy920||press||!e.isPrimary||e.button!==0)return;
   e.preventDefault();stage.setPointerCapture(e.pointerId);
   press={id:e.pointerId,x:e.clientX,y:e.clientY,start:point(e),drag:false};
   if(last){first=last=null;outline.hidden=true}
@@ -8598,23 +8787,94 @@ function photoEditor(s){
   }
   const [,,w,h]=rect();
   if(w<2||h<2)return mark(first);
-  anchor.hidden=true;show();msg.textContent='按「裁切」或「遮住姓名」'
+  anchor.hidden=true;show();msg.textContent=hub?'框好了！請選「裁切」、「改字或數字」或「遮住姓名」。':'按「裁切」或「遮住姓名」'
  };
  stage.onpointercancel=stage.onlostpointercapture=e=>{if(press?.id===e.pointerId)clear()};
- function edit(mode){
-  if(busy920||press)return;
-  if(mode!=='rotate'&&!last){msg.textContent=first?'再點一下對角':'請先在照片上框選';return}
+ // Replay from the source image so undo keeps only the operations, not full-sized bitmaps.
+ const history=[],input=$('change922'),form=$('replace922');
+ let changing=false;
+ function fit(text,w,h){
+  const paragraphs=text.trim().split(/\r?\n/);
+  if(!text.trim())return null;
+  for(let size=Math.min(200,Math.floor(h*.84));size>=7;size--){
+   ctx.font='600 '+size+'px system-ui, sans-serif';
+   const lines=[];let valid=true;
+   for(const p of paragraphs){
+    let line='';
+    for(const char of p.match(/[0-9０-９]+(?:[.,，．／/][0-9０-９]+)*|./gu)||[]){
+     if(ctx.measureText(char).width>w*.96){valid=false;break}
+     if(ctx.measureText(line+char).width>w*.96){lines.push(line);line=''}
+     line+=char
+    }
+    if(line)lines.push(line);
+    if(!valid||lines.length*size*1.16>h){valid=false;break}
+   }
+   if(valid&&lines.length)return {lines,size}
+  }
+  return null
+ }
+ function renderStep(op){
+  const {mode,box,layout}=op;
   if(mode==='rotate'){
    const temp=document.createElement('canvas');temp.width=cv.width;temp.height=cv.height;temp.getContext('2d').drawImage(cv,0,0);
-   cv.width=temp.height;cv.height=temp.width;ctx.save();ctx.translate(cv.width,0);ctx.rotate(Math.PI/2);ctx.drawImage(temp,0,0);ctx.restore()
-  }else{
-   const [x,y,w,h]=rect();
-   if(mode==='crop'){const data=ctx.getImageData(x,y,w,h);cv.width=w;cv.height=h;ctx.putImageData(data,0,0)}
-   else{ctx.fillStyle='#152f42';ctx.fillRect(x,y,w,h)}
+   cv.width=temp.height;cv.height=temp.width;ctx.save();ctx.translate(cv.width,0);ctx.rotate(Math.PI/2);ctx.drawImage(temp,0,0);ctx.restore();return
   }
-  if(mode==='crop')$('download920').hidden=false;
-  clear($('download920').hidden?'完成後按「套用照片」':'按下載會同時套用這張圖。請先遮住姓名。')
+  const [x,y,w,h]=box;
+  if(mode==='crop'){const data=ctx.getImageData(x,y,w,h);cv.width=w;cv.height=h;ctx.putImageData(data,0,0);return}
+  ctx.save();ctx.fillStyle=mode==='mask'?'#152f42':'#fff';ctx.fillRect(x,y,w,h);
+  if(layout){
+   const {size,lines}=layout;
+   ctx.beginPath();ctx.rect(x,y,w,h);ctx.clip();ctx.fillStyle='#102e43';
+   ctx.font='600 '+size+'px system-ui, sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
+   lines.forEach((line,i)=>ctx.fillText(line,x+w/2,y+h/2+(i-(lines.length-1)/2)*size*1.16,w*.96))
+  }
+  ctx.restore()
  }
+ function repaint(){
+  drawOriginal();
+  for(const op of history)renderStep(op);
+  $('download920').hidden=!history.some(op=>op.mode==='crop'||op.mode==='replace');
+  if(hub)$('undoStep922').disabled=!history.length
+ }
+ function toggleChange(on){
+  changing=on;
+  if(!hub)return;
+  form.hidden=!on;
+  for(const id of ['mask912','crop912','rotate912','write922','keep912','download920','undo912','undoStep922','zoomButton922']){
+   $(id).disabled=on||id==='undoStep922'&&!history.length
+  }
+  if(!on)input.value=''
+ }
+ function edit(mode){
+  if(busy920||press||changing&&mode!=='replace')return;
+  if(mode!=='rotate'&&!last){msg.textContent=first?'再點一下對角':'請先在照片上框選';return}
+  const box=mode==='rotate'?null:rect();
+  const layout=mode==='replace'?fit(input.value,box[2],box[3]):null;
+  if(mode==='replace'&&!layout){$('fit922').textContent=input.value.trim()?'框太小，請縮短文字或重新框大一點。':'請先輸入新的文字或數字。';input.focus();return}
+  const op={mode,box,layout};
+  history.push(op);renderStep(op);toggleChange(false);
+  if(hub)d.scrollTop=0;
+  if(mode==='crop'||mode==='replace')$('download920').hidden=false;
+  if(hub&&mode==='crop')$('zoom922').classList.remove('enlarged');
+  if(hub)$('zoomButton922').textContent=$('zoom922').classList.contains('enlarged')?'縮小':'放大';
+  clear(hub?'已修改。可以再框一處，或按「套用照片」。':$('download920').hidden?'完成後按「套用照片」':'按下載會同時套用這張圖。請先遮住姓名。')
+ }
+ if(hub){
+  $('write922').onclick=()=>{
+   if(!last){msg.textContent='先框住想改的字或數字。';return}
+   toggleChange(true);$('fit922').textContent='會用白底新字蓋住框內的內容。';input.focus()
+  };
+  $('put922').onclick=()=>edit('replace');
+  $('noChange922').onclick=()=>{toggleChange(false);clear('請重新框選')};
+  $('undoStep922').onclick=()=>{if(!changing&&!busy920&&history.length){history.pop();repaint();clear('已復原上一步。');d.scrollTop=0}};
+  $('zoomButton922').onclick=()=>{
+   const pane=$('zoom922');
+   if(!pane.classList.contains('enlarged'))pane.style.setProperty('--wide922',Math.round(cv.getBoundingClientRect().width*2.5)+'px');
+   $('zoomButton922').textContent=pane.classList.toggle('enlarged')?'縮小':'放大';
+   d.scrollTop=0;clear(pane.classList.contains('enlarged')?'在圖片邊緣滑動，找到要改的位置。':'請框選要改的地方。')
+  }
+ }
+ reset();
  for(const op of ['mask','crop','rotate'])$(op+'912').onclick=()=>edit(op);
  $('undo912').onclick=reset;
  $('keep912').onclick=()=>apply920(false);
@@ -8623,8 +8883,9 @@ function photoEditor(s){
   if(press||busy920)return;
   if(first){msg.textContent=last?'先裁切或遮住姓名':'再點一下對角';return}
   busy920=true;cv.toBlob(blob=>{
-   busy920=false;if(!d.open||!src.isConnected||state()!==s)return;
+   busy920=false;if(!d.open||!src.isConnected||(!hub&&state()!==s))return;
    if(!blob){$('photoMsg912').textContent='圖片太大，請改用較小的照片。';return}
+   if(hub){hub.apply(blob,save,history.some(op=>op.mode==='replace'));d.close();return}
    const k=id981();pics981.set(k,URL.createObjectURL(blob));s.photoKey=k;path(s).edited920=k;flow970.save();releasePics981();showPhoto(s);d.close();
    if(save){savePng920(blob);$('saveMessage920').textContent='已套用裁切結果。請在「下載」裡找 math-question.png。'}
   },'image/png')
@@ -8652,6 +8913,8 @@ function setText(k,v){
  el.value=v;el.dispatchEvent(new Event('input',{bubbles:true}))
 }
 function run(action,v,el){
+ // Copy the exact reviewed value before any action can rebuild the preview.
+ if(action==='copy916')return send916.copy(el);
  flow970.capture();
  const s=state(),a=path(s);
  switch(action){
@@ -8717,8 +8980,8 @@ function run(action,v,el){
  case 'compose':return compose(s,a);
  case 'send916':
   a.route916=['text','pair'].includes(v)?v:'card';
+  send916.pairDefaults(a,true);
   return go('review',false);
- case 'copy916':return send916.copy(s,a);
  case 'copyTurn':{
   const t=s.turns.at(-1),q=send916.turnText9181(t,a);
   const f=document.createElement('textarea');f.id='turnCopy912';f.value=q;f.setAttribute('aria-label','這次追問');$('turnCopy912')?.remove();$('turnStatus912').before(f);
@@ -8771,7 +9034,13 @@ app.addEventListener('change',e=>{
  if(['ai916','how916','gemMode921','safe916'].includes(id)){
   flow970.capture();const s=state(),a=path(s);
   if(id==='safe916'){send916.refresh(s,a);return}
-  if(id==='ai916')a.ai916=+e.target.value;
+  if(id==='ai916'){
+   a.ai916=+e.target.value;
+   if(a.page==='review'&&a.route916==='pair'){
+    send916.pairDefaults(a,true);
+    if($('how916'))$('how916').value=a.words920?'plain':'diagram'
+   }
+  }
   if(id==='how916')a.words920=e.target.value==='plain';
   if(id==='gemMode921')a.gemMode921=e.target.value;
   flow970.save();
@@ -8795,7 +9064,7 @@ app.addEventListener('change',e=>{
  }
  if(e.target.id==='level912')setMode(path(state()),+e.target.value)
 });
-return {open,back,go,render,capture,confirmSpeech,showPhoto,lookup,clues,cardText:(s,t)=>send916.reviewed(s,path(s),t)}
+return {open,back,go,render,capture,confirmSpeech,showPhoto,photoEditor,lookup,clues,cardText:(s,t)=>send916.reviewed(s,path(s),t)}
 })();
 
 initPrivacy980();
