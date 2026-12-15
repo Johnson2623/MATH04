@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.15.6</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.15.7</title>
 <style>.aiActions9618{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:8px 0}.aiActions9618>button{margin:0;min-width:0;flex:1 1 auto}.aiActions9618>a{min-width:0;flex:1 1 auto;text-align:center;overflow-wrap:anywhere;line-height:1.4}@media(max-width:600px){.aiActions9618{gap:5px}.aiActions9618>button,.aiActions9618>a{font-size:14px;padding:8px 4px}}</style><style>*{box-sizing:border-box}body{margin:0;background:#f0f5fa;color:#18334a;font:18px/1.65 system-ui,sans-serif}header{background:#164e63;color:white;padding:20px}header h1{margin:0;font-size:26px}main{max-width:1100px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}button,select,input,textarea{font:inherit;border-radius:10px;padding:10px;border:1px solid #a7c0cc}button{background:#087e8b;color:white;border:0;cursor:pointer}button.secondary{background:#e1edf4;color:#173b52}button:focus-visible{outline:3px solid orange}button:disabled{opacity:.5}section,.panel{background:white;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px #1232}h2,h3{line-height:1.3}label{display:block;margin:12px 0 4px;font-weight:bold}textarea,input,select{width:100%;background:white;color:#18334a}textarea{min-height:90px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.grid button{min-height:65px}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.note{color:#496579;font-size:15px}.visual{padding:15px;background:#eef8fc;border-radius:12px;overflow:auto}.dots{display:flex;flex-wrap:wrap;gap:6px}.dot{display:inline-block;width:25px;height:25px;background:#38a3a5;border-radius:50%}.bar{height:28px;background:#60a5fa;border-radius:5px;margin:8px 0;color:#102a43;text-align:center}.bad{color:#a33}.good{color:#08745c}progress{width:100%}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;font:inherit} @media(max-width:600px){main{padding:10px}section{padding:14px}header h1{font-size:21px}body{font-size:17px}}body[data-grade=low],body[data-grade=mid]{font-size:inherit}.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#e1edf4;color:#173b52;min-height:54px}.kidgrid button{min-height:100px;font-size:1.2em}button{min-height:48px}section button{margin:4px}body[data-grade=low] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){main{padding:8px}section{padding:14px}.kidgrid button{min-height:90px}} input[type=checkbox],input[type=radio]{width:auto;min-width:20px;min-height:20px;vertical-align:middle;margin-right:8px}button{touch-action:manipulation;overflow-wrap:anywhere}textarea{font-size:inherit} .kidgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kidgrid small{display:block;font-size:.68em;font-weight:normal;margin-top:5px}.step64{color:#164e63;font-weight:bold}.summary64{background:#eef8fc;padding:12px;border-radius:12px}details summary{cursor:pointer;padding:10px 0}body[data-grade=low] .choice{font-size:1.05em} @media(max-width:480px){.kidgrid button{font-size:1em;padding:8px}nav button{font-size:.8em}section{overflow-wrap:anywhere}} .study680{border:1px solid #b5cbd6;border-radius:12px;padding:12px;margin:12px 0}.study680 button{display:block;width:calc(100% - 8px);text-align:left}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #087e8b;outline-offset:2px}
 .voice681,.voice681settings{position:fixed;bottom:12px;right:12px;z-index:9999;background:#fff;color:#163747;border:2px solid #16818a;border-radius:14px;padding:12px;max-width:min(420px,94vw);box-shadow:0 4px 20px #0003}.voice681settings{bottom:120px;max-height:70vh;overflow:auto}.voice681settings label{display:block;margin:8px 0}.voice681settings input[type=checkbox]{width:auto}.voice681 button,.voice681settings button{margin:3px}.voice681 p{margin:6px 0}
 .flow86 .card{border:1px solid #b9d5dd;border-radius:12px;padding:14px;margin:12px 0}.flow86 button{margin:4px;min-height:44px}.flow86 h3{margin:0 0 8px}@media(max-width:600px){.flow86 button{width:100%;margin:4px 0}}
@@ -480,8 +480,11 @@ body:has(#walk912) #nav {margin:0 0 5px}
 
 .dlg912{border:0;border-radius:18px;padding:20px;width:min(96vw,540px);max-height:95dvh;overflow:auto}
 .dlg912::backdrop{background:#103341a6}
-.stage912{position:relative;width:fit-content;margin:0 auto;max-width:100%}
-#canvas912{touch-action:none;width:auto;max-width:100%;max-height:43vh;display:block}
+.stage912{position:relative;width:fit-content;margin:12px auto;max-width:100%;cursor:crosshair;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.stage912::before{content:"";position:absolute;inset:-9px}
+.stage912 .anchor912{position:absolute;pointer-events:none;width:13px;height:13px;border:2px solid white;background:#00776d;border-radius:50%;box-shadow:0 0 0 1px #005c55;transform:translate(-50%,-50%)}
+.dlg912 #photoMsg912[role=status]:not(:empty){margin:0 0 6px;padding:7px 2px;text-align:center;font-size:16px;line-height:1.5}
+#canvas912{position:relative;touch-action:none;width:auto;max-width:100%;max-height:43vh;display:block}
 .stage912 span{position:absolute;pointer-events:none;border:2px dashed #00776d;background:#73ead655;outline:1px solid white}
 @media(min-width:540px){#walk912 .choices{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}#walk912 .choices button{margin:0}#body912{padding-top:15px}}
 @media(max-width:420px){#walk912 .progress912>span{font-size:15px}#walk912 .r912.three>*{font-size:16px}#walk912 .bar912{padding:7px}#walk912 .small{padding:5px 7px}}
@@ -547,9 +550,9 @@ body:has(#walk912) #nav {margin:0 0 5px}
 #walk912 .quiz915{padding:12px 15px;margin:14px 0;border-radius:14px;background:#f6f3e9}
 #walk912 .quiz915 h3{font-size:18px;margin:0}
 #walk912 #raw915,#walk912 #ask915{font-size:16px}
-</style></head><body><header><h1>🌱 AI 數學小老師 v9.15.6</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
+</style></head><body><header><h1>🌱 AI 數學小老師 v9.15.7</h1>不是教你學數學,而是教你用AI學習數學</header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details></main><script>
 'use strict';
-// v9.15.6 • All learning records share one storage policy. Voice files/preferences stay separate.
+// v9.15.7 • All learning records share one storage policy. Voice files/preferences stay separate.
 const schoolStore = (() => {
   const modeKey = 'math-v980-device', memory = new Map();
   let personal = false, failed = false;
@@ -3246,7 +3249,7 @@ function sync9613(){gradeSelect9613.value=String(grade);followGrade911()}
 const set9613=setGradeKid;setGradeKid=function(g){set9613(Number(g));sync9613();zy961apply()};gradeSelect9613.addEventListener('change',()=>setGradeKid(gradeSelect9613.value));
 const restore9613=backRestore343;backRestore343=function(s){restore9613(s);sync9613();zy961apply()};
 sync9613();zy961apply();
-// v9.15.6: state-based student learning route; legacy tools remain accessible.
+// v9.15.7: state-based student learning route; legacy tools remain accessible.
 const legacy970=hub60, home970base=kidHome, key970='math-session970';
 const strategies980=['請畫圖給我看','請說簡單一點','為什麼這樣算','一次問我一題'];
 // One per-grade activity and one reversible previous activity. No image bytes or file names in storage.
@@ -7675,13 +7678,16 @@ function showPhoto(s){
 }
 function photoEditor(s){
  const src=$('photo981').querySelector('img');if(!src?.naturalWidth)return warn('等圖片讀好再試一次。');
- const d=pop('整理題目照片',note('拖曳框選，或依序點兩個對角。按「套用照片」後，提問卡會使用處理好的照片。')+
- '<div class="stage912"><canvas id="canvas912"></canvas><span hidden></span></div>'+
+ const d=pop('整理題目照片',note('從左上拖到右下，或反過來拖。也可以點兩個對角。')+
+ '<div class="stage912"><canvas id="canvas912" aria-label="題目照片，可從任一角拖到對角框選"></canvas><span hidden></span><i class="anchor912" hidden aria-hidden="true"></i></div>'+
  '<div id="photoMsg912" role="status"></div>'+row('<button id="crop912">裁切</button><button id="mask912">遮住姓名</button><button id="rotate912">旋轉</button>')+
  row('<button id="undo912">重設</button><button id="keep912">套用照片</button>'));
  const cv=$('canvas912'),ctx=cv.getContext('2d'),outline=cv.nextElementSibling;
- let first,last,drag,second;
- function clear(){first=last=null;outline.hidden=true;$('photoMsg912').textContent=''}
+ const stage=cv.parentElement,anchor=outline.nextElementSibling,msg=$('photoMsg912');
+ let first,last,press;
+ function clear(message='請框選題目或姓名'){
+  first=last=press=null;anchor.hidden=outline.hidden=true;msg.textContent=message
+ }
  function reset(){
   const factor=Math.min(1,2400/Math.max(src.naturalWidth,src.naturalHeight));
   cv.width=Math.round(src.naturalWidth*factor);cv.height=Math.round(src.naturalHeight*factor);ctx.drawImage(src,0,0,cv.width,cv.height);clear()
@@ -7698,18 +7704,44 @@ function photoEditor(s){
   const [x,y,w,h]=rect();outline.hidden=false;
   Object.assign(outline.style,{left:x/cv.width*100+'%',top:y/cv.height*100+'%',width:w/cv.width*100+'%',height:h/cv.height*100+'%'})
  }
- cv.onpointerdown=e=>{
-  drag=true;cv.setPointerCapture(e.pointerId);second=first&&!last;
-  if(!second){first=point(e);last=null;outline.hidden=true}
+ // Distinguish two taps from a new drag in screen pixels, independent of photo resolution.
+ function mark(p){
+  first=p;last=null;outline.hidden=true;
+  anchor.style.left=p[0]/cv.width*100+'%';anchor.style.top=p[1]/cv.height*100+'%';
+  anchor.hidden=false;msg.textContent='再點一下對角'
+ }
+ stage.onpointerdown=e=>{
+  if(press||!e.isPrimary||e.button!==0)return;
+  e.preventDefault();stage.setPointerCapture(e.pointerId);
+  press={id:e.pointerId,x:e.clientX,y:e.clientY,start:point(e),drag:false};
+  if(last){first=last=null;outline.hidden=true}
  };
- cv.onpointermove=e=>{if(drag){last=point(e);show()}};
- cv.onpointerup=e=>{
-  drag=false;last=point(e);const [,,w,h]=rect();
-  if(w<2||h<2){last=null;outline.hidden=true;$('photoMsg912').textContent='請再點另一個角。'}else{show();$('photoMsg912').textContent='選好了，請按裁切或遮住姓名。'}
+ function track(e){
+  if(!press.drag){
+   const threshold=e.pointerType==='touch'?7:3;
+   if(Math.hypot(e.clientX-press.x,e.clientY-press.y)<threshold)return;
+   press.drag=true;first=press.start;anchor.hidden=true;
+   msg.textContent='移到對角後放開'
+  }
+  last=point(e);show()
+ }
+ stage.onpointermove=e=>{if(press?.id===e.pointerId)track(e)};
+ stage.onpointerup=e=>{
+  if(press?.id!==e.pointerId)return;
+  track(e);
+  const {start,drag}=press;press=null;
+  if(!drag){
+   if(!first)return mark(start);
+   last=start
+  }
+  const [,,w,h]=rect();
+  if(w<2||h<2)return mark(first);
+  anchor.hidden=true;show();msg.textContent='按「裁切」或「遮住姓名」'
  };
- cv.onpointercancel=()=>{drag=false;clear()};
+ stage.onpointercancel=stage.onlostpointercapture=e=>{if(press?.id===e.pointerId)clear()};
  function edit(mode){
-  if(mode!=='rotate'&&!last){$('photoMsg912').textContent='請先在照片上框選範圍。';return}
+  if(press)return;
+  if(mode!=='rotate'&&!last){msg.textContent=first?'再點一下對角':'請先在照片上框選';return}
   if(mode==='rotate'){
    const temp=document.createElement('canvas');temp.width=cv.width;temp.height=cv.height;temp.getContext('2d').drawImage(cv,0,0);
    cv.width=temp.height;cv.height=temp.width;ctx.save();ctx.translate(cv.width,0);ctx.rotate(Math.PI/2);ctx.drawImage(temp,0,0);ctx.restore()
@@ -7718,12 +7750,13 @@ function photoEditor(s){
    if(mode==='crop'){const data=ctx.getImageData(x,y,w,h);cv.width=w;cv.height=h;ctx.putImageData(data,0,0)}
    else{ctx.fillStyle='#152f42';ctx.fillRect(x,y,w,h)}
   }
-  clear()
+  clear('完成後按「套用照片」')
  }
  for(const op of ['mask','crop','rotate'])$(op+'912').onclick=()=>edit(op);
  $('undo912').onclick=reset;
  $('keep912').onclick=()=>{
-  if(first){$('photoMsg912').textContent='請先按裁切或遮住姓名，再套用。';return}
+  if(press)return;
+  if(first){msg.textContent=last?'先裁切或遮住姓名':'再點一下對角';return}
   cv.toBlob(blob=>{
    if(!d.open||!src.isConnected||state()!==s)return;
    if(!blob){$('photoMsg912').textContent='圖片太大，請改用較小的照片。';return}
