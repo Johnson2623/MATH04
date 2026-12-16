@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.35.0</title>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI 數學小老師 v9.35.1</title>
 <style>.aiActions9618{display:flex;align-items:center;gap:8px;flex-wrap:nowrap;margin:8px 0}.aiActions9618>button{margin:0;min-width:0;flex:1 1 auto}.aiActions9618>a{min-width:0;flex:1 1 auto;text-align:center;overflow-wrap:anywhere;line-height:1.4}@media(max-width:600px){.aiActions9618{gap:5px}.aiActions9618>button,.aiActions9618>a{font-size:14px;padding:8px 4px}}</style><style>*{box-sizing:border-box}body{margin:0;background:#f0f5fa;color:#18334a;font:18px/1.65 system-ui,sans-serif}header{background:#164e63;color:white;padding:20px}header h1{margin:0;font-size:26px}main{max-width:1100px;margin:auto;padding:16px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}button,select,input,textarea{font:inherit;border-radius:10px;padding:10px;border:1px solid #a7c0cc}button{background:#087e8b;color:white;border:0;cursor:pointer}button.secondary{background:#e1edf4;color:#173b52}button:focus-visible{outline:3px solid orange}button:disabled{opacity:.5}section,.panel{background:white;border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 3px 12px #1232}h2,h3{line-height:1.3}label{display:block;margin:12px 0 4px;font-weight:bold}textarea,input,select{width:100%;background:white;color:#18334a}textarea{min-height:90px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}.grid button{min-height:65px}.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.note{color:#496579;font-size:15px}.visual{padding:15px;background:#eef8fc;border-radius:12px;overflow:auto}.dots{display:flex;flex-wrap:wrap;gap:6px}.dot{display:inline-block;width:25px;height:25px;background:#38a3a5;border-radius:50%}.bar{height:28px;background:#60a5fa;border-radius:5px;margin:8px 0;color:#102a43;text-align:center}.bad{color:#a33}.good{color:#08745c}progress{width:100%}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;font:inherit} @media(max-width:600px){main{padding:10px}section{padding:14px}header h1{font-size:21px}body{font-size:17px}}body[data-grade=low],body[data-grade=mid]{font-size:inherit}.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#e1edf4;color:#173b52;min-height:54px}.kidgrid button{min-height:100px;font-size:1.2em}button{min-height:48px}section button{margin:4px}body[data-grade=low] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:480px){main{padding:8px}section{padding:14px}.kidgrid button{min-height:90px}} input[type=checkbox],input[type=radio]{width:auto;min-width:20px;min-height:20px;vertical-align:middle;margin-right:8px}button{touch-action:manipulation;overflow-wrap:anywhere}textarea{font-size:inherit} .kidgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.kidgrid small{display:block;font-size:.68em;font-weight:normal;margin-top:5px}.step64{color:#164e63;font-weight:bold}.summary64{background:#eef8fc;padding:12px;border-radius:12px}details summary{cursor:pointer;padding:10px 0}body[data-grade=low] .choice{font-size:1.05em} @media(max-width:480px){.kidgrid button{font-size:1em;padding:8px}nav button{font-size:.8em}section{overflow-wrap:anywhere}} .study680{border:1px solid #b5cbd6;border-radius:12px;padding:12px;margin:12px 0}.study680 button{display:block;width:calc(100% - 8px);text-align:left}input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #087e8b;outline-offset:2px}
 .voice681,.voice681settings{position:fixed;bottom:12px;right:12px;z-index:9999;background:#fff;color:#163747;border:2px solid #16818a;border-radius:14px;padding:12px;max-width:min(420px,94vw);box-shadow:0 4px 20px #0003}.voice681settings{bottom:120px;max-height:70vh;overflow:auto}.voice681settings label{display:block;margin:8px 0}.voice681settings input[type=checkbox]{width:auto}.voice681 button,.voice681settings button{margin:3px}.voice681 p{margin:6px 0}
 .flow86 .card{border:1px solid #b9d5dd;border-radius:12px;padding:14px;margin:12px 0}.flow86 button{margin:4px;min-height:44px}.flow86 h3{margin:0 0 8px}@media(max-width:600px){.flow86 button{width:100%;margin:4px 0}}
@@ -1378,15 +1378,29 @@ body:has(#ask927[open]){overflow:hidden}
 #examples935 .range935 input:active{cursor:grabbing}
 @media(max-width:370px){.grow935 .pick935 select{max-width:68%;padding:4px;font-size:.91rem}.grow935 .pick935 label{font-size:.92rem}}
 
-</style></head><body><header id="mast917"><div class="shell917"><h1><svg xmlns="http://www.w3.org/2000/svg" width="100" height="85" viewBox="0 0 100 85" fill="none" stroke="#183956" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 30Q50 20 55 15" stroke-width="4"/><path d="M50 22Q31 26 30 8Q47 7 50 22Z" fill="#7bd473"/><path d="M51 19Q52 2 71 3Q70 22 51 19Z" fill="#a4e364"/><rect x="7" y="40" width="86" height="26" rx="9" fill="#20b8ac"/><rect x="13" y="24" width="74" height="55" rx="23" fill="#d3eaf4"/><path d="M15 47Q15 25 38 25H62Q85 25 85 47V52Q85 72 63 72H37Q15 72 15 52Z" stroke="none" fill="#fff"/><rect x="22" y="34" width="56" height="34" rx="15" fill="#1c415a"/><path d="M28 46Q30 40 37 40" stroke="#41607b" stroke-width="2.6"/><path d="M33 52Q36 44 40 52M60 52Q64 44 67 52M46 55Q50 61 54 55" stroke="#93ffee" stroke-width="2.7"/><path d="M30 57H35M65 57H70" stroke="#ff9e91" stroke-width="3"/></svg><span>AI 數學小老師</span></h1></div></header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details><footer class="end917">AI 數學小老師　v9.35.0</footer></main><script>
+#repair9351 [hidden],#question922 [hidden]{display:none!important}
+#repair9351 .source9351,#repair9351 details,.scratch9351{border:1px solid #a7d6d0;border-radius:16px;background:#f2fbf8;padding:14px;margin:12px 0;overflow-wrap:anywhere}
+#repair9351 summary{cursor:pointer;color:#155669;font-weight:bold}
+#repair9351 img{display:block;max-width:100%;max-height:310px;margin:10px auto;border-radius:10px}
+#repair9351 label{display:block;margin:12px 0 6px}
+#repair9351 button,#question922 #textOnly9351{min-height:48px;white-space:normal}
+#repair9351 textarea{width:100%;min-height:120px;box-sizing:border-box}
+#repair9351 #notice9351,#memo9351{color:#145b56;font-size:17px;line-height:1.65}
+#repair9351 .tools922{display:flex;gap:8px;flex-wrap:wrap}
+#repair9351 .tools922 button{flex:1;margin:0}
+#question922 .scratch9351{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+#question922 #discard9351{width:auto;margin:0;min-height:44px;font-size:16px}
+#question922 #textOnly9351{width:100%}
+.scratchHome9351{margin-bottom:10px}
+</style></head><body><header id="mast917"><div class="shell917"><h1><svg xmlns="http://www.w3.org/2000/svg" width="100" height="85" viewBox="0 0 100 85" fill="none" stroke="#183956" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 30Q50 20 55 15" stroke-width="4"/><path d="M50 22Q31 26 30 8Q47 7 50 22Z" fill="#7bd473"/><path d="M51 19Q52 2 71 3Q70 22 51 19Z" fill="#a4e364"/><rect x="7" y="40" width="86" height="26" rx="9" fill="#20b8ac"/><rect x="13" y="24" width="74" height="55" rx="23" fill="#d3eaf4"/><path d="M15 47Q15 25 38 25H62Q85 25 85 47V52Q85 72 63 72H37Q15 72 15 52Z" stroke="none" fill="#fff"/><rect x="22" y="34" width="56" height="34" rx="15" fill="#1c415a"/><path d="M28 46Q30 40 37 40" stroke="#41607b" stroke-width="2.6"/><path d="M33 52Q36 44 40 52M60 52Q64 44 67 52M46 55Q50 61 54 55" stroke="#93ffee" stroke-width="2.7"/><path d="M30 57H35M65 57H70" stroke="#ff9e91" stroke-width="3"/></svg><span>AI 數學小老師</span></h1></div></header><main><div id="storeWarning" role="alert" hidden>瀏覽器無法讀寫部分資料。請先保留需要的內容，重新整理後可能遺失。</div><nav id="nav"></nav><div id="route981" hidden></div><div id="app"></div><details id="data980"></details><footer class="end917">AI 數學小老師　v9.35.1</footer></main><script>
 'use strict';
-// v9.35.0 • All learning records share one storage policy. Voice files/preferences stay separate.
+// v9.35.1 • All learning records share one storage policy. Voice files/preferences stay separate.
 const schoolStore = (() => {
   const modeKey = 'math-v980-device', memory = new Map();
   let personal = false, failed = false;
   try { personal = sessionStorage.getItem(modeKey)==='personal' } catch {}
-  const owned = k => /^math-(?:grade|zy961|v1|diagnosis-v32|learn-v33|practice-v34|v5-progress|v51-evidence|ai52-history|proof61|v62-evidence|problem63|latest64|review65|language66|evidence(?:67|74|80|82|92|943)|lab81|ai84|study89|cycle90-(?:active|history)|probe91|assistance944|seen951|sub952|prev981-[1-6]|coach990-[1-6]|growth912-[1-6]|care934-[1-6]|session970(?:-[1-6])?|(?:diag678|cycle679|word92[1-4]|transfer931|cross936|fresh939|fresh-result939|fresh-history940|history940|seen940|seen970)-\d+)$/.test(k);
-  const area = k => owned(k) && !personal ? window.sessionStorage : window.localStorage;
+  const owned = k => /^math-(?:grade|zy961|v1|diagnosis-v32|learn-v33|practice-v34(?:-[1-6])?|scratch9351-[sp]-[1-6]|v5-progress|v51-evidence|ai52-history|proof61|v62-evidence|problem63|latest64|review65|language66|evidence(?:67|74|80|82|92|943)|lab81|ai84|study89|cycle90-(?:active|history)|probe91|assistance944|seen951|sub952|prev981-[1-6]|coach990-[1-6]|growth912-[1-6]|care934-[1-6]|session970(?:-[1-6])?|(?:diag678|cycle679|word92[1-4]|transfer931|cross936|fresh939|fresh-result939|fresh-history940|history940|seen940|seen970)-\d+)$/.test(k);
+  const area = k => k.startsWith('math-scratch9351-') || (owned(k) && !personal) ? window.sessionStorage : window.localStorage;
   function warn(){
     failed=true;
     document.getElementById('storeWarning').hidden=false;
@@ -1412,13 +1426,13 @@ const schoolStore = (() => {
     }catch{warn()}
   }
   function erase(all){
-    if(!confirm(all?'確定刪除本網站在這部裝置及本分頁的所有年級學習紀錄、提問和作答？無法復原。':'確定清除此分頁的暫存學習紀錄並結束使用？個人裝置紀錄會保留。'))return;
+    if(!confirm(all?'確定刪除本網站在這部裝置及本分頁的所有年級學習紀錄、提問和作答？無法復原。':'確定清除此分頁的暫存學習紀錄並結束使用？包含兩種模式尚未開始的題目草稿。個人模式已儲存的學習紀錄會保留。'))return;
     try{
       for(const store of all?[sessionStorage,localStorage]:[sessionStorage]){
         for(const key of Object.keys(store))if(owned(key))store.removeItem(key)
       }
       sessionStorage.removeItem(modeKey);
-      memory.clear();stop681();cancelVoice64();backStack343.length=0;backPending343=null;
+      memory.clear();scratch9351.clear();stop681();cancelVoice64();backStack343.length=0;backPending343=null;
       for(const url of pics981.values())URL.revokeObjectURL(url);pics981.clear();flow970.state=null;document.getElementById('app').replaceChildren();location.reload()
     }catch{warn();alert('清除未完成，請在瀏覽器的網站資料設定中檢查。')}
   }
@@ -1430,7 +1444,7 @@ function privacy980(){
 function initPrivacy980(){
   const label=schoolStore.personal?'個人裝置 · 保存在此瀏覽器':'共用裝置 · 暫存在本分頁';
   $('data980').innerHTML='<summary>學習資料設定｜'+label+'</summary>'+
-    '<p>題目、想法、AI 回答、提問與作答可能自動儲存。每個年級保留目前這題和上一題，以及下次提問的提示程度。每個年級另記最近 12 題的提問練習項目與次數，不另存原文。照片和圖文卡在此頁製作，重新整理後需補選照片。下載的圖片、剪貼簿及另外分享的內容不會隨分頁紀錄清除。不要輸入個資，使用外部 AI 請由成人操作。</p>'+
+    '<p>每個年級分開記住上次練習。還沒開始的「我的題目」文字只暫存在本分頁，兩種模式分開。題目、想法、AI 回答、提問與作答可能自動儲存。每個年級保留目前這題和上一題，以及下次提問的提示程度。每個年級另記最近 12 題的提問練習項目與次數，不另存原文。照片和圖文卡在此頁製作，重新整理後需補選照片。下載的圖片、剪貼簿及另外分享的內容不會隨分頁紀錄清除。不要輸入個資，使用外部 AI 請由成人操作。</p>'+
     '<p>共用模式可在本分頁重新整理後繼續。使用完請按「結束並清除暫存」，避免瀏覽器還原分頁時看見內容。</p>'+
     '<p>個人模式會讀取並保存長期紀錄，含同一網址的舊版資料。新分頁預設使用共用模式。兩種模式分開存放，切換前請先完成目前操作。</p>'+
     btn(schoolStore.personal?'切回共用模式':'使用個人模式／讀取舊紀錄','schoolStore.changeMode()','secondary')+
@@ -1680,9 +1694,30 @@ function learnGo(k){atlas991.course924.go(k)}
 function learnAnswer(ok){let r=languageUnits[learnId],e=diagExtra[learnId];learnFeedback=ok?'答對了！請再用自己的話解釋。':'再想想：'+(e?e[3]:r[2]+'。'+r[9]);if(ok){learnPassed=true;learnProgress[learnId]=true;try{schoolStore.setItem('math-learn-v33',JSON.stringify(learnProgress))}catch{}}learnRender();$('extras924').open=true;$('extras924').scrollIntoView({block:'nearest'})}
 
 const practiceBefore=begin;begin=function(e){if(e==='練習')practice34Home();else practiceBefore(e)};
-let p34={g:+grade||1,id:-1,mode:'mixed',count:10},p34run={},p34history=[];try{p34history=JSON.parse(schoolStore.getItem('math-practice-v34')||'[]')}catch{}
+let p34={g:+grade||1,id:-1,mode:'mixed',count:10},p34run={};
+// A missing grade slot reads only matching rows of the original, untouched v34 snapshot.
+function historyGrade9351(row){
+ if(!row||!Number.isInteger(row.i)||!Number.isInteger(row.k)||row.k<0||row.k>7)return 0;
+ return Number(languageUnits[row.i]?.[0])||0
+}
+function recent9351(g){
+ const base='math-practice-v34',raw=schoolStore.getItem(base+'-'+g)??schoolStore.getItem(base);
+ try{
+  const rows=JSON.parse(raw||'[]');
+  return Array.isArray(rows)?rows.filter(x=>historyGrade9351(x)===+g):[]
+ }catch{return []}
+}
+function remember9351(rows){
+ const groups=new Map();
+ for(const row of rows){
+  const g=historyGrade9351(row);if(!g)continue;
+  if(!groups.has(g))groups.set(g,[]);
+  groups.get(g).push(row)
+ }
+ for(const [g,items] of groups)schoolStore.setItem('math-practice-v34-'+g,JSON.stringify(items))
+}
 const p34types=['詞義','生活用語','情境解題','算式與表示','找錯與改錯','新情境應用','🖼️ 看圖理解','🔍 檢查 AI 回答'];
-function practice34Home(){app.innerHTML=`<section class="room917 t9174"><h2><svg xmlns="http://www.w3.org/2000/svg" width="100" height="90" viewBox="0 0 100 90" fill="none" stroke="#183956" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(6 50 46)"><path d="M47 27Q38 16 24 24C14 30 8 58 10 68Q15 85 32 67L39 60H60L71 71Q88 83 91 65Q93 48 81 27Q70 16 55 27Z" fill="#258e8f"/><path d="M47 22Q35 13 23 20C14 25 7 57 11 65Q18 74 30 61L38 53H61L72 64Q89 76 90 60Q89 36 79 22Q68 13 55 22Z" fill="#63dcd1"/><path d="M21 38H41M31 28V48" stroke-width="6"/><circle cx="69" cy="31" r="5" fill="#fff290"/><circle cx="77" cy="42" r="5" fill="#ff937b"/><path d="M46 46h8" stroke-width="4"/></g><path transform="translate(88 13) scale(0.55)" d="M0 -12Q1 -2 10 0Q1 2 0 12Q-2 2 -10 0Q-2 -2 0 -12Z" fill="#f6ac26" stroke="#f6ac26" stroke-width="2"/></svg>我想練習</h2><p>想換一題試試？選「看圖理解」。想抓出 AI 的錯誤？選「檢查 AI 回答」。</p><div class="grid">${[1,2,3,4,5,6].map(g=>btn(g+'年級',`p34.g=${g};p34.target927=null;p34.id=-1;practice34Home()`,g===p34.g?'':'secondary')).join('')}</div><label for="pick925id">練習觀念</label><select id="pick925id" onchange="p34.target927=null;p34.id=+this.value;$('focus927').innerHTML=practiceInfo928()"><option value="-1">本年級綜合練習</option>${languageUnits.map((r,i)=>+r[0]===p34.g?`<option value="${i}" ${p34.id===i?'selected':''}>${esc(r[1])}</option>`:'').join('')}</select><label for="pick925mode">練習方式</label><select id="pick925mode" onchange="p34.mode=this.value;$('focus927').innerHTML=practiceInfo928()"><option value="mixed">混合練習</option>${[0,1,6,7,2,3,4,5].map(i=>`<option value="${i}" ${p34.mode===String(i)?'selected':''}>${p34types[i]}</option>`).join('')}</select><label for="pick925count">題數上限</label><select id="pick925count" onchange="p34.count=+this.value;$('focus927').innerHTML=practiceInfo928()">${[5,10,20].map(n=>`<option ${p34.count===n?'selected':''}>${n}</option>`).join('')}</select><div id="focus927" aria-live="polite">${practiceInfo928()}</div>${btn('開始練習','practice34Start()')}${btn('複習上次錯題','practice34Retry()','secondary')}${btn('原有練習教室','practiceBefore("練習")','secondary')}${btn('回首頁','kidHome()','secondary')}</section>`}
+function practice34Home(){app.innerHTML=`<section class="room917 t9174"><h2><svg xmlns="http://www.w3.org/2000/svg" width="100" height="90" viewBox="0 0 100 90" fill="none" stroke="#183956" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(6 50 46)"><path d="M47 27Q38 16 24 24C14 30 8 58 10 68Q15 85 32 67L39 60H60L71 71Q88 83 91 65Q93 48 81 27Q70 16 55 27Z" fill="#258e8f"/><path d="M47 22Q35 13 23 20C14 25 7 57 11 65Q18 74 30 61L38 53H61L72 64Q89 76 90 60Q89 36 79 22Q68 13 55 22Z" fill="#63dcd1"/><path d="M21 38H41M31 28V48" stroke-width="6"/><circle cx="69" cy="31" r="5" fill="#fff290"/><circle cx="77" cy="42" r="5" fill="#ff937b"/><path d="M46 46h8" stroke-width="4"/></g><path transform="translate(88 13) scale(0.55)" d="M0 -12Q1 -2 10 0Q1 2 0 12Q-2 2 -10 0Q-2 -2 0 -12Z" fill="#f6ac26" stroke="#f6ac26" stroke-width="2"/></svg>我想練習</h2><p>想換一題試試？選「看圖理解」。想抓出 AI 的錯誤？選「檢查 AI 回答」。</p><div class="grid">${[1,2,3,4,5,6].map(g=>btn(g+'年級',`setGradeKid(${g});practice34Home()`,g===p34.g?'':'secondary')).join('')}</div><label for="pick925id">練習觀念</label><select id="pick925id" onchange="p34.target927=null;p34.id=+this.value;$('focus927').innerHTML=practiceInfo928()"><option value="-1">本年級綜合練習</option>${languageUnits.map((r,i)=>+r[0]===p34.g?`<option value="${i}" ${p34.id===i?'selected':''}>${esc(r[1])}</option>`:'').join('')}</select><label for="pick925mode">練習方式</label><select id="pick925mode" onchange="p34.mode=this.value;$('focus927').innerHTML=practiceInfo928()"><option value="mixed">混合練習</option>${[0,1,6,7,2,3,4,5].map(i=>`<option value="${i}" ${p34.mode===String(i)?'selected':''}>${p34types[i]}</option>`).join('')}</select><label for="pick925count">題數上限</label><select id="pick925count" onchange="p34.count=+this.value;$('focus927').innerHTML=practiceInfo928()">${[5,10,20].map(n=>`<option ${p34.count===n?'selected':''}>${n}</option>`).join('')}</select><div id="focus927" aria-live="polite">${practiceInfo928()}</div>${btn('開始練習','practice34Start()')}${btn('複習上次錯題','practice34Retry()','secondary')}${btn('原有練習教室','practiceBefore("練習")','secondary')}${btn('回首頁','kidHome()','secondary')}</section>`}
 const terms925=[[["幾個", "一共有多少", "排在哪個位置", "手指從第一顆移到最後一顆。"], ["第幾個", "從指定的一頭數到它的位置", "整排有多少個", "沿著箭頭走，碰到星星就停。"], ["從右數", "把最右邊當第一個", "把最左邊當第一個", "看看箭頭的起點靠哪一邊。"]], [["比較多少", "看看哪一邊的數量多", "看看哪一邊的東西大", "試著讓每個人拿一顆球。"], ["一樣多", "一個配一個，兩邊都剛好配完", "只要排成兩排就好", "一個人配一顆球，有沒有剩下？"], ["數量不變", "拉開距離，顆數還是一樣", "拉開距離，顆數就變多", "看上下兩排的珠子能不能配成對。"]], [["十位", "表示有幾個十", "表示有幾個一", "想想十枝筆綁成一束，要看哪一格。"], ["個位", "表示有幾個一", "表示有幾個十", "找找哪一格記下沒綁成束的筆。"], ["湊十", "集滿十個一換成一個十", "集滿十個一換成一個百", "數數這張卡片一共有幾格。"]], [["分解", "把全部拆成幾部分", "再拿一份加進去", "看看一整條被分成幾段。"], ["合成", "把幾部分放在一起", "從一堆裡拿走一些", "想像把兩種顏色的蘋果放進同一籃。"], ["未知的部分", "知道全部後，還沒找出來的那一份", "已經知道的全部", "看問號占了整條，還是其中一段。"]], [["共有", "把兩邊合起來有多少", "一邊比另一邊多多少", "想想兩種顏色是不是都要算。"], ["又買", "在原來的數量上再增加", "從原來的數量裡拿走", "把新買的綠蘋果接在紅蘋果後面。"], ["往前數", "沿著數字變大的方向數", "沿著數字變小的方向數", "看起點和每一步落下的位置。"]], [["剩下", "拿走一些後還有的", "被拿走的那些", "打叉的已經送出去了。"], ["相差", "一邊比另一邊多多少", "兩邊全部合起來有多少", "兩條左端對齊，看看另一頭。"], ["還缺", "要再補多少才夠", "現在已經有多少", "想想應該看塗色的格子還是空位。"]], [["等號", "左右兩邊的值一樣", "右邊的數一定比較大", "天平有往哪邊斜嗎？"], ["算式相等", "兩個算式算出來一樣多", "兩個算式要寫得完全一樣", "分別數數上下兩排的點。"], ["算式裡的空格", "要找出來的數", "永遠代表零", "把短的兩段接成整條，哪一段還不知道？"]], [["元", "表示錢有多少的單位", "表示硬幣有幾枚", "看看硬幣上寫的數字一樣嗎？"], ["還要付", "付到剛好還差的錢", "已經交給店員的錢", "尺要 15 元，圖裡是已經付的錢。"], ["找錢", "店員退回多收的錢", "商品的價錢", "把付的 10 元分成花掉的和拿回來的。"]], [["長度", "從一端到另一端有多長", "圖形裡面有多大", "從左端開始，看看每排接了幾格。"], ["高度", "從底部到頂端有多高", "底下排得有多寬", "兩座塔都站在同一條線上。"], ["對齊", "讓比較的兩端從同一位置開始", "只要看最右端就好", "兩條紙帶的左端都在同一條線上嗎？"]], [["整點", "長針指著 12 的時刻", "長針指著 6 的時刻", "先找到比較長的指針。"], ["半點", "過了整點 30 分鐘", "過了整點 6 分鐘", "長針從 12 走到 6，走了多少圈？"], ["昨天", "今天的前一天", "今天的後一天", "先找到 18 日，再往日期小的方向看。"], ["明天", "今天的後一天", "今天的前一天", "先找到 23 日，再往日期大的方向看。"]], [["圓形", "圓圓的平面圖形，沒有角", "有三條直邊的圖形", "手指沿著邊走，看看會不會遇到尖角。"], ["三角形", "三條直邊圍成的圖形", "四條直邊圍成的圖形", "找一個角出發，沿著外框走一圈。"], ["正方形", "四邊等長，四個角都是直角", "只要有四條邊就可以", "比較甲、乙的邊長和角。"], ["長方形", "四個角都是直角的四邊形", "只要有一條長邊的圖形", "想像把書本的角貼在圖形的角上。"], ["五邊形", "由五條直邊圍成的圖形", "有五個圓圈的圖形", "沿著每張卡片的外框數直邊。"], ["球", "圓滾滾的立體物品", "紙上畫的一個圓", "哪一個像可以拿在手上的皮球？"], ["分類", "照相同的特徵分組", "把所有東西混在一起", "先忽略顏色，找外形一樣的圖。"]], [["百位", "表示有幾個百", "表示有幾個十", "從右往左找個位、十位，再往左看。"], ["三位數", "百位、十位、個位組成，百位不為零", "三個數字都不能有零", "看看 306 中間的 0 有沒有占位置。"], ["十個十", "一百", "一千", "每排十格，從第一排數到第十排。"]], [["進位", "滿十個一就換成一個十", "滿十個一就多一個一", "看看上排的點怎麼重新分成兩組。"], ["退位", "拿一個十換成十個一", "拿一個十換成一個一", "個位的 2 不夠減 6，可以拆開哪一捆？"], ["借一個十", "十位少一，個位多十", "十位不變，個位多十", "拆開一捆後，整捆的數量會怎樣？"]], [["原來的量", "發生變化以前有的量", "增加以後的總量", "添了 5 張才有 12 張，問號在哪一段？"], ["增加量", "後來比原來多出的量", "增加以後的全部", "看下排比上排多出來的那一截。"], ["剩餘量", "原有的扣掉拿走的量", "原有的加上拿走的量", "打叉的兩顆要不要算進去？"]], [["每盒", "一盒裡有多少", "全部有幾盒", "先只看第一個框。"], ["每排", "一排裡有多少", "一共有幾排", "手指沿第一排橫著數。"], ["組數", "分成了幾組", "每組有幾個", "一個框代表一組，看看有幾個框。"], ["幾倍", "包含幾個一樣多的量", "兩個量相差多少", "把上排當一份，看下排能排幾份。"]], [["先加再減", "先增加，再拿走", "先拿走，再增加", "沿著箭頭讀兩個符號。"], ["先減再加", "先用掉，再得到", "先得到，再用掉", "看看第一個箭頭後面是哪個符號。"], ["中間量", "第一步做完時的量", "全部做完才得到的量", "先停在中間的黃色方框。"]], [["平均分", "分完後每份都一樣多", "只要分完就好", "比較兩個框裡的糖果。"], ["每份", "平均分後其中一份的量", "全部物品合起來的量", "一人拿一框，先看其中一框。"], ["公平分法", "兩人最後拿到一樣多", "原來拿得多的人一直多拿", "試想上排拿一格給下排後的樣子。"]], [["公分", "量長度的單位", "量時間的單位", "看看尺上兩個相鄰數字之間的距離。"], ["公尺", "一公尺有 100 公分", "一公尺有 10 公分", "每一格長 10 公分，把十格接起來。"], ["兩端的距離", "終點和起點相隔的長度", "只讀終點的數字", "先找出兩端分別對著哪個刻度。"]], [["容量", "容器最多能裝多少", "空容器有多重", "用同一種小杯倒滿兩個壺，一格代表一杯。"], ["重量", "物品的輕重", "容器能裝幾杯水", "天平兩邊的盤子在哪個高度？"], ["大小和輕重", "看起來大也可能比較輕", "大的一定比較重", "看看空盒和小石子哪一邊沉下去。"]], [["幾點幾分", "時鐘指出的時刻", "月曆上的日期", "分別找短針和長針。"], ["經過時間", "從開始到結束過了多久", "最後時鐘指的時刻", "從 3 點 50 分出發，注意後面兩段。"], ["一星期", "連續七天", "連續十天", "月曆的一橫排有幾天？"]], [["邊", "圍成多邊形的每條線段", "兩條邊相接的點", "沿圖形走一圈，留意走過的直線段。"], ["角", "兩條邊從同一點張開的部分", "一條邊的長度", "找外框轉彎的地方。"], ["按邊數分類", "把邊數相同的放一起", "只把顏色相同的放一起", "甲、乙、丙各有幾條直邊？"], ["數量差", "一組比另一組多多少", "兩組一共有多少", "每格一票，對齊後看多出的格子。"]], [["位值", "數字在不同位置代表的量", "同一個數字放在哪裡都一樣大", "從右邊開始，找出 6 在哪一位。"], ["進到萬位", "每十個千換成一個萬", "每十個百換成一個萬", "每顆代表一千，兩框合起來有幾顆？"]], [["分裝", "知道每袋裝多少，找能裝幾袋", "知道袋數，找每袋平均裝多少", "先看一框固定裝幾顆，再看框外還有幾顆。"], ["平分", "知道人數，找每人能分到多少", "知道每袋裝多少，找需要幾袋", "一人一框，沒放進框的先留著。"]], [["乘除互逆", "用乘法和除法互相檢查", "把乘號換成除號，答案都不變", "看看每排有幾格、共有幾排、合起來幾格。"]], [["估算", "用接近的數求大約的結果", "每次一定要算出完全精確的結果", "在數線上看看 192 靠近哪一端。"]], [["分數", "把整體平均分，表示取了幾份", "只數塗了幾份，不管每份是否等大", "先數整條有幾格，再數塗色的格子。"]], [["十分之一", "把 1 平分成十份的其中一份", "把 1 平分成一百份的其中一份", "整條紙帶代表 1，看看一小格有多長。"]], [["公斤", "量重量的單位，等於 1000 公克", "量容量的單位，等於 1000 毫升", "一包米重 500 公克，看看一袋有幾包。"], ["公升", "量容量的單位，等於 1000 毫升", "量重量的單位，等於 1000 公克", "看量杯旁的單位和最上面的刻度。"]], [["毫米", "一公分的十分之一", "一公分的十倍", "先數尺上從 0 到 1 公分有幾個小間隔。"], ["秒", "一分鐘的六十分之一", "一分鐘的一百分之一", "注意圖中第一段走了幾秒。"]], [["直角", "轉四分之一圈形成的角", "轉半圈形成的角", "看看兩條邊中間的小方角。"]], [["周長", "沿外框繞一圈的總長", "鋪滿裡面需要的方格數", "想像要在花圃旁圍籬笆。"], ["面積", "平面裡面有多大", "沿外框繞一圈有多長", "想像要把每一格都鋪上草皮。"]], [["統計表", "把分類和數量整理在表格裡", "只寫總數，不分種類", "從組別往下看，找一找每組的票數。"]], [["萬位", "表示有幾個一萬", "表示有幾個一千", "先看右邊四個數字，再看左邊一級。"], ["億位", "表示有幾個一億", "表示有幾個一萬", "從個級往左讀，找出萬級左邊的那一級。"]], [["先乘除後加減", "沒有括號時，先算乘除再算加減", "沒有括號時，先算加減再算乘除", "找出圖上哪兩個數先算成一組。"], ["括號", "標出需要先處理的部分", "標出最後才算的部分", "看哪兩個數被一對彎線包起來。"], ["同級運算", "只有乘除或只有加減時，從左往右算", "只有乘除時，一律先乘後除", "看圖上除號和乘號出現的順序。"]], [["分配律", "拆成兩塊，各自乘完再相加", "拆成兩塊，只要其中一塊乘就好", "比較兩種顏色各有幾排。"], ["乘法交換律", "交換兩個因數的位置，積不變", "交換兩個因數的位置，積一定改變", "想像把格子紙轉九十度，格子有少嗎？"], ["乘法結合律", "三個數連乘，可以改變先乘哪兩個", "三個數連乘，只要乘其中兩個就好", "先看每盒幾顆，再看共有幾盒。"]], [["四捨五入到十位", "看個位決定十位是否進一", "看十位決定十位是否進一", "找出 460 和 470 中間的數。"], ["四捨五入到百位", "看十位決定百位是否進一", "只看個位決定百位是否進一", "看看 750 在兩端之間的哪裡。"]], [["等值分數", "寫法不同，代表的量相同", "只要分子一樣，代表的量就相同", "比較上下兩條塗色部分的終點。"], ["假分數", "分子大於或等於分母", "分子一定小於分母", "看看塗色部分有沒有滿一整條。"]], [["同分母分數加法", "每份大小不變，把份數加起來", "分子相加，分母也相加", "加上黃色部分後，每格的大小有改變嗎？"], ["同分母分數減法", "分母不變，扣掉拿走的份數", "分子和分母都要相減", "剪掉橘黃色部分後，看剩下的格子有多大。"]], [["百分之一", "把 1 平分成一百份的一份", "把 1 平分成十份的一份", "整張是 1，一小格和一整排有何不同？"]], [["從右側量角", "起始邊貼著右側的零度線", "起始邊貼著左側的零度線", "先找水平底邊從頂點往哪邊伸。"], ["從左側量角", "起始邊貼著左側的零度線", "起始邊貼著右側的零度線", "找水平底邊那一側的起始刻度。"]], [["平行線", "同一平面上一直延伸也不相交的兩條直線", "延長後一定會相交的兩條直線", "比較兩條鐵軌不同地方的間距。"], ["垂直", "兩條直線相交成直角", "只要兩條直線相交就可以", "看看交點旁有什麼小記號。"], ["等腰三角形", "至少有兩條邊等長的三角形", "三條邊長都不同的三角形", "在兩條斜邊上找相同的短線。"], ["多邊形", "由直線段首尾相接圍成的平面圖形", "外框只能由圓弧圍成的圖形", "沿著甲、乙、丙的邊界走一圈。"]], [["長方形面積", "長乘寬，表示裡面有多大", "長和寬相加再乘二，表示一圈的長度", "一格是一平方單位，先找出一排有幾格。"], ["長方形周長", "兩條長和兩條寬的長度總和", "長乘寬得到的方格總數", "沿著紅線走，看看會經過幾條邊。"]], [["體積", "立體物品占了多少空間", "物品表面一圈有多長", "想像把整塊積木拆成一顆顆小方塊。"], ["分層計算", "每層一樣多時，用每層個數乘層數", "只要數最上面一層", "比較上下兩層各排了多少方塊。"]], [["公里", "長度單位，等於一千公尺", "長度單位，等於一百公尺", "先看圖中兩段路的單位是否相同。"], ["經過時間", "開始到結束之間的時間長度", "只讀結束時鐘面上的時刻", "沿時間順序看兩段各花多久。"], ["分和秒", "時間每滿六十秒換一分鐘", "時間每滿一百秒換一分鐘", "把圖中的 120 秒分成兩段一樣長的時間。"]], [["長條圖", "用長條的長度表示數量", "用長條之間的空隙表示數量", "從同一條底線往上看。"], ["折線圖", "依順序把資料點連起來看變化", "把資料任意排好再連線都一樣", "沿著甲、乙、丙看線往哪裡走。"]], [["因數", "能把一個整數整除的正整數", "除完一定還有剩下的數", "看每袋一樣多時，袋子外面還有沒有剩。"], ["倍數", "把一個數乘上整數得到的數", "把一個數加上任意數得到的數", "看數線上每一步跨了幾格。"], ["公因數", "能同時整除這兩個數的正整數", "能整除其中一個就一定可以", "試著用同樣大小的框分別圈兩排。"], ["公倍數", "同時是兩個數的倍數", "只要是其中一個數的倍數", "看看哪裡上下兩排都有記號。"], ["因數配對", "兩個正整數相乘剛好是原數", "兩個正整數相加剛好是原數", "看看長方形每排有幾格、共有幾排。"]], [["約分", "分子分母同除以大於一的公因數", "只把分母除以一個數", "比較合併小格前後，塗色長度有沒有改變。"], ["擴分", "分子分母同乘一個大於一的整數", "只把分子乘上一個整數", "看看上面的一格對應下面幾格。"], ["通分", "把分數改寫成分母相同的等值分數", "只把兩個分數的分子改成一樣", "兩條一樣長，怎麼切才能讓小格一樣大？"], ["最簡分數", "分子和分母的最大公因數是 1", "只要分子比分母小就可以", "看看小格合併後，還能不能再一起分組。"]], [["異分母分數加法", "先換成同樣大小的份，再合計份數", "分子和分母分別相加", "把上排的一半對到下排的小格。"], ["異分母分數減法", "先通分，再扣去相同單位的份數", "直接把分母相減當成新分母", "上排一小段相當於下排幾小段？"], ["帶分數退位", "把一個整體換成等值的分數", "從整數借一後，分子只加一", "數一數一整條有幾個四分之一。"]], [["整數的幾分之幾", "先把總量平分，再取需要的份數", "只看分母決定最後要取幾份", "把一框看成一份，看看共有幾份。"], ["分數乘分數", "在一部分裡再取一部分", "把兩部分的面積全部相加", "看兩個方向都被選到的小格。"], ["乘以小於 1 的正分數", "正數乘完會比原來小", "正數乘完一定比原來大", "比較塗色部分和整條的長度。"]], [["整數相除與分數", "被除數作分子，除數作分母", "除數作分子，被除數作分母", "兩張餅分給三人，每人從每張各拿一份。"], ["商", "除法得到的結果", "拿來除的那個數", "把七小份每四份拼成一整條。"], ["平分時的分母", "表示整體被平分成幾份", "表示已經拿走幾份", "比較全部小格和塗色小格的數量。"]], [["小數乘整數", "把相同的小數量重複幾次", "把小數點拿掉再直接當成答案", "兩種顏色各占幾個十分之一？"], ["小數除以正整數", "把原來的小數量平均分成幾份", "把原來的小數量重複幾次", "看看兩種顏色各自有幾格。"], ["小數乘小數", "取一個量的小數倍", "把兩個小數直接相加", "找橫向和直向同時塗到的格子。"]], [["比率", "比較量除以基準量", "比較量減掉基準量", "把整張座位圖當成一個整體。"], ["百分率", "用每一百份中有幾份來表示比率", "只要在原來的數後面加百分號即可", "看看整張圖有幾格。"], ["打七折", "要付原價的七成", "要省下原價的七成", "十份中，塗色部分代表要付的錢。"], ["達成率", "實際完成量除以目標量", "目標量除以實際完成量", "上排是目標，下排是完成的數量。"]], [["三角形面積", "底乘對應的高，再除以二", "底乘斜邊，不必除以二", "想像再拿一面相同的旗子拼在一起。"], ["平行四邊形的高", "兩條平行底邊之間的垂直距離", "任意一條斜邊的長度", "在圖中找小方角和虛線。"], ["梯形面積", "上底與下底相加，乘高再除以二", "只取下底乘高", "想像把另一個相同的梯形倒過來拼。"], ["等底等高", "底一樣長，對應的高也相等", "三條邊都必須一樣長", "看看兩個頂點和底邊之間的垂直距離。"]], [["體積", "物體在空間中占的大小", "物體外面所有面的面積和", "想像把每層都拆成單位方塊。"], ["容積", "容器內部能容納的空間大小", "連同容器外殼一起算的體積", "這些小方塊是放進盒子裡的。"], ["容量", "容器可以裝多少液體", "空容器本身的重量", "看看量杯旁的刻度和單位。"], ["排水量", "物品浸入後排開的水量", "放入物品後的全部讀數", "比較原來的虛線和現在的水面。"]], [["公畝", "一公畝是 100 平方公尺", "一公畝是 10 平方公尺", "一格一平方公尺，數數有幾排、幾欄。"], ["公頃", "一公頃是 100 公畝", "一公頃是 10 公畝", "每小格一公畝，看看整片田有幾格。"], ["平方公里", "一平方公里是 100 公頃", "一平方公里是 10 公頃", "每小格一公頃，整張有幾排幾欄？"], ["邊長和面積的倍數", "正方形邊長變幾倍，面積就變成該倍數的平方", "正方形面積和邊長永遠變成相同倍數", "橫向和直向各變成原來幾倍？"]], [["對稱軸", "沿著它對摺，圖形兩側完全重合", "只要把圖形分成兩塊就可以", "想像沿紅線把左邊翻到右邊。"], ["對應點", "沿對稱軸對摺後會重合的兩點", "任意選在軸兩側的兩點", "從紅線出發，往左右兩側數格子。"], ["對稱點的距離", "兩點到對稱軸的距離相等", "離軸的距離可以任意不同", "比較左點、右點和紅線之間各有幾格。"], ["對稱軸條數", "有幾條不同的線能讓圖形對摺後重合", "圖形有幾條邊就一定有幾條對稱軸", "試想沿長方形的對角線摺，邊會重合嗎？"]], [["時間乘法", "算幾段相同的時間合起來有多久", "把一次的時間和次數直接相加", "圖中每一段練習都花同樣的時間。"], ["時間除法", "把一段時間平均分或找能分成幾段", "把時間的數字和份數直接相加", "把一整條當成 90 分鐘，看看怎麼分。"], ["時間進位", "分鐘滿 60 就換成一小時", "分鐘滿 100 才換成一小時", "從 1 時 45 分開始，看看多久會到整點。"]], [["質數", "大於一，只有一和自己兩個正因數", "只要是奇數就一定是質數", "五個格子，除了排成一行或一列，還能排成完整長方形嗎？"], ["合數", "大於一，除了一和自己還有別的正因數", "只有一和自己兩個正因數", "看看 12 格能排成幾排、幾欄。"], ["質因數", "一個數的因數中，屬於質數的那些數", "分解時出現的所有數都算", "沿著樹枝往下看，哪些數還能繼續拆？"]], [["最大公因數", "能同時整除兩個數的最大正整數", "同時是兩個數的最小正倍數", "把兩排都剪成一樣長的小段，要多長才剛好？"], ["最小公倍數", "兩個數共同的正倍數中最小的一個", "能同時整除兩個數的最大正整數", "從零往右找兩排記號第一次再相遇的位置。"], ["最多分組", "找出能把每種物品都平均分完的最大組數", "把兩種物品的總數直接當作組數", "同一組數要能同時分完筆和書。"]], [["包含除", "知道每份大小，找總量裡有幾份", "知道份數，找每份有多少", "一小格是一杯，看看塗色部分裝得滿幾杯。"], ["倒數", "兩個數相乘等於一，互為倒數", "兩個數相加等於一，互為倒數", "想一想幾個五分之一能拼成一整條。"], ["除以小於 1 的正分數", "正數除完會比原來大", "正數除完一定比原來小", "每三分之一條剪一段，比一比繩子條數和小段數。"]], [["商不變的規律", "被除數和除數同乘相同的非零數，商不變", "只把除數乘十，商也不變", "把總量和每杯的量都換成小格來數。"], ["近似值", "按照需要取接近原數的值", "一定與原來的數完全相等", "看看三分之一落在數線上哪兩個小數之間。"], ["除法驗算", "整除時，用商乘除數看能否回到被除數", "整除時，用商加除數看能否回到被除數", "把兩份一樣多的水合回去。"]], [["分數和小數等值", "同一個量可以用分數或小數表示", "分母是多少，小數點後面就寫多少", "看看兩條塗色部分的右端有沒有對齊。"], ["分數小數混合運算", "依運算順序算，必要時換成相同表示方式", "不論符號都先把小數算完", "找找圖中哪一段被圈成一組。"], ["括號的作用", "先算括號裡的部分", "只要有乘法就不必看括號", "看看哪兩個數被包在一起。"]], [["比", "按照先後順序比較兩個量", "把兩個量合成一個總數", "上排是果汁，下排是水，先說的是誰？"], ["比值", "前項除以後項", "後項除以前項", "先找到哪一排代表前項，哪一排代表後項。"], ["等比", "兩個比的比值相等", "兩個比的前後項相差一樣多", "試著把兩排都改成每兩格一組。"]], [["正比", "一個量變幾倍，另一個量也變相同倍數", "兩個量只要一起增加就成正比", "比較買一枝、兩枝、三枝的總價。"], ["正比圖", "通過原點的直線", "任何向上升的直線都可以", "追著藍線往左看，買零枝要付多少？"], ["不成正比", "兩個量的比值沒有固定不變", "只要兩個量都變大就一定成正比", "一公里 15 元，兩公里 20 元，倍數相同嗎？"]], [["打八折", "付原價的百分之八十", "省下原價的百分之八十", "整條是原價，塗色部分是要付的錢。"], ["加兩成", "在原價之外，再加原價的百分之二十", "售價只剩原價的百分之二十", "比較下排比上排多了幾份。"], ["基準量", "用來當作百分之百的量", "永遠是折扣後的價錢", "打折前和打折後，哪一排代表完整的十份？"]], [["速率", "單位時間內走的距離", "走完全程花的時間", "每一跳用一小時，看看跨了幾公里。"], ["速率換算", "把距離和時間換成指定單位，實際快慢不變", "只改單位名稱，數字永遠不變", "從每小時換成每秒，要經過幾次時間換算？"], ["同向追趕的速率差", "兩人每單位時間走的距離相差多少", "兩人每單位時間走的距離總和", "兩人同時往前跑，比較上排多出的一段。"]], [["直徑", "通過圓心，兩端都在圓上的線段", "從圓心到圓上一點的線段", "看看水平線穿過了哪個點，兩端在哪裡。"], ["圓周長", "沿著圓的外緣繞一圈的長度", "整個圓面占的大小", "想像輪子滾動一圈，哪個部分會碰到地面？"], ["圓面積", "圓內部所占的平面大小", "沿著圓的邊緣繞一圈的長度", "想像要把花壇裡面全部鋪滿草皮。"]], [["圓心角", "頂點在圓心，兩邊沿半徑張開的角", "頂點在圓周上任意位置的角", "找出每片扇形尖端相遇的點。"], ["弧長", "圓周上兩點之間某段曲線的長度", "把那段曲線和兩條半徑全部加起來", "手指沿橘色的彎線走。"], ["扇形面積", "兩條半徑和一段弧圍成的區域大小", "兩條半徑和一段弧的總長", "看塗色區域占整個圓的多少。"], ["扇形周長", "一段弧加兩條半徑的長度", "只量扇形彎曲部分的長度", "從圓心出發，沿扇形的邊走回圓心。"]], [["比例尺", "相同單位下，圖上距離與實際距離的比", "圖上距離與實際距離相加的總和", "上排每格一公分，下排每格一公尺，先統一單位。"], ["等比放大", "每條對應邊都乘上相同的大於一的倍數", "只拉長一邊，其他邊不變", "比較新舊兩張圖的長和寬。"], ["等比縮小", "每條對應邊都乘上相同的小於一的正數", "不管原來多長，每條邊都減去同樣的長度", "從左圖到右圖，橫向和直向各縮到原來的多少？"]], [["柱體體積", "底面積乘以高", "底面積加上高", "先找一層有幾個方塊，再看一共有幾層。"], ["圓柱體積", "圓形底面積乘高", "底面圓周長乘高", "想像把一片片圓形薄片疊到指定高度。"], ["表面積", "立體外面所有面的面積總和", "立體裡面能裝的空間大小", "盒子攤開後，有幾個面要包上紙？"]], [["和差問題", "知道兩量的總和及相差多少，找兩量", "只知道兩量的總和就能確定各是多少", "看兩排相同的部分和上面多出來的部分。"], ["和倍問題", "知道總和與倍數關係，找出兩個量", "知道差和倍數關係，找出兩個量", "兩排合起來有 28 元，把每一格當一份。"], ["差倍問題", "知道相差多少及倍數關係，找出兩個量", "知道總和與倍數關係，找出兩個量", "多出的 15 元對應上排哪幾格？"]], [["圓形圖", "用扇形大小表示各部分占全體的比例", "用圓的外框長度表示各部分的數量", "整個圓代表全班，看看塗色的是哪一部分。"], ["可能性", "事情發生的機會有多大", "只要有機會就一定發生", "閉眼抽一顆，每顆機會相同，看看兩色的數量。"], ["不可能", "在題目的條件下絕對不會發生", "雖然很少見，但還是可能發生", "只從圖上的蘋果抽一顆，裡面找得到綠色嗎？"]]];
 // The question id includes both the unit and the word. Old unit-only records still work.
 function p34bank(i){
@@ -1778,12 +1813,12 @@ function title925(x){
 function p34report(){
  stop681();
  const a=p34run.results;
- if(a.length){p34history=a;try{schoolStore.setItem('math-practice-v34',JSON.stringify(a))}catch{}}
+ if(a.length)remember9351(a);
  app.innerHTML=`<section><h2>練習結果</h2><p>已答 ${a.length} 題，答對 ${a.filter(x=>x.ok).length} 題，未使用提示且答對 ${a.filter(x=>x.ok&&!x.hint).length} 題。</p>${a.length?atlas991.path927.report():'<p>還沒作答，保留上次的練習紀錄。</p>'}${btn('再練習錯題與提示題','practice34Retry()')}${btn('選擇其他練習','practice34Home()','secondary')}</section>`
 }
 function practice34Retry(){
- const q=p34history.filter(x=>(!x.ok||x.hint)&&languageUnits[x.i]).map(retry928).filter(Boolean);
- if(!q.length){alert('目前沒有錯題或提示題紀錄。');return}
+ const q=recent9351(p34.g).filter(x=>x.ok===false||x.hint).map(retry928).filter(x=>x&&+languageUnits[x.i]?.[0]===+p34.g);
+ if(!q.length){alert(p34.g+' 年級目前沒有錯題或提示題。可以先選「開始練習」。');return}
  p34launch(p34shuffle(q))
 }
 
@@ -4697,7 +4732,7 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('click',e=>{
  if(!read917.hidden&&!e.target.closest('#mast917,#settings681'))toggleRead917($('nav').querySelector('.prefs917'),false)
 });
-// v9.35.0: state-based student learning route; legacy tools remain accessible.
+// v9.35.1: state-based student learning route; legacy tools remain accessible.
 const legacy970=hub60, home970base=kidHome, key970='math-session970';
 const strategies980=['請畫圖給我看','請說簡單一點','為什麼這樣算','一次問我一題'];
 // One per-grade activity and one reversible previous activity. No image bytes or file names in storage.
@@ -4742,7 +4777,7 @@ function start990(sample=false,prepared=false){
  if($('photo981')?.dataset.loading){guide980('照片正在讀取，請稍候。');return}
  if(!prepared&&!$('flow970'))flow970.state=flow970.read()||newSession980(+grade);
  const s=flow970.state;
- if(!hasTopic980(s)&&!s.draft){
+ if(!hasTopic980(s)&&!s.draft.trim()){
    s.phase='find';flow970.render();guide980('先放入一道題目，也可以用例題練習。');
    $('guide980').insertAdjacentHTML('beforeend',btn('用例題練提問','start990(true)','secondary'));return
  }
@@ -4945,23 +4980,57 @@ function hubQuestion922(s){
 }
 function mountQuestion922(s){
  const root=$('question922'),img=$('img922'),status=$('status922'),field=$('problem922'),start=$('start922');
- const original=pics981.get(s?.photoKey)||'',initial=field.value.trim();
+ const g=+grade,saved=scratch9351.read(g),prior=s?.problem?.trim()||'';
+ const original=pics981.get(s?.photoKey)||'',initial=prior;
+ let level=saved?.level??s?.coach?.grow935?.l??0;
+ const linked=saved?.ref&&pics981.has(saved.ref)?saved.ref:'';
+ let needsPhoto=saved?saved.photo&&!saved.file&&!linked:!!s?.photoKey&&!original;
  let url=original,blob=null,loading=false,serial=0;
  const existing=meaningful981(s)&&(hasTopic980(s)||s.draft);
  const missing=!!s?.photoKey&&!original;
+ if(saved){
+  field.value=saved.text;
+  blob=saved.file;
+  url=blob?URL.createObjectURL(blob):pics981.get(linked)||'';
+ }
+ const info=document.createElement('div');
+ info.className='scratch9351';info.innerHTML='<span id="memo9351" role="status"></span><button class="secondary local935" type="button" id="discard9351">捨棄草稿</button>';
+ field.after(info);
+ const note=$('memo9351'),discard=$('discard9351');
+ let pending=!!saved;
+ function remember(){
+  const has=!!(field.value.trim()||url||needsPhoto);
+  pending=has;
+  if(!has){scratch9351.drop(g);return}
+  scratch9351.put(g,field.value,level,!!url||needsPhoto,blob||url&&(linked||s?.photoKey))
+ }
+ root.saveLevel=l=>{level=l;if(pending)remember()};
+ discard.onclick=()=>{
+  if(!confirm('捨棄這份尚未開始的草稿嗎？已開始的練習會保留。'))return;
+  scratch9351.drop(g);releasePics981();hub970();grow935.tab(true);$('problem922').focus()
+ };
+ const useText=document.createElement('button');useText.type='button';useText.id='textOnly9351';
+ useText.className='secondary local935';useText.textContent='我已寫完整題目，改用文字';
+ info.after(useText);
+ useText.onclick=()=>{if(!field.value.trim())return;needsPhoto=false;status.textContent='已改用文字，請核對數字和問句。';remember();update()};
+
  function update(){
   const text=field.value.trim(),unchanged=!blob&&url===original&&text===initial;
   $('preview922').hidden=!url;
-  start.disabled=loading||!(url||text||unchanged&&existing&&!missing);
+  start.disabled=loading||needsPhoto||!(url||text||unchanged&&existing&&!missing&&!pending);
+  info.hidden=!pending;discard.disabled=loading;
+  useText.hidden=!needsPhoto;useText.disabled=loading||!text;
+  note.textContent=schoolStore.failed?'目前只能在這個畫面保留，離開前請先複製文字。':(text?'文字已暫存在本分頁。':'')+(url?'重新整理後要再選照片。':needsPhoto?'還差題目照片。':'');
+  if(needsPhoto){$('hint922').textContent='';return}
   for(const id of ['edit922','save922','remove922'])$(id).disabled=loading;
   $('hint922').textContent=url?'圖片只留在本分頁。先遮住姓名。若文字和圖片不同，AI 會收到以文字為準的提醒。':
    unchanged&&existing&&!missing?'可以沿用這一題，或選一張新照片。':'拍照或選照片後，可以裁切、修改數字和問句。也可以只打字。'
  }
- function release(){if(url&&url!==original)URL.revokeObjectURL(url)}
+ function release(){if(url&&url!==original&&url!==pics981.get(linked))URL.revokeObjectURL(url)}
  const observer=new MutationObserver(()=>{if(!root.isConnected){observer.disconnect();release()}});
  observer.observe(app,{childList:true});
  function display(file,src,message){
-  release();url=src;blob=file;img.src=url;loading=false;status.textContent=message;update()
+  release();url=src;blob=file;img.src=url;loading=false;needsPhoto=false;status.textContent=message;remember();update()
  }
  function read(input){
   const file=input.files?.[0];if(!file)return;
@@ -4972,7 +5041,7 @@ function mountQuestion922(s){
   const test=new Image(),src=URL.createObjectURL(file);
   test.onload=()=>{
    if(!root.isConnected||serial!==ticket){URL.revokeObjectURL(src);return}
-   if(initial&&field.value.trim()===initial)field.value='';
+   if(!pending&&!needsPhoto&&initial&&field.value.trim()===initial&& !confirm('要把原來的文字一起用在這張照片嗎？按取消只用照片。'))field.value='';
    display(file,src,'想改題目嗎？按「裁切、改字或數字」，框住要換的地方。')
   };
   test.onerror=()=>{
@@ -4985,7 +5054,7 @@ function mountQuestion922(s){
   $(b).onclick=()=>$(f).click();$(f).onchange=e=>read(e.target)
  }
  $('remove922').onclick=()=>{
-  release();url='';blob=null;img.removeAttribute('src');status.textContent='已移除圖片。';update()
+  release();url='';blob=null;img.removeAttribute('src');status.textContent='已移除圖片。';remember();update()
  };
  $('save922').onclick=()=>saveQuestion922(img,status);
  $('edit922').onclick=()=>{
@@ -4996,11 +5065,11 @@ function mountQuestion922(s){
    if(save)savePng920(file)
   }})
  };
- field.oninput=update;
+ field.oninput=()=>{remember();update()};
  start.onclick=()=>{
   if(start.disabled||loading)return;
   const text=field.value.trim();
-  if(!blob&&url===original&&text===initial&&!missing&&existing){start990();return}
+  if(!blob&&url===original&&text===initial&&!missing&&existing){scratch9351.drop(g);start990();return}
   if(!url&&!text)return;
   if(!new981())return;
   const next=flow970.state;
@@ -5009,13 +5078,13 @@ function mountQuestion922(s){
   if(url){
    if(blob){
     next.photoKey=id981();pics981.set(next.photoKey,URL.createObjectURL(blob))
-   }else next.photoKey=s.photoKey;
+   }else next.photoKey=linked||s.photoKey;
    next.photoPractice922=true;mark981(next,'照片')
   }
-  start990(false,true)
+  start990(false,true);scratch9351.drop(g);releasePics981()
  };
  if(url)img.src=url;
- if(missing)status.textContent='上次的圖片已不在這個分頁。請重新選照片，或寫出完整題目。';
+ if(needsPhoto)status.textContent='請補選原圖，或改用文字。';
  update()
 }
 function validPhoto922(file){
@@ -5080,7 +5149,8 @@ function levels(v,hub){
 }
 function hub(s){
  const r=s?.coach?.grow935;
- home={l:r?.l??0,d:r?.d??0,n:r?.n??0,mine:!!(s?.photoKey||s?.problem&&!sample(s))};
+ const pending=scratch9351.read(+grade);
+ home={l:pending?.level??r?.l??0,d:r?.d??0,n:r?.n??0,mine:!!(pending||s?.photoKey||s?.problem&&!sample(s))};
  return `<div class="grow935" id="home935">${meaningful981(s)?B('接著上次練習 →','resume()','resume935'):''}<h3>今天想怎麼練？</h3><div id="levels935">${levels(home.l,true)}</div>
  <div class="row935 tabs935" id="tabs935">${B('圖解例題','tab(false)','',!home.mine)}${B('我的題目','tab(true)','',home.mine)}</div>
  <div id="examples935" ${home.mine?'hidden':''}>${examples()}</div>
@@ -5104,7 +5174,7 @@ function slide(n){
 }
 function diff(d){home.manual=true;home.d=d;home.n=0;repaint()}
 function repaint(){$('examples935').innerHTML=examples();zy961schedule()}
-function set(l){home.l=l;$('levels935').innerHTML=levels(l,true);if(!home.manual&&home.d!==l&&!home.mine){home.d=l;home.n=0;repaint()}$('levels935').querySelectorAll('button')[l].focus({preventScroll:true})}
+function set(l){home.l=l;$('question922')?.saveLevel?.(l);$('levels935').innerHTML=levels(l,true);if(!home.manual&&home.d!==l&&!home.mine){home.d=l;home.n=0;repaint()}$('levels935').querySelectorAll('button')[l].focus({preventScroll:true})}
 function swap(){const n=(home.n+1)%3;$('slide935').value=n;slide(n)}
 function begin(again=false){
  if(again){
@@ -5335,6 +5405,127 @@ return {slide,find,after,follow,pin,touch,hub,set,tab,diff,swap,begin,prepare,de
 
 function hubIntro990(s){return grow935.hub(s)}
 const pics981=new Map();
+// Pending problems have a shorter lifetime than started exercises, even in personal mode.
+const scratch9351=(()=>{
+ const files=new Map();
+ const key=g=>'math-scratch9351-'+(schoolStore.personal?'p':'s')+'-'+g;
+ function put(g,text,level,photo,file){
+  if(file)files.set(g,file);else files.delete(g);
+  schoolStore.setItem(key(g),JSON.stringify({text,level,photo}))
+ }
+ function read(g){
+  try{
+   const d=JSON.parse(schoolStore.getItem(key(g))||'null');
+   if(typeof d?.text!=='string'||![0,1,2].includes(d.level)||(!d.photo&&!d.text.trim()))return null;
+   const ref=files.get(g);
+   return {...d,file:ref instanceof Blob?ref:null,ref:typeof ref==='string'?ref:''}
+  }catch{return null}
+ }
+ function drop(g){files.delete(g);schoolStore.removeItem(key(g))}
+ return {put,read,drop,clear:()=>files.clear()}
+})();
+function missing9351(s){return !!s?.photoKey&&!pics981.has(s.photoKey)}
+function detach9351(s,text){
+ const old=s.lastContext,oldProblem=s.problem.trim(),a=s.path,c=s.coach,r=c?.grow935;
+ s.photoKey='';s.photoPractice922=false;s.sources=s.sources.filter(x=>x!=='照片');
+ s.problem=text.trim();delete s.repairText9351;
+ if(s.problem)mark981(s,'文字');
+ // Keep the learner's question and follow-ups intact when changing just the source.
+ if(r){
+  r.photo='';r.topic=s.problem;
+  if(/^照片(上方|中間|下方)$/.test(r.chosen||'')){
+   const fragment='我特別想問「'+r.chosen+'」。';
+   r.chosen='';s.draft=s.draft.replace(fragment,'');
+   if(c.prior935)c.prior935=c.prior935.replace(fragment,'')
+  }
+ }
+ if(a){
+  a.desc916='';a.photo916='';a.edited920='';
+  if(a.route916==='pair')a.route916='text'
+ }
+ if(s.draft){
+  const next=context980(s),tag='原題：'+s.problem;
+  if(old&&s.draft.includes(old))s.draft=s.draft.replace(old,()=>next);
+  else if(oldProblem&&s.draft.includes('原題：'+oldProblem))s.draft=s.draft.replace('原題：'+oldProblem,()=>s.problem?tag:'');
+  s.draft=s.draft.replaceAll('我會另外附上題目照片。請先讀出題意、數字和單位讓我確認。沒看到圖或看不清楚時請詢問，不要猜。','')
+    .replaceAll('請以我寫的條件、數字和問句為準，其餘資料看附圖。若改題後的條件不足或互相矛盾，先請我確認。','')
+    .replaceAll('我會另外附上題目照片。','').replace(/\n{3,}/g,'\n\n').trim();
+  if(s.problem&&!s.draft.includes(tag))s.draft=tag+'\n'+s.draft;
+  s.lastContext=next
+ }
+}
+function repair9351(s){
+ const prior=s.path?.photo916===s.photoKey?s.path.desc916||'':'';
+ const initial=s.repairText9351??[s.problem,prior].filter(Boolean).join('\n');
+ stop681();cancelVoice64();
+ app.innerHTML=`<section id="flow970"><div id="repair9351">
+ <h2 tabindex="-1">還差一張題目照片</h2>
+ <p>你的提問還在。照片沒有存檔，請補上同一題的照片，或把整題寫下來。</p>
+ <div class="source9351"><strong>補上原來的照片</strong>
+ <p>只留這一題，先遮住姓名和學校。</p>
+ <input type="file" accept="image/*" hidden id="file9351"><input type="file" accept="image/*" capture="environment" hidden id="camera9351">
+ <div class="tools922"><button type="button" class="local935" id="choose9351">選照片</button><button type="button" class="local935 secondary" id="snap9351">拍照</button></div>
+ <div id="notice9351" role="status"></div><img id="check9351" hidden alt="請確認這是同一道題目">
+ <button type="button" class="local935" id="accept9351" hidden>是這一題，繼續</button></div>
+ <details id="alt9351"><summary>改用文字，把整題寫下來</summary>
+ <label for="full9351">寫出題目的數字、單位和要問的話。</label>
+ <textarea rows="4" placeholder="例如，原來有 8 顆球，送出 3 顆，還剩幾顆？" id="full9351">${esc(initial)}</textarea>
+ <button type="button" class="local935" id="replace9351">題目寫完整了，改用文字</button></details>
+ ${btn('儲存並回首頁','pause970()','secondary')}</div></section>`;
+ const root=$('repair9351'),field=$('full9351'),submit=$('replace9351'),accept=$('accept9351'),img=$('check9351'),msg=$('notice9351');
+ const live=()=>root.isConnected&&flow970.state===s;
+ let url='',ok=false;
+ function release(){if(url)URL.revokeObjectURL(url);url='';ok=false}
+ const observer=new MutationObserver(()=>{if(!root.isConnected){observer.disconnect();release()}});
+ observer.observe(app,{childList:true});
+ function read(input){
+  const file=input.files?.[0];if(!file)return;
+  input.value='';release();img.hidden=accept.hidden=true;img.removeAttribute('src');
+  if(!validPhoto922(file)){msg.textContent='請選 15 MB 以內的照片，例如 JPG 或 PNG。';return}
+  msg.textContent='正在讀取圖片…';
+  const test=new Image(),src=url=URL.createObjectURL(file);
+  test.onload=()=>{
+   if(!live()||url!==src)return;
+   img.src=url;ok=true;img.hidden=accept.hidden=false;
+   msg.textContent='這是原來那一題嗎？'
+  };
+  test.onerror=()=>{if(live()&&url===src){release();msg.textContent='讀不到照片，請換一張。'}};
+  test.src=url
+ }
+ for(const [b,f] of [['choose9351','file9351'],['snap9351','camera9351']]){
+  $(b).onclick=()=>$(f).click();$(f).onchange=e=>read(e.target)
+ }
+ accept.onclick=()=>{
+  if(!live()||!ok||!url)return;
+  pics981.set(s.photoKey,url);url='';delete s.repairText9351;flow970.render()
+ };
+ field.oninput=()=>{s.repairText9351=field.value;submit.disabled=!field.value.trim();flow970.save()};
+ submit.disabled=!field.value.trim();$('alt9351').open=s.repairText9351!=null;
+ submit.onclick=()=>{
+  if(!live()||!field.value.trim())return;
+  detach9351(s,field.value);flow970.render('已改用文字，請核對題目和提問。')
+ };
+ flow970.save();zy961schedule();root.querySelector('h2').focus({preventScroll:true});root.scrollIntoView({block:'start'})
+}
+
+function complete9351(s){
+ return !!s?.draft?.trim()&&!missing9351(s)
+}
+function syncReady9351(s){
+ const input=$('f970draft'),title=$('heading9351'),copy=$('body970')?.querySelector('[onclick="copy970()"]');
+ if(!input||!copy||!title)return;
+ const ready=complete9351(s);
+ copy.disabled=!ready;
+ const label=ready?'我的AI問題準備好了':'請先寫下要問的問題';
+ if(title.dataset.ready!==String(ready)){
+  title.dataset.ready=String(ready);
+  if(title.textContent!==label)title.textContent=label;
+  if(!ready){
+   $('edit980').open=true;$('status970').textContent='請在「查看或修改完整AI問題」寫下提問。'
+  }else if($('status970').textContent.startsWith('請在「查看或修改'))$('status970').textContent=''
+ }
+}
+
 const id981=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2);
 const previousKey981=g=>'math-prev981-'+g;
 function newSession980(g,i=-1){
@@ -5406,7 +5597,7 @@ function updateTopic980(s,i,problem,thought){
 }
 function mark981(s,src){if(!s.sources.includes(src))s.sources.push(src)}
 function readFields980(s,root){
-  if(!root)return;
+  if(!root||root.querySelector('#repair9351'))return;
   if(root.querySelector('#walk912')){trail912.capture(s,root);return}
   fields990(s);const field=k=>root.querySelector('#f970'+k);
   if(field('unit')){
@@ -5429,7 +5620,7 @@ function readFields980(s,root){
   if(field('answer'))s.pending=field('answer').value;
   for(const k of ['reply','unclear','custom'])if(field(k))s[k]=field(k).value;
   if(field('draft')){
-    s.draft=field('draft').value;s.draftOpen=field('draft').closest('details').open
+    s.draft=field('draft').value;s.draftOpen=field('draft').closest('details').open;syncReady9351(s)
   }
   if($('practice980'))s.practice=+$('practice980').value
 }
@@ -5463,6 +5654,7 @@ function restoreView981(snapshot){
 }
 function releasePics981(){
   const active=new Set();
+  for(let g=1;g<=6;g++){const ref=scratch9351.read(g)?.ref;if(ref)active.add(ref)}
   for(let g=1;g<=6;g++)for(const k of [key970+'-'+g,previousKey981(g)]){
     const key=core64.read(k,null)?.photoKey;if(key)active.add(key)
   }
@@ -5515,7 +5707,7 @@ function photo981(input){
 }
 function removePhoto981(){
   const s=flow970.state;delete $('photo981').dataset.loading;
-  s.photoKey='';s.sources=s.sources.filter(x=>x!=='照片');flow970.save();releasePics981();renderPhoto981(s)
+  detach9351(s,s.problem);flow970.save();releasePics981();renderPhoto981(s)
 }
 function voice981(target='problem'){
   const field=$('f970'+target),box=$('voiceStatus981'),s=flow970.state;
@@ -5735,7 +5927,7 @@ function selected981(){
 function ask981(s,message){
   s.draft=teach919(s.draft);
   const only=s.replyOnly&&!s.draft;
-  return '<h2>'+(only?'AI 說了什麼？':'我的AI問題準備好了')+'</h2>'+
+  return '<h2 id="heading9351">'+(only?'AI 說了什麼？':'我的AI問題準備好了')+'</h2>'+
     (only?'':'<div class="context981">'+
     (s.i>=0?'<strong>'+esc(languageUnits[s.i][1])+'</strong>':'')+
     [s.problem,s.thought,trouble63[s.reason]].filter(Boolean).map(x=>'<div>'+esc(x)+'</div>').join('')+'</div>')+
@@ -5753,7 +5945,7 @@ function ask981(s,message){
 }
 function summary981(s){
   return (s.i>=0?languageUnits[s.i][1]:'我的問題')+' · '+({path:s.path?.title||'這題我不會',find:'整理題目',design:'設計 AI 問題',diag:'小測驗',ask:'問 AI',verify:'自己試',report:'看結果'}[s.phase])+
-    (s.turns.length?' · 已追問 '+s.turns.length+' 次':'')+(s.photoKey?' · 有照片題':'')
+    (s.turns.length?' · 已追問 '+s.turns.length+' 次':'')+(missing9351(s)?' · 請補照片':s.photoKey?' · 有照片題':'')
 }
 function hub970(){
   const s=flow970.read();
@@ -5769,6 +5961,7 @@ function hub970(){
 function home981(){
   home970base();
   const g=app.querySelector('.kidgrid'),s=flow970.read();
+  if(g&&scratch9351.read(+grade))g.insertAdjacentHTML('beforebegin','<div class="resume981 scratchHome9351">'+btn('繼續寫我的題目','hub970();$("question922").scrollIntoView({block:"start"})','secondary')+'</div>');
   if(g&&meaningful981(s))g.insertAdjacentHTML('beforebegin','<div class="resume981">'+btn('繼續上次的提問 →','enter981()')+'<div class="note">'+esc(summary981(s))+'</div></div>')
 }
 
@@ -5893,6 +6086,9 @@ const flow970={
   render(message=''){
     const s=this.state;if(!s)return;
     review943=false;
+    if(missing9351(s)&&(['design','ask'].includes(s.phase)||s.phase==='path'&&['review','choose916'].includes(s.path?.page))){
+      repair9351(s);return
+    }
     if(s.phase==='path'){trail912.render(s);return}
     for(const q of [...s.tests,...s.questions])refreshSpec980(q);
     const n=['find','diag'].includes(s.phase)?1:['design','ask'].includes(s.phase)?2:3;
@@ -5920,7 +6116,7 @@ const flow970={
       b.innerHTML=design990(s);renderPhoto981(s);
       for(const k of ['stuck','help'])if($('f970'+k))$('f970'+k).oninput=()=>light990(k)
     }else if(s.phase==='ask'){
-      b.innerHTML=ask981(s,message);renderPhoto981(s);
+      b.innerHTML=ask981(s,message);renderPhoto981(s);syncReady9351(s);
       if($('practice980'))$('practice980').value=String(s.practice);
       if($('edit980'))$('edit980').ontoggle=e=>{if(e.target.isConnected)this.capture()}
 
@@ -5959,7 +6155,8 @@ const flow970={
 function change970(p){flow970.capture();flow970.state.phase=p;flow970.render()}
 function ready980(s){
   if($('photo981')?.dataset.loading){guide980('照片正在讀取，請稍候。');return false}
-  if(hasTopic980(s)||s.draft||s.reply.trim())return true;
+  if(missing9351(s)){guide980('請先補選照片，或移除照片並寫出完整題目。');return false}
+  if(hasTopic980(s)||s.draft.trim()||s.reply.trim())return true;
   guide980('先選一個單元，或告訴我題目、哪裡不懂。還沒想到嗎？可以試試下面的例子。');
   $('guide980')?.insertAdjacentHTML('beforeend',btn('用例題試試','example980()','secondary'));return false
 }
@@ -6001,8 +6198,8 @@ function prepare970(){
   flow970.render(retry?'已加入剛才的練習和你的答案。請先檢查，再由成人貼給 AI。':'')
 }
 async function copy970(){
-  flow970.capture();const draft=flow970.state.draft;
-  if(!draft.trim()){$('edit980').open=true;$('status970').textContent='請先寫下要問的問題。';$('f970draft').focus();return}
+  flow970.capture();if(missing9351(flow970.state)){flow970.render();return}const draft=flow970.state.draft;
+  if(!complete9351(flow970.state)){$('edit980').open=true;$('status970').textContent='請先寫下要問的問題。';$('f970draft').focus();return}
   const f=outgoing920('f970draft');await copySafe64(f.id,'status970',f.value)
 }
 function follow970(i){
@@ -11351,7 +11548,7 @@ const send916=(()=>{
  function description(s,a){return s.photoKey&&a.photo916===s.photoKey?(a.desc916||'').trim():''}
  function textPrompt(s,a){
   const more=description(s,a);
-  let draft=cleanVisual919(s.draft).replaceAll(visualRule919(),'').replaceAll(guide(s,a),'').replaceAll(visual914.guide(s,a),'')
+  let draft=cleanVisual919(s.draft).replaceAll(visualRule919(),'').replaceAll(a.prompt914||guide(s,a),'').replaceAll(guide(s,a),'').replaceAll(visual914.guide(s,a),'')
    .replaceAll('照片看不清楚時，請問我，不要猜。','')
    .replaceAll('我會另外附上題目照片。請先讀出題意、數字和單位讓我確認。沒看到圖或看不清楚時請詢問，不要猜。','')
    .replaceAll('我會另外附上題目照片。','')
